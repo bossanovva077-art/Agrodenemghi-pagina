@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,600;0,700;1,400&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#af3700",
+              "on-primary-container": "#a6ee8e",
+              "surface-dim": "#d8dbd7",
+              "on-surface-variant": "#41493c",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#0e5302",
+              "primary-fixed-dim": "#91d87b",
+              "error": "#ba1a1a",
+              "primary": "#115504",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#ffdbcf",
+              "on-tertiary-fixed": "#390c00",
+              "tertiary-fixed-dim": "#ffb59c",
+              "secondary": "#416900",
+              "on-secondary": "#ffffff",
+              "secondary-fixed": "#b1f754",
+              "on-secondary-fixed-variant": "#304f00",
+              "outline": "#717a6b",
+              "primary-fixed": "#acf594",
+              "on-primary-fixed": "#022100",
+              "tertiary": "#862800",
+              "surface-container-lowest": "#ffffff",
+              "surface-bright": "#f8faf6",
+              "secondary-container": "#b1f754",
+              "surface-container-high": "#e7e9e5",
+              "surface-container-low": "#f2f4f0",
+              "inverse-surface": "#2e312f",
+              "inverse-on-surface": "#eff1ed",
+              "on-secondary-container": "#467000",
+              "inverse-primary": "#91d87b",
+              "on-secondary-fixed": "#102000",
+              "surface-container-highest": "#e1e3df",
+              "background": "#f8faf6",
+              "surface-tint": "#2b6c1c",
+              "outline-variant": "#c1c9b8",
+              "surface-variant": "#e1e3df",
+              "on-tertiary-fixed-variant": "#822700",
+              "on-background": "#191c1a",
+              "on-primary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-surface": "#191c1a",
+              "secondary-fixed-dim": "#96d939",
+              "primary-container": "#2d6e1e",
+              "surface": "#f8faf6",
+              "surface-container": "#eceeeb",
+              "on-tertiary-container": "#ffd3c4",
+              "on-tertiary": "#ffffff"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Work Sans", "sans-serif"],
+              "label": ["Work Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Newsreader', serif; }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-50 bg-[#f8faf6] dark:bg-stone-900">
+<nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="text-2xl font-serif italic text-emerald-950 dark:text-emerald-50">AgroDemeneghi</span>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-emerald-800/70 dark:text-emerald-200/60 font-medium hover:text-orange-700 transition-colors duration-300" href="#">Inicio</a>
+<a class="text-emerald-900 dark:text-emerald-400 font-bold border-b-2 border-orange-700 hover:text-orange-700 transition-colors duration-300" href="#">Nosotros</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 font-medium hover:text-orange-700 transition-colors duration-300" href="#">Cosecha</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 font-medium hover:text-orange-700 transition-colors duration-300" href="#">Contacto</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="portrait of a smiling Mexican farmer in a traditional hat with fields in the background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaVfTyeK1bQ89fVu-NYSD4q_RPZIdnuS_gwfftJEEwBoVCUTkj5Pj4qzg3OB0i7qsVeU0l1FfCQGQBEIY2a75wQI_arHAwhVndBM0Vgj3572SiDKHEre4rvdLlXpnnX2nrxppRtjR3fI3cIIUW0JGmPTwHYMSjQm6RLfB6EwUKZ16xS_CmknAE9b-ME9qiLwzjJpI13lN1Wd7WfBb8gK8NDLb5p-tUXsGOyVX78mhwvr9BzMP9cPnrJgkv5ryHmuoIZXYr2djRH_Y"/>
+</div>
+<span class="material-symbols-outlined text-emerald-900 md:hidden" data-icon="menu">menu</span>
+</div>
+</nav>
+</header>
+<main>
+<!-- HERO SECTION -->
+<section class="relative min-h-[618px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="vibrant green agricultural fields in Isla Veracruz at sunrise with mist hanging over the pineapple plantations" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTUr_HJ_N1BpDLOb0hkO9SorOHAivqaU7kdGcI1jLlzOUhkTi-Iwu0EmDDYScciLGrt5pGiOZDyCs6OKeH5-GsqffJLhnbsbUyWZvX8r42TpaJf00CNI9yyQeY0conX5-VY2W3lZMLRN6ctNifw5M6asFhwO3DJ7tNfd2O7SGqkcxG7ZgCAdrQ7LeKL4gjm9TT673gr4tV6HE1AX09IU-AZsawg8E0sD9tOaTuw7V4uhwqiL_GqW1UKm8ruFwDDdKjSLf8ZmPsJOA"/>
+<div class="absolute inset-0 bg-gradient-to-b from-primary/40 to-background"></div>
+</div>
+<div class="relative z-10 max-w-4xl px-8 text-center">
+<span class="text-tertiary font-label uppercase tracking-widest font-semibold mb-4 block">Tradición en Veracruz</span>
+<h1 class="text-5xl md:text-7xl font-bold text-on-background leading-tight mb-8">Somos parte del campo veracruzano</h1>
+<p class="text-lg md:text-xl text-on-surface-variant font-body max-w-2xl mx-auto leading-relaxed">
+                    Cultivando excelencia y compromiso en cada hectárea de nuestra tierra.
+                </p>
+</div>
+</section>
+<!-- MISSION SECTION -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="order-2 md:order-1">
+<h2 class="text-4xl font-bold text-primary mb-8">Nuestra Misión y Legado</h2>
+<div class="space-y-6 text-on-surface-variant leading-relaxed text-lg">
+<p>Con más de <span class="text-tertiary font-bold">25 años de historia</span>, AgroDemeneghi ha sido el pilar fundamental para los productores de la región de Isla, Veracruz.</p>
+<p>Nuestra trayectoria no solo se mide en años, sino en la confianza depositada por generaciones de agricultores que buscan calidad, asesoría experta y los mejores insumos para sus cosechas.</p>
+<p>Nacimos del corazón de Veracruz y seguimos latiendo con la misma pasión por la tierra, innovando constantemente para enfrentar los retos del agro moderno sin perder nuestra esencia artesanal.</p>
+</div>
+<div class="mt-10 p-6 bg-surface-container-low rounded-xl border-l-4 border-tertiary">
+<p class="italic text-primary font-headline text-xl">"La tierra es nuestra herencia, y su cuidado es nuestra mayor responsabilidad ante la comunidad."</p>
+</div>
+</div>
+<div class="order-1 md:order-2 relative">
+<div class="absolute -top-4 -right-4 w-24 h-24 bg-secondary-container rounded-full -z-10 opacity-50"></div>
+<img class="rounded-xl shadow-2xl w-full h-[500px] object-cover" data-alt="Close up of weathered hands holding fertile dark soil with a small green sprout emerging in Isla Veracruz" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFwEYLdF86m-9MZh2nkCUxOAFAhS1ItnP4Ga4BES6H4U6imX66lsb5-dziVOuY-OiLfphSQV1P9r16YJqGJ7ETo3Jh2UuzMVD5bOMZmy6dQSs8S1M2GJ11KIxiPnc0YNPxxil1t4p6skFxtSJBAMRHFUcQsdICiDqBSfoiGji84XFYZ29OYfcRBLKYhSVgb_XkETEk_xs6ZfRTJUIcDn7sdn7arz4SE4zNMtqUvDEd_W5nbE68KZajHeRAj_9fUzl0hro2ja5KUgA"/>
+<div class="absolute -bottom-8 -left-8 glass-card p-6 rounded-xl shadow-lg hidden md:block">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-4xl text-secondary" data-icon="history">history</span>
+<div>
+<p class="text-3xl font-bold text-primary">25+</p>
+<p class="text-sm font-label uppercase">Años de Tradición</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- VALUES GRID -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-primary mb-4">Valores que nos Definen</h2>
+<div class="h-1 w-24 bg-tertiary mx-auto rounded-full"></div>
+</div>
+<div class="grid md:grid-cols-4 gap-8">
+<!-- Confianza -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="handshake">handshake</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 text-on-surface">Confianza</h3>
+<p class="text-on-surface-variant leading-relaxed">Transparencia absoluta en cada trato y asesoría técnica honesta para nuestros productores.</p>
+</div>
+<!-- Calidad -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 bg-secondary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="verified">verified</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 text-on-surface">Calidad</h3>
+<p class="text-on-surface-variant leading-relaxed">Seleccionamos rigurosamente cada producto y técnica para asegurar rendimientos superiores.</p>
+</div>
+<!-- Compromiso -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 bg-tertiary/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-tertiary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="volunteer_activism">volunteer_activism</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 text-on-surface">Compromiso</h3>
+<p class="text-on-surface-variant leading-relaxed">Estamos presentes desde la siembra hasta la cosecha, apoyando el éxito de nuestra comunidad.</p>
+</div>
+<!-- Innovación -->
+<div class="bg-surface-container-lowest p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow group">
+<div class="w-14 h-14 bg-primary-container/20 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary-container group-hover:text-white transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="psychology">psychology</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 text-on-surface">Innovación</h3>
+<p class="text-on-surface-variant leading-relaxed">Buscamos constantemente nuevas tecnologías que optimicen los recursos del campo.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- TEAM/HISTORY TIMELINE -->
+<section class="py-24 px-8 max-w-5xl mx-auto">
+<h2 class="text-4xl font-bold text-center text-primary mb-20">Nuestra Trayectoria</h2>
+<div class="relative border-l-2 border-outline-variant ml-4 md:ml-0 md:left-1/2">
+<!-- Event 1 -->
+<div class="mb-16 relative">
+<div class="absolute -left-[9px] md:-left-[9px] w-4 h-4 rounded-full bg-tertiary ring-4 ring-background"></div>
+<div class="ml-10 md:w-1/2 md:ml-0 md:pr-16 md:text-right md:absolute md:right-0 md:-top-2">
+<span class="text-tertiary font-bold text-2xl font-headline">1999</span>
+<h4 class="text-xl font-bold text-primary mb-2">Raíces en Isla</h4>
+<p class="text-on-surface-variant">Fundación de AgroDemeneghi como una pequeña distribuidora local enfocada en el cultivo de piña y cítricos.</p>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="mb-16 relative">
+<div class="absolute -left-[9px] w-4 h-4 rounded-full bg-primary ring-4 ring-background"></div>
+<div class="ml-10 md:w-1/2 md:pl-16 md:-top-2">
+<span class="text-primary font-bold text-2xl font-headline">2010</span>
+<h4 class="text-xl font-bold text-primary mb-2">Expansión Técnica</h4>
+<p class="text-on-surface-variant">Inauguración de nuestro laboratorio de análisis de suelo y profesionalización de asesorías en campo.</p>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="mb-16 relative">
+<div class="absolute -left-[9px] w-4 h-4 rounded-full bg-tertiary ring-4 ring-background"></div>
+<div class="ml-10 md:w-1/2 md:ml-0 md:pr-16 md:text-right md:absolute md:right-0 md:-top-2">
+<span class="text-tertiary font-bold text-2xl font-headline">2018</span>
+<h4 class="text-xl font-bold text-primary mb-2">Certificaciones Federales</h4>
+<p class="text-on-surface-variant">Obtención de registros COFEPRIS y consolidación como distribuidores autorizados de marcas líderes globales.</p>
+</div>
+</div>
+<!-- Event 4 -->
+<div class="relative">
+<div class="absolute -left-[9px] w-4 h-4 rounded-full bg-secondary ring-4 ring-background"></div>
+<div class="ml-10 md:w-1/2 md:pl-16 md:-top-2">
+<span class="text-secondary font-bold text-2xl font-headline">Hoy</span>
+<h4 class="text-xl font-bold text-primary mb-2">Liderazgo Sustentable</h4>
+<p class="text-on-surface-variant">Liderando la transición hacia fertilizantes orgánicos y tecnología de precisión en todo el estado de Veracruz.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- CERTIFICATIONS -->
+<section class="py-24 px-8 border-t border-outline-variant/10">
+<div class="max-w-7xl mx-auto flex flex-col items-center">
+<span class="text-sm font-label uppercase tracking-widest text-on-surface-variant mb-12">Respaldados por la excelencia</span>
+<div class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-70 grayscale hover:grayscale-0 transition-all">
+<div class="flex flex-col items-center">
+<div class="w-20 h-20 bg-surface-container-highest rounded-full flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="verified_user" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+</div>
+<span class="font-bold text-primary">COFEPRIS</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-20 h-20 bg-surface-container-highest rounded-full flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="award_star" style="font-variation-settings: 'FILL' 1;">award_star</span>
+</div>
+<span class="font-bold text-primary">DISTRIBUIDOR AUTORIZADO</span>
+</div>
+<div class="flex flex-col items-center">
+<div class="w-20 h-20 bg-surface-container-highest rounded-full flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-4xl text-primary" data-icon="eco" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<span class="font-bold text-primary">AGRICULTURA LIMPIA</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA SECTION -->
+<section class="py-24 px-8">
+<div class="max-w-5xl mx-auto bg-primary rounded-xl overflow-hidden relative">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20" data-alt="close up of lush pineapple plants growing in symmetrical rows in the rich red soil of Isla Veracruz" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyGx8bo5NdiuIiy_jwC0nVcETqMOcud3Oyng8xf9n581P3b2IVzIl_lvuF2fXOv3PEx536vz9lS14qgFKuvXlRx7tgBnqmmaH0WNxUTtmi4vamkHNgDmhtRaqg0zNse9kwAKrMLzNGDtCX7-UBeyLwouKwFSjhYoLymXP9pYgytZBpMRALZNixOijj66pbxjmJfx5uU_6jVSYy4i8fG7On1gfjavBDN5k51x_AHwpjnz8r43YETjbtiHfCPMhzI89a3Don9Npn23c"/>
+</div>
+<div class="relative z-10 p-12 md:p-20 text-center flex flex-col items-center">
+<h2 class="text-4xl md:text-5xl font-bold text-white mb-6">¿Listo para potenciar tu cosecha?</h2>
+<p class="text-on-primary-container text-lg max-w-xl mb-10">Nuestro equipo de expertos está listo para brindarte la asesoría técnica que tu cultivo necesita.</p>
+<a class="inline-flex items-center gap-3 bg-tertiary text-white px-10 py-5 rounded-full text-xl font-bold shadow-xl hover:scale-105 transition-transform active:scale-95" href="https://wa.me/521234567890">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+                        Contáctanos vía WhatsApp
+                    </a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-emerald-900/10 bg-[#f8faf6] dark:bg-stone-950">
+<div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start">
+<span class="text-lg font-serif text-emerald-900 mb-2">AgroDemeneghi</span>
+<p class="text-emerald-800/60 dark:text-stone-400 font-sans text-sm">© 2024 AgroDemeneghi Veracruz. Tradición y Calidad.</p>
+</div>
+<div class="flex gap-8">
+<a class="text-emerald-800/60 dark:text-stone-400 font-sans text-sm hover:text-orange-700 transition-colors" href="#">Privacidad</a>
+<a class="text-emerald-800/60 dark:text-stone-400 font-sans text-sm hover:text-orange-700 transition-colors" href="#">Certificaciones COFEPRIS</a>
+<a class="text-emerald-800/60 dark:text-stone-400 font-sans text-sm hover:text-orange-700 transition-colors" href="#">Sostenibilidad</a>
+</div>
+</div>
+</footer>
+<!-- Mobile Navigation Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-white/80 dark:bg-stone-950/80 backdrop-blur-xl rounded-t-3xl shadow-[0_-12px_40px_rgba(25,28,26,0.08)]">
+<div class="flex flex-col items-center justify-center text-emerald-800/50 dark:text-stone-400 px-6 py-2">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-sans uppercase tracking-widest text-[10px] mt-1">Inicio</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-lime-100 dark:bg-lime-900/30 text-emerald-950 dark:text-lime-200 rounded-full px-6 py-2">
+<span class="material-symbols-outlined" data-icon="agriculture" style="font-variation-settings: 'FILL' 1;">agriculture</span>
+<span class="font-sans uppercase tracking-widest text-[10px] mt-1">Nosotros</span>
+</div>
+<div class="flex flex-col items-center justify-center text-emerald-800/50 dark:text-stone-400 px-6 py-2">
+<span class="material-symbols-outlined" data-icon="Psychology">psychology</span>
+<span class="font-sans uppercase tracking-widest text-[10px] mt-1">Cosecha</span>
+</div>
+<div class="flex flex-col items-center justify-center text-emerald-800/50 dark:text-stone-400 px-6 py-2">
+<span class="material-symbols-outlined" data-icon="potted_plant">potted_plant</span>
+<span class="font-sans uppercase tracking-widest text-[10px] mt-1">Contacto</span>
+</div>
+</nav>
+</body></html>

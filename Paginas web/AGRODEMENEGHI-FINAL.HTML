@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgroDemeneghi — Insumos Agrícolas · Isla, Veracruz</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,700;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --verde:      #2d6e1e;
+  --verde-vivo: #3d8a26;
+  --lima:       #7fc01e;
+  --naranja:    #e8541a;
+  --celeste:    #4ab8d4;
+  --negro:      #0f100e;
+  --carbon:     #181a16;
+  --gris-oscuro:#252720;
+  --gris-medio: #3a3d34;
+  --gris-texto: #8a8f7e;
+  --crema:      #f4f2ec;
+  --blanco:     #ffffff;
+  --borde:      rgba(255,255,255,0.07);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:'Inter', sans-serif;
+  background: var(--negro);
+  color: var(--blanco);
+  overflow-x: hidden;
+  cursor: none;
+}
+
+/* CURSOR */
+#dot {
+  width:6px; height:6px;
+  background: var(--lima);
+  border-radius:50%;
+  position:fixed; z-index:9999;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+}
+#ring {
+  width:32px; height:32px;
+  border:1px solid rgba(127,192,30,0.5);
+  border-radius:50%;
+  position:fixed; z-index:9998;
+  pointer-events:none;
+  transform:translate(-50%,-50%);
+  transition:width .4s,height .4s,border-color .4s,opacity .3s;
+}
+#ring.big { width:56px; height:56px; border-color:rgba(232,84,26,0.4); }
+
+/* NAV */
+nav {
+  position:fixed; top:0; width:100%; z-index:500;
+  height:70px;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 3.5rem;
+  transition: background .4s, border-color .4s;
+  border-bottom: 1px solid transparent;
+}
+nav.scrolled {
+  background: rgba(15,16,14,0.97);
+  backdrop-filter: blur(20px);
+  border-color: var(--borde);
+}
+
+.nav-logo { display:flex; align-items:center; gap:0.75rem; text-decoration:none; }
+.nav-logo-icon {
+  height:48px; width:auto;
+  display:flex; align-items:center;
+}
+.nav-logo-icon img {
+  height:48px; max-width:220px; object-fit:contain;
+}
+.nav-logo-name {
+  font-size:1rem; font-weight:700; color:white; letter-spacing:-0.01em;
+}
+.nav-logo-name span { color:var(--lima); }
+
+nav ul { list-style:none; display:flex; align-items:center; gap:0.25rem; }
+nav ul li a {
+  font-size:0.8rem; font-weight:500; color:rgba(255,255,255,0.5);
+  text-decoration:none; padding:0.5rem 0.9rem; border-radius:6px;
+  transition:all .2s; letter-spacing:0.01em;
+}
+nav ul li a:hover { color:white; background:rgba(255,255,255,0.06); }
+.nav-btn {
+  background:var(--verde) !important; color:white !important;
+  font-weight:600 !important; padding:0.5rem 1.2rem !important;
+  border-radius:6px !important;
+  transition:background .2s !important;
+}
+.nav-btn:hover { background:var(--verde-vivo) !important; }
+
+/* ══════════════════════════════
+   HERO — full viewport, foto de campo
+══════════════════════════════ */
+.hero {
+  min-height: 100vh;
+  position:relative; overflow:hidden;
+  display:flex; align-items:flex-end;
+}
+.hero-img {
+  position:absolute; inset:0;
+  background-image:url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1800&q=85");
+  background-size:cover; background-position:center 40%;
+  filter:brightness(0.45);
+  transform:scale(1.03);
+  animation: heroZoom 12s ease-out forwards;
+}
+/* Field texture overlay on hero */
+
+@keyframes heroZoom { from{transform:scale(1.08)} to{transform:scale(1.0)} }
+
+.hero-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(
+    to top,
+    rgba(10,11,9,0.98) 0%,
+    rgba(10,11,9,0.5) 40%,
+    rgba(10,11,9,0.1) 75%,
+    transparent 100%
+  );
+}
+
+.hero-content {
+  position:relative; z-index:2;
+  width:100%; padding:100px 3.5rem 6rem;
+  display:grid; grid-template-columns:1fr 1fr;
+  gap:4rem; align-items:end;
+  max-width:1400px; margin:0 auto;
+}
+
+.hero-left {}
+.hero-tag {
+  display:inline-flex; align-items:center; gap:0.6rem;
+  margin-bottom:1.8rem;
+}
+.hero-tag-dot { width:8px; height:8px; background:var(--lima); border-radius:50%; animation:blink 2s infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+.hero-tag-text {
+  font-size:0.72rem; font-weight:600; letter-spacing:0.18em;
+  text-transform:uppercase; color:var(--lima);
+}
+
+.hero-title {
+  font-family:'Fraunces', serif;
+  font-size: clamp(3rem, 5.5vw, 5.2rem);
+  font-weight:700; line-height:1.08;
+  color:white; letter-spacing:-0.02em;
+  margin-bottom:1.8rem;
+}
+.hero-title em { font-style:italic; font-weight:300; color:rgba(255,255,255,0.7); }
+
+.hero-desc {
+  font-size:1rem; font-weight:300;
+  color:rgba(255,255,255,0.55); line-height:1.8;
+  max-width:420px; margin-bottom:2.5rem;
+}
+.hero-btns { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; }
+.btn-a {
+  background:var(--lima); color:var(--negro);
+  font-size:0.85rem; font-weight:700; letter-spacing:0.04em;
+  padding:0.9rem 2rem; border-radius:8px; text-decoration:none;
+  transition:all .3s; display:inline-flex; align-items:center; gap:0.5rem;
+}
+.btn-a:hover { background:#91d024; transform:translateY(-2px); box-shadow:0 12px 28px rgba(127,192,30,0.3); }
+.btn-b {
+  font-size:0.85rem; font-weight:500; color:rgba(255,255,255,0.65);
+  text-decoration:none; display:inline-flex; align-items:center; gap:0.5rem;
+  transition:color .3s;
+  border-bottom:1px solid rgba(255,255,255,0.2); padding-bottom:2px;
+}
+.btn-b:hover { color:white; border-color:rgba(255,255,255,0.5); }
+
+/* Hero right — stat panel */
+.hero-right {
+  display:flex; flex-direction:column;
+  gap:0; align-items:flex-end;
+}
+.hero-stats-panel {
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(12px);
+  border:1px solid rgba(255,255,255,0.1);
+  border-radius:16px; overflow:hidden;
+  min-width:280px;
+}
+.stat-row {
+  display:flex; align-items:center; gap:1.2rem;
+  padding:1.4rem 1.8rem;
+  border-bottom:1px solid rgba(255,255,255,0.07);
+  transition:background .2s;
+}
+.stat-row:last-child { border-bottom:none; }
+.stat-row:hover { background:rgba(255,255,255,0.04); }
+.stat-icon { font-size:1.4rem; width:36px; text-align:center; flex-shrink:0; }
+.stat-num {
+  font-family:'Fraunces', serif;
+  font-size:1.8rem; font-weight:700; line-height:1; color:white;
+}
+.stat-num.lima { color:var(--lima); }
+.stat-num.naranja { color:var(--naranja); }
+.stat-num.celeste { color:var(--celeste); }
+.stat-label {
+  font-size:0.72rem; font-weight:500; color:rgba(255,255,255,0.4);
+  letter-spacing:0.04em; margin-top:0.15rem;
+}
+
+/* Scroll indicator */
+.hero-scroll {
+  position:absolute; bottom:2.5rem; left:50%;
+  transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:0.5rem;
+  z-index:2;
+}
+.hero-scroll span {
+  font-size:0.62rem; font-weight:600; letter-spacing:0.2em;
+  text-transform:uppercase; color:rgba(255,255,255,0.3);
+}
+.hero-scroll-line {
+  width:1px; height:50px;
+  background:linear-gradient(to bottom, rgba(127,192,30,0.6), transparent);
+  animation:scrollLine 2s ease-in-out infinite;
+}
+@keyframes scrollLine { 0%,100%{opacity:0.6;transform:scaleY(1)} 50%{opacity:1;transform:scaleY(1.2)} }
+
+/* ══════════════════════════════
+   INTRO STRIP
+══════════════════════════════ */
+.intro-strip {
+  background:var(--carbon);
+  padding:5rem 3.5rem;
+  border-bottom:1px solid var(--borde);
+}
+.intro-inner {
+  display:grid; grid-template-columns:1fr 2px 1fr 2px 1fr;
+  gap:3rem; align-items:center;
+  max-width:1400px; margin:0 auto;
+}
+.intro-divider { background:var(--borde); align-self:stretch; }
+.intro-item { text-align:center; }
+.intro-item strong {
+  font-family:'Fraunces',serif;
+  font-size:3rem; font-weight:700; line-height:1;
+  display:block; color:var(--blanco);
+}
+.intro-item strong .accent { color:var(--lima); }
+.intro-item p {
+  font-size:0.78rem; font-weight:500;
+  color:var(--gris-texto); margin-top:0.4rem; letter-spacing:0.04em;
+  text-transform:uppercase;
+}
+
+/* ══════════════════════════════
+   PORTAFOLIO
+══════════════════════════════ */
+.section-portafolio {
+  background:var(--negro);
+  padding:7rem 3.5rem;
+}
+
+.section-header {
+  display:flex; justify-content:space-between; align-items:flex-end;
+  margin-bottom:4rem;
+}
+.sh-left {}
+.sh-eyebrow {
+  font-size:0.68rem; font-weight:600; letter-spacing:0.22em;
+  text-transform:uppercase; color:var(--naranja);
+  display:flex; align-items:center; gap:0.6rem;
+  margin-bottom:1rem;
+}
+.sh-eyebrow::before { content:''; width:24px; height:1.5px; background:var(--naranja); }
+.sh-title {
+  font-family:'Fraunces',serif;
+  font-size:clamp(2.2rem,4vw,3.5rem);
+  font-weight:700; line-height:1.1; color:white;
+  letter-spacing:-0.02em;
+}
+.sh-title em { font-style:italic; font-weight:300; color:rgba(255,255,255,0.5); }
+.sh-link {
+  font-size:0.78rem; font-weight:600; color:rgba(255,255,255,0.4);
+  text-decoration:none; letter-spacing:0.06em; text-transform:uppercase;
+  border-bottom:1px solid rgba(255,255,255,0.15); padding-bottom:2px;
+  transition:all .2s; white-space:nowrap;
+}
+.sh-link:hover { color:white; border-color:rgba(255,255,255,0.4); }
+
+/* Photo grid like Dimasur */
+.port-photo-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  grid-template-rows:320px 320px;
+  gap:1px;
+  background:var(--gris-oscuro);
+  border-radius:16px; overflow:hidden;
+}
+.pg-card {
+  position:relative; overflow:hidden;
+  text-decoration:none; color:white;
+  display:flex; flex-direction:column; justify-content:flex-end;
+}
+.pg-card.tall { grid-row:span 2; }
+.pg-bg {
+  position:absolute; inset:0;
+  background-size:cover; background-position:center;
+  transition:transform .6s ease;
+  filter:brightness(0.55);
+}
+.pg-card:hover .pg-bg { transform:scale(1.06); filter:brightness(0.4); }
+.pg-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(10,11,9,0.9) 0%, transparent 55%);
+  transition:opacity .3s;
+}
+.pg-card:hover .pg-overlay { opacity:1.2; }
+.pg-content {
+  position:relative; z-index:2; padding:1.8rem;
+}
+.pg-tag {
+  font-size:0.62rem; font-weight:600; letter-spacing:0.2em;
+  text-transform:uppercase; color:var(--lima);
+  margin-bottom:0.4rem; display:block;
+}
+.pg-name {
+  font-family:'Fraunces',serif;
+  font-size:1.3rem; font-weight:700;
+  line-height:1.2; margin-bottom:0.4rem;
+}
+.pg-card.tall .pg-name { font-size:1.8rem; }
+.pg-desc {
+  font-size:0.78rem; color:rgba(255,255,255,0.55);
+  line-height:1.65; margin-bottom:0.8rem;
+  max-height:0; overflow:hidden;
+  transition:max-height .4s ease, opacity .4s;
+  opacity:0;
+}
+.pg-card:hover .pg-desc { max-height:80px; opacity:1; }
+.pg-arrow {
+  font-size:0.72rem; font-weight:600; letter-spacing:0.1em;
+  text-transform:uppercase; color:var(--lima);
+  display:flex; align-items:center; gap:0.4rem;
+  opacity:0; transform:translateY(6px);
+  transition:all .35s;
+}
+.pg-card:hover .pg-arrow { opacity:1; transform:translateY(0); }
+
+/* photo backgrounds using Unsplash */
+/* ── Portfolio card backgrounds — campo mexicano via gradients ── */
+.bg-maiz { background-image:url("https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=900&q=80"); background-size:cover; background-position:center; }
+/* Corn row lines */
+
+.bg-hortalizas { background-image:url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&q=80"); background-size:cover; background-position:center; }
+
+.bg-nutricion { background-image:url("https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&q=80"); background-size:cover; background-position:center top; }
+
+.bg-proteccion { background-image:url("https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&q=80"); background-size:cover; background-position:center; }
+
+.bg-suelo { background-image:url("https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=900&q=80"); background-size:cover; background-position:center bottom; }
+
+.bg-gps { background-image:url("https://images.unsplash.com/photo-1574943320219-553eb213f72d?w=900&q=80"); background-size:cover; background-position:center; }
+
+.bg-asesoria { background-image:url("https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=900&q=80"); background-size:cover; background-position:center; }
+
+.bg-financiamiento { background-image:url("https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=900&q=80"); background-size:cover; background-position:center; }
+
+
+/* ══════════════════════════════
+   NOSOTROS — foto full + texto
+══════════════════════════════ */
+.section-nosotros {
+  display:grid; grid-template-columns:1fr 1fr;
+  min-height:600px;
+}
+.nos-photo {
+  position:relative; overflow:hidden;
+}
+.nos-photo-img {
+  position:absolute; inset:0;
+  background-image:url("https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1000&q=85");
+  background-size:cover; background-position:center;
+  filter:brightness(0.6);
+  transition:transform .8s ease;
+}
+
+.section-nosotros:hover .nos-photo-img {
+  position:absolute; inset:0;
+  background-image:url("https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1000&q=85");
+  background-size:cover; background-position:center;
+  filter:brightness(0.6);
+  transition:transform .8s ease;
+}
+.nos-photo-badge {
+  position:absolute; bottom:2.5rem; left:2.5rem; z-index:2;
+  background:var(--lima); color:var(--negro);
+  border-radius:12px; padding:1.2rem 1.6rem;
+  font-family:'Fraunces',serif;
+}
+.nos-photo-badge strong { font-size:2.2rem; font-weight:700; line-height:1; display:block; }
+.nos-photo-badge span { font-size:0.7rem; font-weight:600; letter-spacing:0.1em; text-transform:uppercase; opacity:0.7; }
+
+.nos-text {
+  background:var(--carbon);
+  padding:6rem 4rem; display:flex;
+  flex-direction:column; justify-content:center;
+}
+.nos-eyebrow {
+  font-size:0.68rem; font-weight:600; letter-spacing:0.22em;
+  text-transform:uppercase; color:var(--celeste);
+  display:flex; align-items:center; gap:0.6rem;
+  margin-bottom:1.5rem;
+}
+.nos-eyebrow::before { content:''; width:24px; height:1.5px; background:var(--celeste); }
+.nos-title {
+  font-family:'Fraunces',serif;
+  font-size:clamp(2rem,3.5vw,3rem);
+  font-weight:700; line-height:1.1; color:white;
+  letter-spacing:-0.02em; margin-bottom:1.5rem;
+}
+.nos-title em { font-style:italic; font-weight:300; color:rgba(255,255,255,0.55); }
+.nos-body {
+  font-size:0.95rem; color:rgba(255,255,255,0.5);
+  line-height:1.85; margin-bottom:1.2rem;
+}
+.nos-body b { color:rgba(255,255,255,0.85); font-weight:600; }
+.nos-divider { width:40px; height:2px; background:var(--verde); margin:2rem 0; }
+.nos-address {
+  display:flex; align-items:flex-start; gap:0.8rem;
+  font-size:0.85rem; color:rgba(255,255,255,0.45); line-height:1.7;
+}
+.nos-address-icon { color:var(--naranja); flex-shrink:0; margin-top:1px; }
+
+/* ══════════════════════════════
+   MARCAS
+══════════════════════════════ */
+.section-marcas {
+  background:var(--gris-oscuro);
+  padding:4rem 3.5rem;
+  border-top:1px solid var(--borde);
+  border-bottom:1px solid var(--borde);
+}
+.marcas-label {
+  text-align:center; font-size:0.62rem; font-weight:600;
+  letter-spacing:0.3em; text-transform:uppercase;
+  color:rgba(255,255,255,0.2); margin-bottom:2.5rem;
+}
+.marcas-row {
+  display:flex; justify-content:center; align-items:center;
+  gap:5rem; flex-wrap:wrap;
+}
+.marca-name {
+  font-size:1rem; font-weight:700; letter-spacing:0.06em;
+  text-transform:uppercase; color:rgba(255,255,255,0.15);
+  transition:color .3s;
+}
+.marca-name:hover { color:rgba(255,255,255,0.6); }
+
+/* ══════════════════════════════
+   CTA — foto de fondo
+══════════════════════════════ */
+.section-cta {
+  position:relative; overflow:hidden;
+  min-height:480px; display:flex; align-items:center;
+}
+.cta-photo {
+  position:absolute; inset:0;
+  background-image:url("https://images.unsplash.com/photo-1595508064774-5ff825520bb6?w=1600&q=80");
+  background-size:cover; background-position:center 30%;
+  filter:brightness(0.35);
+}
+
+.cta-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(90deg, rgba(10,11,9,0.85) 0%, rgba(10,11,9,0.3) 100%);
+}
+.cta-content {
+  position:relative; z-index:2;
+  padding:5rem 3.5rem; max-width:620px;
+}
+.cta-tag {
+  font-size:0.68rem; font-weight:600; letter-spacing:0.22em;
+  text-transform:uppercase; color:var(--naranja);
+  display:flex; align-items:center; gap:0.6rem; margin-bottom:1.5rem;
+}
+.cta-tag::before { content:''; width:24px; height:1.5px; background:var(--naranja); }
+.cta-title {
+  font-family:'Fraunces',serif;
+  font-size:clamp(2.2rem,4vw,3.8rem);
+  font-weight:700; line-height:1.1; color:white;
+  letter-spacing:-0.02em; margin-bottom:1.2rem;
+}
+.cta-title em { font-style:italic; font-weight:300; color:rgba(255,255,255,0.6); }
+.cta-text {
+  font-size:0.97rem; color:rgba(255,255,255,0.55);
+  line-height:1.8; margin-bottom:2.5rem;
+}
+.cta-actions { display:flex; gap:1rem; flex-wrap:wrap; }
+.btn-wa {
+  background:#22c55e; color:white;
+  font-size:0.85rem; font-weight:700; letter-spacing:0.04em;
+  padding:0.9rem 1.8rem; border-radius:8px; text-decoration:none;
+  display:inline-flex; align-items:center; gap:0.5rem; transition:all .3s;
+}
+.btn-wa:hover { background:#16a34a; transform:translateY(-2px); box-shadow:0 12px 28px rgba(34,197,94,0.3); }
+.btn-outline {
+  background:rgba(255,255,255,0.08); color:white;
+  font-size:0.85rem; font-weight:600; letter-spacing:0.04em;
+  padding:0.9rem 1.8rem; border-radius:8px; text-decoration:none;
+  border:1px solid rgba(255,255,255,0.15); transition:all .3s;
+  display:inline-flex; align-items:center; gap:0.5rem;
+}
+.btn-outline:hover { background:rgba(255,255,255,0.12); border-color:rgba(255,255,255,0.3); }
+
+/* ══════════════════════════════
+   CONTACTO
+══════════════════════════════ */
+.section-contacto {
+  background:var(--carbon);
+  padding:7rem 3.5rem;
+}
+.cont-inner {
+  display:grid; grid-template-columns:1fr 1fr; gap:6rem;
+  max-width:1400px; margin:0 auto;
+}
+.cont-left {}
+.cont-eyebrow {
+  font-size:0.68rem; font-weight:600; letter-spacing:0.22em;
+  text-transform:uppercase; color:var(--verde-vivo);
+  display:flex; align-items:center; gap:0.6rem; margin-bottom:1.5rem;
+}
+.cont-eyebrow::before { content:''; width:24px; height:1.5px; background:var(--verde-vivo); }
+.cont-title {
+  font-family:'Fraunces',serif;
+  font-size:clamp(2rem,3.5vw,3rem);
+  font-weight:700; line-height:1.1; color:white;
+  letter-spacing:-0.02em; margin-bottom:2.5rem;
+}
+.cont-item {
+  display:flex; gap:1rem; align-items:flex-start;
+  padding:1.3rem 0; border-bottom:1px solid var(--borde);
+}
+.cont-item:last-child { border-bottom:none; }
+.cont-ico {
+  width:42px; height:42px; border-radius:10px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.1rem; flex-shrink:0;
+  background:rgba(255,255,255,0.04); border:1px solid var(--borde);
+}
+.cont-item h4 {
+  font-size:0.65rem; font-weight:600; letter-spacing:0.18em;
+  text-transform:uppercase; color:var(--gris-texto); margin-bottom:0.2rem;
+}
+.cont-item p, .cont-item a {
+  font-size:0.9rem; font-weight:400; color:rgba(255,255,255,0.65);
+  text-decoration:none; transition:color .2s; line-height:1.55;
+}
+.cont-item a:hover { color:var(--lima); }
+
+/* Form */
+.form-box {
+  background:var(--gris-oscuro); border-radius:16px;
+  padding:2.8rem; border:1px solid var(--borde);
+}
+.form-box-title {
+  font-family:'Fraunces',serif;
+  font-size:1.5rem; font-weight:700; color:white; margin-bottom:0.3rem;
+}
+.form-box-sub { font-size:0.8rem; color:var(--gris-texto); margin-bottom:2rem; }
+.fg { margin-bottom:1rem; }
+.fg label {
+  display:block; font-size:0.65rem; font-weight:600;
+  letter-spacing:0.18em; text-transform:uppercase;
+  color:var(--gris-texto); margin-bottom:0.4rem;
+}
+.fg input, .fg select, .fg textarea {
+  width:100%; padding:0.8rem 1rem;
+  background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.1); border-radius:8px;
+  font-family:'Inter',sans-serif; font-size:0.88rem;
+  color:white; outline:none; transition:border .25s, box-shadow .25s;
+  appearance:none;
+}
+.fg input:focus, .fg select:focus, .fg textarea:focus {
+  border-color:rgba(127,192,30,0.5);
+  box-shadow:0 0 0 3px rgba(127,192,30,0.08);
+}
+.fg input::placeholder, .fg textarea::placeholder { color:rgba(255,255,255,0.2); }
+.fg select option { background:#252720; }
+.fg textarea { resize:vertical; min-height:90px; }
+.fg-2 { display:grid; grid-template-columns:1fr 1fr; gap:1rem; }
+.btn-submit {
+  width:100%; margin-top:0.5rem;
+  background:var(--verde); color:white;
+  font-family:'Inter',sans-serif; font-size:0.88rem; font-weight:700;
+  letter-spacing:0.06em; text-transform:uppercase;
+  border:none; border-radius:8px; padding:1rem;
+  transition:all .3s; cursor:none;
+}
+.btn-submit:hover { background:var(--verde-vivo); transform:translateY(-2px); box-shadow:0 12px 30px rgba(45,110,30,0.3); }
+
+/* ══════════════════════════════
+   FOOTER
+══════════════════════════════ */
+footer {
+  background:var(--negro);
+  border-top:1px solid var(--borde);
+  padding:5rem 3.5rem 2.5rem;
+}
+.foot-top {
+  display:grid; grid-template-columns:2.5fr 1fr 1fr 1fr;
+  gap:5rem; margin-bottom:4rem;
+  padding-bottom:4rem; border-bottom:1px solid var(--borde);
+}
+.foot-logo { font-size:1.2rem; font-weight:700; color:white; margin-bottom:0.5rem; }
+.foot-logo span { color:var(--lima); }
+.foot-tagline { font-size:0.72rem; color:var(--naranja); letter-spacing:0.12em; text-transform:uppercase; margin-bottom:1.6rem; }
+.foot-desc { font-size:0.82rem; color:rgba(255,255,255,0.3); line-height:1.9; margin-bottom:2rem; max-width:280px; }
+.foot-social { display:flex; gap:0.75rem; }
+.foot-social a {
+  width:36px; height:36px; border-radius:8px;
+  background:rgba(255,255,255,0.04); border:1px solid var(--borde);
+  display:flex; align-items:center; justify-content:center;
+  font-size:0.95rem; text-decoration:none; color:rgba(255,255,255,0.4);
+  transition:all .2s;
+}
+.foot-social a:hover { background:var(--verde); color:white; border-color:var(--verde); }
+.foot-col h4 {
+  font-size:0.65rem; font-weight:600; letter-spacing:0.22em;
+  text-transform:uppercase; color:rgba(255,255,255,0.2); margin-bottom:1.4rem;
+}
+.foot-col ul { list-style:none; display:flex; flex-direction:column; gap:0.6rem; }
+.foot-col li a {
+  font-size:0.83rem; color:rgba(255,255,255,0.4);
+  text-decoration:none; transition:color .2s;
+}
+.foot-col li a:hover { color:rgba(255,255,255,0.85); }
+.foot-bottom {
+  display:flex; justify-content:space-between; align-items:center;
+}
+.foot-bottom p { font-size:0.7rem; color:rgba(255,255,255,0.18); }
+
+/* WhatsApp float */
+.wa-float {
+  position:fixed; bottom:2rem; right:2rem; z-index:400;
+  width:54px; height:54px; border-radius:50%; background:#22c55e;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.5rem; text-decoration:none;
+  box-shadow:0 6px 24px rgba(34,197,94,0.4);
+  animation:wabounce 3.5s ease-in-out infinite;
+  transition:transform .3s;
+}
+.wa-float:hover { transform:scale(1.1) !important; animation:none; }
+@keyframes wabounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-7px)} }
+
+/* TIENDA */
+.section-tienda { background:var(--negro); padding:7rem 3.5rem; border-top:1px solid var(--borde); }
+.tienda-header { text-align:center; margin-bottom:4rem; }
+.tienda-sub { font-size:1rem; color:rgba(255,255,255,0.45); max-width:520px; margin:1rem auto 0; line-height:1.75; }
+.tienda-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.5rem; }
+.tienda-cat {
+  background:var(--carbon); border:1px solid var(--borde); border-radius:16px;
+  padding:2.5rem 2rem; text-align:center;
+  transition:border-color .3s, transform .3s;
+}
+.tienda-cat:hover { border-color:rgba(127,192,30,0.35); transform:translateY(-4px); }
+.tienda-cat-icon {
+  width:56px; height:56px; background:rgba(127,192,30,0.1); border-radius:14px;
+  display:flex; align-items:center; justify-content:center;
+  margin:0 auto 1.2rem; color:var(--lima);
+}
+.tienda-cat h3 { font-family:'Fraunces',serif; font-size:1.1rem; font-weight:700; color:white; margin-bottom:0.5rem; }
+.tienda-cat p { font-size:0.8rem; color:rgba(255,255,255,0.4); line-height:1.65; margin-bottom:1.2rem; }
+.tienda-badge {
+  font-size:0.6rem; font-weight:600; letter-spacing:0.18em; text-transform:uppercase;
+  background:rgba(232,84,26,0.12); color:var(--naranja);
+  border:1px solid rgba(232,84,26,0.25); border-radius:20px; padding:0.3rem 0.8rem;
+}
+
+/* NOSOTROS TEASER */
+.section-nos-teaser {
+  background:var(--carbon); border-top:1px solid var(--borde); border-bottom:1px solid var(--borde);
+  padding:5rem 3.5rem;
+}
+.nos-teaser-inner {
+  display:flex; align-items:center; justify-content:space-between; gap:3rem;
+  max-width:1400px; margin:0 auto;
+}
+.nos-teaser-eyebrow {
+  font-size:0.68rem; font-weight:600; letter-spacing:0.22em; text-transform:uppercase;
+  color:var(--celeste); display:flex; align-items:center; gap:0.6rem; margin-bottom:1rem;
+}
+.nos-teaser-eyebrow::before { content:''; width:24px; height:1.5px; background:var(--celeste); }
+.nos-teaser-title {
+  font-family:'Fraunces',serif; font-size:clamp(1.8rem,3vw,2.8rem);
+  font-weight:700; color:white; letter-spacing:-0.02em; margin-bottom:0.8rem;
+}
+.nos-teaser-title em { font-style:italic; font-weight:300; color:rgba(255,255,255,0.55); }
+.nos-teaser-text { font-size:0.95rem; color:rgba(255,255,255,0.45); line-height:1.8; max-width:540px; }
+.btn-nos {
+  display:inline-flex; align-items:center; gap:0.6rem; flex-shrink:0;
+  background:transparent; color:white; font-size:0.85rem; font-weight:600;
+  border:1px solid rgba(255,255,255,0.2); padding:0.9rem 1.8rem; border-radius:8px;
+  text-decoration:none; transition:all .3s; letter-spacing:0.04em; white-space:nowrap;
+}
+.btn-nos:hover { background:rgba(255,255,255,0.06); border-color:rgba(255,255,255,0.4); }
+
+/* CENTERING WRAPPER */
+.inner { max-width:1400px; margin:0 auto; width:100%; }
+
+/* REVEAL */
+.rv { opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease; }
+.rv.in { opacity:1; transform:translateY(0); }
+.rv.d1 { transition-delay:.1s; } .rv.d2 { transition-delay:.2s; }
+.rv.d3 { transition-delay:.3s; } .rv.d4 { transition-delay:.4s; }
+
+/* RESPONSIVE */
+@media (max-width:1100px) {
+  .hero-content { grid-template-columns:1fr; gap:3rem; }
+  .hero-right { display:none; }
+  .port-photo-grid { grid-template-columns:1fr 1fr; grid-template-rows:auto; }
+  .pg-card.tall { grid-row:span 1; }
+  .cont-inner { grid-template-columns:1fr; gap:3rem; }
+  .foot-top { grid-template-columns:1fr 1fr; gap:2.5rem; }
+  .tienda-grid { grid-template-columns:repeat(2,1fr); }
+  .nos-teaser-inner { flex-direction:column; align-items:flex-start; }
+}
+@media (max-width:720px) {
+  nav { padding:0 1.5rem; }
+  nav ul { display:none; }
+  .hero-content,
+  .section-portafolio, .section-tienda, .section-marcas,
+  .section-nos-teaser, .section-cta .cta-content,
+  .section-contacto, footer { padding-left:1.5rem; padding-right:1.5rem; }
+  .intro-strip { padding-left:1.5rem; padding-right:1.5rem; }
+  .intro-inner { grid-template-columns:1fr; }
+  .intro-divider { display:none; }
+  .port-photo-grid { grid-template-columns:1fr; }
+  .tienda-grid { grid-template-columns:1fr; }
+  .foot-top { grid-template-columns:1fr; }
+  .marcas-row { gap:2.5rem; }
+}
+</style>
+</head>
+<body>
+
+<div id="dot"></div>
+<div id="ring"></div>
+<a href="https://wa.me/522831055810" class="wa-float" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+
+<!-- ═══ NAV ═══ -->
+<nav id="nav">
+  <a href="#" class="nav-logo">
+    <div class="nav-logo-icon"><img src="logo_agro.png" alt="AgroDemeneghi"></div>
+  </a>
+  <ul>
+    <li><a href="#tienda">Tienda</a></li>
+    <li><a href="#portafolio">Portafolio</a></li>
+    <li><a href="nosotros.html">Nosotros</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+    <li><a href="https://wa.me/522831055810" class="nav-btn">Cotizar →</a></li>
+  </ul>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <div class="hero-img"></div>
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <div class="hero-tag-dot"></div>
+        <span class="hero-tag-text">Isla, Veracruz · Empresa Mexicana</span>
+      </div>
+      <h1 class="hero-title">
+        Soluciones agrícolas<br>
+        para el productor<br>
+        <em>veracruzano.</em>
+      </h1>
+      <p class="hero-desc">Agroquímicos, semillas certificadas, nutrición vegetal y tecnología de precisión. Todo lo que tu campo necesita para dar su mejor cosecha.</p>
+      <div class="hero-btns">
+        <a href="#portafolio" class="btn-a">Ver portafolio</a>
+        <a href="https://wa.me/522831055810" class="btn-b">Hablar con un asesor →</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats-panel">
+        <div class="stat-row">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 22c1.25-1.25 2.5-2.5 3.5-4 .7-1.07 1.5-2.5 2-4 1 2 2 4.5 3.5 6 2.33 2.33 5.5 4 8.5 4 .5-3-.5-6-2-8-1.5-2-3.5-3.5-6-4.5.5-1.5 1.5-3 3.5-4.5C13 6 11 4.5 9 5c-1.5.35-2.83 1.5-4 3C3.83 10.17 2 13.5 2 22z"/></svg></div>
+          <div>
+            <div class="stat-num lima">25</div>
+            <div class="stat-label">Años en el campo veracruzano</div>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></div>
+          <div>
+            <div class="stat-num">8</div>
+            <div class="stat-label">Líneas de productos y servicios</div>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+          <div>
+            <div class="stat-num celeste">100%</div>
+            <div class="stat-label">Productos con registro SENASICA</div>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+          <div>
+            <div class="stat-num naranja" style="font-size:0.85rem;font-family:'Inter',sans-serif;font-weight:600;">Km 70.8</div>
+            <div class="stat-label">Carretera Cd. Alemán–Sayula, Isla Ver.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+<!-- ═══ INTRO ═══ -->
+<div class="intro-strip">
+  <div class="intro-inner">
+    <div class="intro-item rv">
+      <strong><span class="accent">25</span></strong>
+      <p>Años de experiencia</p>
+    </div>
+    <div class="intro-divider"></div>
+    <div class="intro-item rv d1">
+      <strong>8</strong>
+      <p>Líneas de producto</p>
+    </div>
+    <div class="intro-divider"></div>
+    <div class="intro-item rv d2">
+      <strong><span class="accent">100%</span></strong>
+      <p>Certificados COFEPRIS</p>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TIENDA ═══ -->
+<section class="section-tienda" id="tienda">
+  <div class="inner">
+  <div class="tienda-header rv">
+    <div class="sh-eyebrow">Tienda en línea</div>
+    <h2 class="sh-title">Encuentra <em>lo que necesitas</em></h2>
+    <p class="tienda-sub">Explora nuestras categorías de productos. Pronto podrás ver el catálogo completo con precios y disponibilidad.</p>
+  </div>
+  <div class="tienda-grid rv d1">
+    <div class="tienda-cat">
+      <div class="tienda-cat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 12s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+      <h3>Agroquímicos</h3>
+      <p>Herbicidas, fungicidas e insecticidas con registro COFEPRIS.</p>
+      <span class="tienda-badge">Próximamente</span>
+    </div>
+    <div class="tienda-cat">
+      <div class="tienda-cat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 22c1.25-1.25 2.5-2.5 3.5-4 .7-1.07 1.5-2.5 2-4 1 2 2 4.5 3.5 6 2.33 2.33 5.5 4 8.5 4 .5-3-.5-6-2-8-1.5-2-3.5-3.5-6-4.5.5-1.5 1.5-3 3.5-4.5C13 6 11 4.5 9 5c-1.5.35-2.83 1.5-4 3C3.83 10.17 2 13.5 2 22z"/></svg></div>
+      <h3>Semillas</h3>
+      <p>Maíz, hortalizas y cereales certificados de alta germinación.</p>
+      <span class="tienda-badge">Próximamente</span>
+    </div>
+    <div class="tienda-cat">
+      <div class="tienda-cat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h18v4H3zM3 10h4v11H3zM17 10h4v11h-4zM10 10h4v11h-4z"/></svg></div>
+      <h3>Fertilizantes</h3>
+      <p>Nutrición vegetal, foliares y bioestimulantes para máximo rendimiento.</p>
+      <span class="tienda-badge">Próximamente</span>
+    </div>
+    <div class="tienda-cat">
+      <div class="tienda-cat-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg></div>
+      <h3>Equipos</h3>
+      <p>Kits GPS, drones agrícolas y tecnología de precisión para el campo.</p>
+      <span class="tienda-badge">Próximamente</span>
+    </div>
+  </div>
+  </div><!-- /inner -->
+</section>
+
+<!-- ═══ PORTAFOLIO ═══ -->
+<section class="section-portafolio" id="portafolio">
+  <div class="inner">
+  <div class="section-header rv">
+    <div class="sh-left">
+      <div class="sh-eyebrow">Productos y Servicios</div>
+      <h2 class="sh-title">Nuestro portafolio <em>completo</em></h2>
+    </div>
+    <a href="#contacto" class="sh-link">Solicitar cotización →</a>
+  </div>
+
+  <div class="port-photo-grid rv d1">
+    <!-- Tall left -->
+    <a href="#" class="pg-card tall">
+      <div class="pg-bg bg-maiz"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Semillas</span>
+        <div class="pg-name">Semillas de Maíz</div>
+        <div class="pg-desc">Híbridos de alto rendimiento adaptados al trópico. Resistencia a sequía y enfermedades foliares.</div>
+        <div class="pg-arrow">Ver productos →</div>
+      </div>
+    </a>
+    <!-- Right top row -->
+    <a href="#" class="pg-card">
+      <div class="pg-bg bg-hortalizas"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Semillas</span>
+        <div class="pg-name">Semillas de Hortalizas</div>
+        <div class="pg-desc">Chile, jitomate, calabaza, pepino y más con alta germinación.</div>
+        <div class="pg-arrow">Ver catálogo →</div>
+      </div>
+    </a>
+    <a href="#" class="pg-card">
+      <div class="pg-bg bg-nutricion"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Fertilización</span>
+        <div class="pg-name">Nutrición Vegetal y Biológicos</div>
+        <div class="pg-desc">Fertilizantes foliares y bioestimulantes para máximo potencial.</div>
+        <div class="pg-arrow">Conocer más →</div>
+      </div>
+    </a>
+    <!-- Right bottom row -->
+    <a href="#" class="pg-card">
+      <div class="pg-bg bg-proteccion"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Fitosanidad</span>
+        <div class="pg-name">Protección de Cultivos</div>
+        <div class="pg-desc">Herbicidas, fungicidas e insecticidas registrados COFEPRIS.</div>
+        <div class="pg-arrow">Ver productos →</div>
+      </div>
+    </a>
+    <a href="#" class="pg-card">
+      <div class="pg-bg bg-suelo"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Diagnóstico</span>
+        <div class="pg-name">Análisis de Suelo</div>
+        <div class="pg-desc">Resultados con recomendación personalizada de fertilización.</div>
+        <div class="pg-arrow">Solicitar →</div>
+      </div>
+    </a>
+  </div>
+
+  <!-- Segunda fila de cards -->
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--gris-oscuro);border-radius:16px;overflow:hidden;margin-top:1px;" class="rv d2">
+    <a href="#" class="pg-card" style="min-height:240px;">
+      <div class="pg-bg bg-gps"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Tecnología</span>
+        <div class="pg-name">Kit Autoguiado GPS</div>
+        <div class="pg-desc">Agricultura de precisión: reduce traslapes y ahorra insumos.</div>
+        <div class="pg-arrow">Ver equipos →</div>
+      </div>
+    </a>
+    <a href="#" class="pg-card" style="min-height:240px;">
+      <div class="pg-bg bg-financiamiento"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Apoyo Financiero</span>
+        <div class="pg-name">Financiamiento</div>
+        <div class="pg-desc">Compra hoy, paga cuando llegue la cosecha. Crédito accesible.</div>
+        <div class="pg-arrow">Conocer opciones →</div>
+      </div>
+    </a>
+    <a href="#" class="pg-card" style="min-height:240px;">
+      <div class="pg-bg bg-asesoria"></div>
+      <div class="pg-overlay"></div>
+      <div class="pg-content">
+        <span class="pg-tag">Servicio</span>
+        <div class="pg-name">Asesoría Agronómica</div>
+        <div class="pg-desc">Ingenieros con conocimiento del campo veracruzano. Visitas y seguimiento.</div>
+        <div class="pg-arrow">Agendar visita →</div>
+      </div>
+    </a>
+  </div>
+  </div><!-- /inner -->
+</section>
+
+<!-- ═══ NOSOTROS TEASER ═══ -->
+<section class="section-nos-teaser rv">
+  <div class="nos-teaser-inner">
+    <div>
+      <div class="nos-teaser-eyebrow">Quiénes somos</div>
+      <h2 class="nos-teaser-title">25 años al servicio <em>del campo mexicano.</em></h2>
+      <p class="nos-teaser-text">AgroDemeneghi nació en Isla, Veracruz con el compromiso de proveer agroquímicos e implementos agrícolas de excelente calidad. Somos el aliado que el productor moderno necesita.</p>
+    </div>
+    <a href="nosotros.html" class="btn-nos">Conocer más sobre nosotros →</a>
+  </div>
+</section>
+
+<!-- ═══ MARCAS ═══ -->
+<div class="section-marcas rv">
+  <div class="inner">
+    <div class="marcas-label">Marcas que distribuimos</div>
+    <div class="marcas-row">
+      <span class="marca-name">Pioneer</span>
+      <span class="marca-name">Syngenta</span>
+      <span class="marca-name">Bayer</span>
+      <span class="marca-name">BASF</span>
+      <span class="marca-name">Corteva</span>
+      <span class="marca-name">Yara</span>
+      <span class="marca-name">FMC</span>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ CTA ═══ -->
+<section class="section-cta">
+  <div class="cta-photo"></div>
+  <div class="cta-overlay"></div>
+  <div class="inner">
+  <div class="cta-content rv">
+    <div class="cta-tag">¿Listo para mejorar tu cosecha?</div>
+    <h2 class="cta-title">Habla hoy con<br>un <em>agrónomo.</em></h2>
+    <p class="cta-text">Conocemos el campo veracruzano. Cuéntanos tu cultivo, tus hectáreas y tus objetivos — te damos la solución exacta que necesitas.</p>
+    <div class="cta-actions">
+      <a href="https://wa.me/522831055810" class="btn-wa"><svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg> Escribir por WhatsApp</a>
+      <a href="#contacto" class="btn-outline"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/></svg> Llenar formulario</a>
+    </div>
+  </div>
+  </div><!-- /inner -->
+</section>
+
+<!-- ═══ CONTACTO ═══ -->
+<section class="section-contacto" id="contacto">
+  <div class="cont-inner">
+  <div class="cont-left rv">
+    <div class="cont-eyebrow">Contáctanos</div>
+    <h2 class="cont-title">Estamos en Isla, Veracruz.</h2>
+    <div class="cont-item">
+      <div class="cont-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div>
+        <h4>Dirección</h4>
+        <p>Carretera Cd. Alemán–Sayula Km 70.8<br>Isla, Veracruz, México</p>
+      </div>
+    </div>
+    <div class="cont-item">
+      <div class="cont-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></div>
+      <div>
+        <h4>WhatsApp</h4>
+        <a href="https://wa.me/522831055810">Escríbenos directamente</a>
+      </div>
+    </div>
+    <div class="cont-item">
+      <div class="cont-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></div>
+      <div>
+        <h4>Facebook</h4>
+        <a href="https://facebook.com/agrodemeneghi" target="_blank">AgroDemeneghi Oficial</a>
+      </div>
+    </div>
+    <div class="cont-item">
+      <div class="cont-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></div>
+      <div>
+        <h4>Instagram</h4>
+        <a href="https://instagram.com/agrodemeneghi" target="_blank">@agrodemeneghi</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="form-box rv d2">
+    <div class="form-box-title">Solicita una cotización</div>
+    <div class="form-box-sub">Te contactamos en menos de 24 horas hábiles</div>
+    <div class="fg-2">
+      <div class="fg"><label>Nombre</label><input type="text" placeholder="Tu nombre"></div>
+      <div class="fg"><label>Teléfono</label><input type="tel" placeholder="(271) 000-0000"></div>
+    </div>
+    <div class="fg">
+      <label>Producto de interés</label>
+      <select>
+        <option value="">Selecciona...</option>
+        <option>Semillas de Maíz</option>
+        <option>Semillas de Hortalizas</option>
+        <option>Nutrición Vegetal y Biológicos</option>
+        <option>Protección de Cultivos</option>
+        <option>Análisis de Suelo</option>
+        <option>Kit Autoguiado GPS</option>
+        <option>Financiamiento</option>
+        <option>Asesoría Agronómica</option>
+      </select>
+    </div>
+    <div class="fg">
+      <label>Mensaje</label>
+      <textarea placeholder="Cuéntanos sobre tu cultivo, hectáreas y lo que necesitas..."></textarea>
+    </div>
+    <button class="btn-submit" id="sbtn">Enviar solicitud</button>
+  </div>
+  </div><!-- /cont-inner -->
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="inner">
+  <div class="foot-top">
+    <div>
+      <div class="foot-logo">Agro<span>Demeneghi</span></div>
+      <div class="foot-tagline">Isla, Veracruz · Desde el campo</div>
+      <p class="foot-desc">Empresa mexicana dedicada a proveer agroquímicos e implementos agrícolas de excelente calidad para el productor mexicano.</p>
+      <div class="foot-social">
+        <a href="https://facebook.com/agrodemeneghi" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a href="https://instagram.com/agrodemeneghi" target="_blank"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a href="https://wa.me/522831055810"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h4>Portafolio</h4>
+      <ul>
+        <li><a href="#">Semillas de Maíz</a></li>
+        <li><a href="#">Semillas de Hortalizas</a></li>
+        <li><a href="#">Nutrición y Biológicos</a></li>
+        <li><a href="#">Protección de Cultivos</a></li>
+        <li><a href="#">Análisis de Suelo</a></li>
+        <li><a href="#">Kit GPS</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Empresa</h4>
+      <ul>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="#">Financiamiento</a></li>
+        <li><a href="#">Blog agrícola</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="#">Isla, Veracruz</a></li>
+        <li><a href="https://wa.me/522831055810">WhatsApp</a></li>
+        <li><a href="https://facebook.com/agrodemeneghi">Facebook</a></li>
+        <li><a href="https://instagram.com/agrodemeneghi">Instagram</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <p>© 2025 AgroDemeneghi® — Isla, Veracruz. Todos los derechos reservados.</p>
+    <p style="color:rgba(255,255,255,0.15)">Hecho para el campo mexicano</p>
+  </div>
+  </div><!-- /inner -->
+</footer>
+
+<script>
+/* Cursor */
+const dot=document.getElementById('dot'), ring=document.getElementById('ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{ mx=e.clientX; my=e.clientY; dot.style.left=mx+'px'; dot.style.top=my+'px'; });
+(function loop(){ rx+=(mx-rx)*.13; ry+=(my-ry)*.13; ring.style.left=rx+'px'; ring.style.top=ry+'px'; requestAnimationFrame(loop); })();
+document.querySelectorAll('a,button,.pg-card').forEach(el=>{
+  el.addEventListener('mouseenter',()=>ring.classList.add('big'));
+  el.addEventListener('mouseleave',()=>ring.classList.remove('big'));
+});
+
+/* Nav scroll */
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled', window.scrollY>40);
+});
+
+/* Reveal */
+const obs=new IntersectionObserver(entries=>entries.forEach(e=>{
+  if(e.isIntersecting) e.target.classList.add('in');
+}),{threshold:0.1});
+document.querySelectorAll('.rv').forEach(el=>obs.observe(el));
+
+/* Form submit */
+document.getElementById('sbtn').addEventListener('click',function(){
+  this.textContent='✓ Solicitud enviada';
+  this.style.background='#3d8a26';
+  setTimeout(()=>{ this.textContent='Enviar solicitud'; this.style.background=''; },3000);
+});
+</script>
+</body>
+</html>

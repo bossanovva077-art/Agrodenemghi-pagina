@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda — AgroDemeneghi · Isla, Veracruz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,700;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .page-hero {
+      min-height:32vh; background:var(--carbon);
+      display:flex; align-items:flex-end; justify-content:flex-start;
+      padding:7rem 3.5rem 3rem; border-bottom:1px solid var(--borde);
+    }
+    .page-hero-inner { max-width:1200px; width:100%; }
+    .page-hero-eyebrow {
+      font-size:0.68rem; font-weight:600; letter-spacing:0.22em; text-transform:uppercase;
+      color:var(--verde); display:flex; align-items:center; gap:0.6rem; margin-bottom:1rem;
+    }
+    .page-hero-eyebrow::before { content:''; width:24px; height:1.5px; background:var(--verde); }
+    .page-hero h1 {
+      font-family:'Fraunces',serif; font-size:clamp(2rem,4vw,3rem);
+      color:var(--texto); margin-bottom:0.5rem; font-weight:700; letter-spacing:-0.02em;
+    }
+    .page-hero p { color:var(--gris-texto); font-size:0.95rem; max-width:520px; line-height:1.7; }
+
+    .tienda-catalog { max-width:1200px; margin:0 auto; padding:3rem 1.5rem 5rem; }
+
+    /* Tabs de categorías */
+    .cat-tabs {
+      display:flex; flex-wrap:wrap; gap:0.5rem; margin-bottom:2.5rem;
+      padding-bottom:1.5rem; border-bottom:1px solid var(--borde);
+    }
+    .cat-tab {
+      font-size:0.78rem; font-weight:600; padding:0.45rem 1rem; border-radius:20px;
+      border:1px solid var(--borde); background:var(--blanco); color:var(--gris-texto);
+      cursor:pointer; text-decoration:none; transition:all .2s; white-space:nowrap;
+      display:inline-flex; align-items:center; gap:0.3rem;
+    }
+    .cat-tab:hover { border-color:var(--verde); color:var(--verde); background:rgba(45,110,30,0.04); }
+    .cat-tab.active { background:var(--verde); color:white; border-color:var(--verde); }
+    .cat-tab .cnt { font-size:0.68rem; opacity:0.75; }
+
+    /* Vista general de categorías (sin filtro) */
+    .cat-overview-grid {
+      display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-bottom:3rem;
+    }
+    .cat-overview-card {
+      background:var(--blanco); border:1px solid var(--borde); border-radius:16px;
+      padding:2.2rem 1.8rem; text-decoration:none; display:block; transition:all .3s;
+    }
+    .cat-overview-card:hover {
+      border-color:rgba(45,110,30,0.3); transform:translateY(-4px);
+      box-shadow:0 10px 32px rgba(0,0,0,0.07);
+    }
+    .cat-icon-box {
+      width:54px; height:54px; background:rgba(45,110,30,0.08); border-radius:14px;
+      display:flex; align-items:center; justify-content:center;
+      font-size:1.6rem; margin-bottom:1.2rem;
+    }
+    .cat-overview-card h3 {
+      font-family:'Fraunces',serif; font-size:1.15rem; color:var(--texto);
+      margin-bottom:0.5rem; font-weight:700;
+    }
+    .cat-overview-card p { font-size:0.82rem; color:var(--gris-texto); line-height:1.65; margin-bottom:1rem; }
+    .cat-count {
+      font-size:0.7rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;
+      color:var(--verde); background:rgba(45,110,30,0.08); border:1px solid rgba(45,110,30,0.2);
+      display:inline-block; padding:0.25rem 0.7rem; border-radius:10px;
+    }
+
+    /* Grid de productos */
+    .tienda-cat-header { margin-bottom:2rem; }
+    .tienda-cat-name {
+      font-family:'Fraunces',serif; font-size:1.7rem; color:var(--texto);
+      margin-bottom:0.4rem; font-weight:700; letter-spacing:-0.01em;
+    }
+    .tienda-cat-desc { font-size:0.9rem; color:var(--gris-texto); line-height:1.7; }
+
+    .tienda-grid-page {
+      display:grid; grid-template-columns:repeat(auto-fill, minmax(210px,1fr)); gap:1.1rem;
+    }
+    .tienda-product {
+      background:var(--blanco); border:1px solid var(--borde); border-radius:12px;
+      padding:1.4rem 1.2rem; transition:all .25s;
+      display:flex; flex-direction:column; gap:0.9rem;
+    }
+    .tienda-product:hover {
+      border-color:rgba(45,110,30,0.3); box-shadow:0 6px 20px rgba(0,0,0,0.07);
+    }
+    .tienda-product h3 {
+      font-family:'Fraunces',serif; font-size:0.96rem; color:var(--texto);
+      margin:0; line-height:1.35; flex:1;
+    }
+    .tienda-product .wa-btn {
+      display:inline-flex; align-items:center; gap:0.4rem;
+      background:var(--verde); color:white; font-size:0.74rem; font-weight:700;
+      padding:0.5rem 0.9rem; border-radius:6px; text-decoration:none;
+      transition:background .2s; letter-spacing:0.03em; margin-top:auto;
+    }
+    .tienda-product .wa-btn:hover { background:var(--verde-vivo); }
+
+    .tienda-back-btn {
+      display:inline-flex; align-items:center; gap:0.4rem; margin-bottom:2rem;
+      font-size:0.82rem; font-weight:500; color:var(--gris-texto);
+      text-decoration:none; transition:color .2s;
+    }
+    .tienda-back-btn:hover { color:var(--verde); }
+
+    .tienda-cta {
+      text-align:center; margin-top:4rem; padding:2.5rem 2rem;
+      background:var(--carbon); border-radius:16px; border:1px solid var(--borde);
+    }
+    .tienda-cta p { color:var(--gris-texto); margin-bottom:1.2rem; font-size:0.95rem; }
+    .tienda-cta a {
+      display:inline-flex; align-items:center; gap:0.5rem;
+      background:#22c55e; color:white; padding:0.9rem 1.8rem;
+      border-radius:8px; text-decoration:none; font-weight:700; font-size:0.88rem;
+      transition:background .2s;
+    }
+    .tienda-cta a:hover { background:#16a34a; }
+
+    @media (max-width:900px) { .cat-overview-grid { grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:600px) {
+      .cat-overview-grid { grid-template-columns:1fr; }
+      .page-hero { padding:6rem 1.5rem 2rem; }
+      .tienda-catalog { padding:2rem 1rem 4rem; }
+    }
+  </style>
+</head>
+<body>
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">
+          <img src="./logo_agro.png" alt="AgroDemeneghi" onerror="this.style.display='none'; this.nextElementSibling.classList.add('show');">
+          <span class="nav-logo-svg">Agro<span>Demeneghi</span></span>
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <ul class="nav-menu">
+        <li><a href="index.html#tienda">Tienda</a></li>
+        <li><a href="index.html#portafolio">Portafolio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a href="https://wa.me/522831055810" class="nav-btn">Cotizar →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <div class="page-hero-eyebrow">Catálogo de productos</div>
+      <h1 id="tienda-titulo">Tienda AgroDemeneghi</h1>
+      <p id="tienda-subtitulo">226 productos en 6 categorías · Isla, Veracruz</p>
+    </div>
+  </section>
+
+  <main class="tienda-catalog">
+    <div class="cat-tabs" id="cat-tabs"></div>
+    <div id="tienda-contenido"></div>
+
+    <div class="tienda-cta">
+      <p>¿Quieres precio por volumen o no encuentras lo que buscas?</p>
+      <a href="https://wa.me/522831055810" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+        Cotizar por WhatsApp
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <div class="foot-bottom" style="border:none; padding-top:0;">
+        <p>© 2025 AgroDemeneghi® — Isla, Veracruz.</p>
+        <p><a href="index.html" style="color:var(--gris-texto);">← Volver al inicio</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+  (function() {
+    var categorias = {
+      herbicidas: {
+        nombre: 'Herbicidas',
+        emoji: '🌿',
+        desc: 'Control de malezas y arvenses. Productos con registro COFEPRIS/SENASICA.',
+        productos: [
+          'ALIEN 60% GD','AMETREX 80 WG','BARBET 720 SA','BATAM',
+          'CAYAANA 41% LS','CAYAANA 75% GR','CELEBRIS OD','CELEBRIS PACK',
+          'DOMINUS 800 DE 656GRS','DURMINA 40 SC','DURMINA 800 SOLID','DURMINA SUPER 28% SL',
+          'GALANT ULTRA','GALATHOS WG','IXI 25%','JUPITER 40% CE',
+          'KARMEX 80 XP','KOMODOR 200 CE','KOMODOR 280 CE','LINAJE 70% PH',
+          'ORUS 101 26% SC','ORUS MAX 96% GD','PARDO 90% PS','PASTAR D',
+          'PASTAR ULTRA','POLAR 90','PRYLLA','QUATRO 200',
+          'QUERKUS SMART SELECT','RAIZAL 400','RANMAN','RAPTOR 20% GD',
+          'RAYOQUAT 25% SC','SELEC ULTRA','SEMPER SC','SENCOR SC480',
+          'SHADOW 240 CE','SOUL DIFEN SC','STRATEGY 25% CE','SULTRON 725',
+          'TACOMA','TARANG ULTRA','TORDON XT','TRONADOR',
+          'UNIURON','WHACK'
+        ]
+      },
+      insecticidas: {
+        nombre: 'Insecticidas',
+        emoji: '🐛',
+        desc: 'Control de insectos plaga. Todos con registro SENASICA.',
+        productos: [
+          'ALICANTE 38% CE','ALICANTE CE','ARROW 80% GD','ASPID MAX 300',
+          'BAVARON 1.80%','BAVARON AMARILLA 1.80% CE','BAVARON MAX 3.71% CE','BELT SC480',
+          'BOTMIDY','BRIDON 100 PH','BRIDON 500 PH','BULLTERRIER 4%',
+          'CLAVIS SC480','CLAVIS SC481','CONFIDOR BLUE SC350','CONVEY COMBINADO',
+          'CURBIX SC200','DECIS FORTE EC100','DEMOLITION PACK','DEMON',
+          'DIAZOL 600EW','FIDATO','GARGOLA 48%','JABALI 80%',
+          'KUKULCAN 41CS','LAUDIS+DYNE-AMIC KL','LEGACY','MALAT 1000 BANDA AZUL',
+          'MALAT 1000 VERDE','MANTARRAYA','MASAI 350GRS','MASAI DUO SC',
+          'MULTITRON','MURALLA MAX','NEW LEVERAGE OD85','NISRUT',
+          'ORION AGAVE 700','OXTRO','PALGUS','PIRAÑA 340 CE',
+          'RAMPAGE 35% GD','REGENT 4 SC','RIMON 100 EC','RINO DUO SC',
+          'RUMBA','SCARLET 180 EC','SHENZI 200 CS','SIVANTO PRIME SL200',
+          'STAR GOLD 7G','TEGA','TOGAR MAX','TOMAHAWK 200 CE',
+          'UNIPRID 8G','VYDATE C-LV'
+        ]
+      },
+      fungicidas: {
+        nombre: 'Fungicidas',
+        emoji: '🍄',
+        desc: 'Protección contra enfermedades fúngicas. Sistémicos y de contacto.',
+        productos: [
+          'ALIETTE (CV) WG80','ANTRACOL WP70','APROACH POWER','BUMPER 25 CE',
+          'CONSENTO (CV) SC450','CONSIST MAX SC500','CUPRAVIT HYDRO WP50','CUPROFIX DISPERSS',
+          'GLOBTYL-AL 80 WDG','KASUGLOB 4% SL','MAGNATUS FOSETYL','PREVICUR ENERGY SL840',
+          'RAINVAR','SEMEVIN FS350','SERENADE ASO','SUPERHIDRO',
+          'TWINSTAR XTRA'
+        ]
+      },
+      fertilizantes: {
+        nombre: 'Fertilizantes',
+        emoji: '🌱',
+        desc: 'Nutrición vegetal completa: foliares, granulados, quelatos y bionutrición.',
+        productos: [
+          'AGREX ABC','AGREX F','AGREX RP','AGRI BAT',
+          'AGROPLEX B-Mo','AGROPLEX Ca','APOLO','BAYFOLAN FORTE SL11',
+          'BAYFOLAN SOLIDO','BIOARRANQUE 8-24/25/26','BIOGIB SOLUBLE','BIOGIB UVA',
+          'CARBON 046','CARBON 046 CR','CARBON BM8','CORON',
+          'DUTEL MAX','Elemax ENC 11-8-5+EM','ETILENO PRAXAIR','EXCELGROW',
+          'FACTOR COLOIDAL EKO + AGRI BAT','FERTIGRO 8-24-0','FOGONERO','GROFOL 20-30-10',
+          'GROFOL 7-25-0 L','Grounded','HUMIPLEX 8G ESFERICO','HUMIPLEX R',
+          'INEX-A','K-FOL','K-TIONIC','K3',
+          'LPG456','MAINSTAY CALCIO','MASTER CALCIO BZN','MASTERCOP SC',
+          'MAXIENGORDE','MYCOUP ACTIV BIOLOG','Nucleos O-phos 8-24-00','PILATUS',
+          'PINAFULL','POLIQUE Fe','POLIQUEL BORO','POLIQUEL CALCIO',
+          'POLIQUEL Fe','POLIQUEL MULTI','POLIQUEL Zn','RESID MG',
+          'ROOTEX','SILEX','SUPER GREEN 20-30-10 PS','SUPRA B',
+          'SUPRA CARB PLUS + AGRI BAT','SUPRA ENGORDE','SUPRA Fe','SUPRA HARD',
+          'SUPRA MG','Tracite 2-00-25','TRICHOSYM BIO','UTRISHA BAGPET',
+          'VITASOIL','VOLTAN','YUCATECH'
+        ]
+      },
+      bioestimulantes: {
+        nombre: 'Bioestimulantes',
+        emoji: '🌳',
+        desc: 'Mejora de arraigo, resistencia al estrés y productividad del cultivo.',
+        productos: [
+          'ACIGGIB 10% ReactMAX','AGROMIL 5 AdStrong','AGROMIL PLUS REACT MAXX','AV5G',
+          'BACTRIX','BIOFRUT','BIONEX','BIOZYME',
+          'CYSTAR','ETHREL SL240','FOLTRON','JUNIPERUS STRESS OFF',
+          'NAUTILUS','NOVATHREL','PAQ ARRANQUE K-T NEW','PAQ CEREALES 1 HA K-T NEW',
+          'PAQ CEREALES 2 HA K-T NEW','PAQUETE CAÑOTAS 2','PLAN-T','PLANTHREL 480',
+          'PLANTHREL 720','POWERFULL','PROGIBB 40% GS','PURSHADE',
+          'RETAIN','ROOTING','SILWET MAXX','STYRON',
+          'SUMAGROW','SUPRA HORMONAL','SUPRA ROOT','SUPRA START'
+        ]
+      },
+      equipo: {
+        nombre: 'Equipo de Aspersión',
+        emoji: '💧',
+        desc: 'Aspersoras manuales, motorizadas y bombas de precisión para campo.',
+        productos: [
+          'ASPERSORA 425 15L','ASPERSORA A P/TRACTOR SWISSMEX 600L','ASPERSORA COSMOS 15L',
+          'ASPERSORA GLORIA 15L','ASPERSORA MANUAL LOLA SAFE 20L','ASPERSORA MANUAL PACTO 20L',
+          'ASPERSORA MANUAL SOLA 15L','ASPERSORA MOTORIZADA AGRICOLA 2T/25L',
+          'ASPERSORA MOTORIZADA AGRICOLA 4T/25L','ASPERSORA SWISSMEX 15L',
+          'BOMBA AGRICOLA DE PRECISION KAPPA 43 C1'
+        ]
+      }
+    };
+
+    var catKeys = Object.keys(categorias);
+    var totalProductos = catKeys.reduce(function(s,k){ return s + categorias[k].productos.length; }, 0);
+    var params = new URLSearchParams(window.location.search);
+    var catActual = params.get('cat') || '';
+
+    /* Construir tabs */
+    var tabsEl = document.getElementById('cat-tabs');
+    var html = '<a href="tienda.html" class="cat-tab' + (!catActual ? ' active' : '') + '">Todos <span class="cnt">(' + totalProductos + ')</span></a>';
+    catKeys.forEach(function(k) {
+      var c = categorias[k];
+      html += '<a href="tienda.html?cat=' + k + '" class="cat-tab' + (catActual === k ? ' active' : '') + '">'
+            + c.emoji + ' ' + c.nombre
+            + ' <span class="cnt">(' + c.productos.length + ')</span></a>';
+    });
+    tabsEl.innerHTML = html;
+
+    var contenidoEl = document.getElementById('tienda-contenido');
+    var tituloEl    = document.getElementById('tienda-titulo');
+    var subEl       = document.getElementById('tienda-subtitulo');
+
+    if (catActual && categorias[catActual]) {
+      /* Vista de categoría específica */
+      var cat = categorias[catActual];
+      tituloEl.textContent = cat.nombre;
+      subEl.textContent    = cat.productos.length + ' productos · ' + cat.desc;
+
+      var h = '<a href="tienda.html" class="tienda-back-btn">← Todas las categorías</a>';
+      h += '<div class="tienda-cat-header">'
+         + '<div class="tienda-cat-name">' + cat.emoji + ' ' + cat.nombre + '</div>'
+         + '<div class="tienda-cat-desc">' + cat.desc + '</div>'
+         + '</div>';
+      h += '<div class="tienda-grid-page">';
+      cat.productos.forEach(function(p) {
+        var wa = 'https://wa.me/522831055810?text=' + encodeURIComponent('Hola, me interesa cotizar: ' + p + ' — AgroDemeneghi');
+        h += '<div class="tienda-product">'
+           + '<h3>' + p + '</h3>'
+           + '<a class="wa-btn" href="' + wa + '" target="_blank" rel="noopener">'
+           + '<svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>'
+           + 'Cotizar →'
+           + '</a>'
+           + '</div>';
+      });
+      h += '</div>';
+      contenidoEl.innerHTML = h;
+
+    } else {
+      /* Vista general: tarjetas de categoría */
+      tituloEl.textContent = 'Catálogo de Productos';
+      subEl.textContent    = totalProductos + ' productos en 6 categorías · Isla, Veracruz';
+
+      var h = '<div class="cat-overview-grid">';
+      catKeys.forEach(function(k) {
+        var c = categorias[k];
+        h += '<a href="tienda.html?cat=' + k + '" class="cat-overview-card">'
+           + '<div class="cat-icon-box">' + c.emoji + '</div>'
+           + '<h3>' + c.nombre + '</h3>'
+           + '<p>' + c.desc + '</p>'
+           + '<span class="cat-count">' + c.productos.length + ' productos</span>'
+           + '</a>';
+      });
+      h += '</div>';
+      contenidoEl.innerHTML = h;
+    }
+  })();
+  </script>
+</body>
+</html>

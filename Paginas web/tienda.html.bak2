@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalogo — AgroDemeneghi · Isla, Veracruz</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;1,9..144,300&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#2d6e1e;--verde-vivo:#3d8a26;--lima:#7fc01e;--bg:#f5f7f3;--borde:rgba(0,0,0,0.09);--texto:#192218;--gris-texto:#5c6b54;}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--texto);overflow-x:hidden;}
+nav{position:fixed;top:0;width:100%;z-index:500;height:70px;padding:0 3.5rem;background:rgba(255,255,255,0.97);backdrop-filter:blur(20px);border-bottom:1px solid var(--borde);}
+.nav-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:100%;}
+.nav-logo{display:flex;align-items:center;text-decoration:none;}
+.nav-logo img{height:44px;max-width:200px;object-fit:contain;}
+nav ul{list-style:none;display:flex;align-items:center;gap:0.25rem;}
+nav ul li a{font-size:0.8rem;font-weight:500;color:rgba(25,34,24,0.65);text-decoration:none;padding:0.5rem 0.9rem;border-radius:6px;transition:all .2s;}
+nav ul li a:hover,nav ul li a.active{color:var(--texto);background:rgba(0,0,0,0.05);}
+.nav-btn{background:var(--verde)!important;color:white!important;font-weight:600!important;padding:0.5rem 1.2rem!important;border-radius:6px!important;}
+.nav-btn:hover{background:var(--verde-vivo)!important;}
+.hero{padding-top:70px;background:linear-gradient(135deg,#1a3d10 0%,#2d6e1e 50%,#4a9e2e 100%);color:white;padding-bottom:3rem;}
+.hero-inner{max-width:1400px;margin:0 auto;padding:4rem 3.5rem 2rem;}
+.hero-eyebrow{font-size:0.68rem;font-weight:600;letter-spacing:0.22em;text-transform:uppercase;color:var(--lima);display:flex;align-items:center;gap:0.6rem;margin-bottom:1rem;}
+.hero-eyebrow::before{content:'';width:24px;height:1.5px;background:var(--lima);}
+.hero-title{font-family:'Fraunces',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;line-height:1.1;margin-bottom:0.75rem;}
+.hero-title em{font-style:italic;font-weight:300;color:var(--lima);}
+.hero-sub{font-size:0.95rem;opacity:0.8;line-height:1.7;max-width:520px;margin-bottom:2rem;}
+.hero-search{position:relative;max-width:560px;}
+.hero-search input{width:100%;padding:1rem 1rem 1rem 3rem;border-radius:12px;font-size:0.95rem;background:rgba(255,255,255,0.15);backdrop-filter:blur(10px);color:white;outline:none;border:1px solid rgba(255,255,255,0.25);transition:all .2s;}
+.hero-search input::placeholder{color:rgba(255,255,255,0.6);}
+.hero-search input:focus{background:rgba(255,255,255,0.25);border-color:var(--lima);}
+.search-ico{position:absolute;left:1rem;top:50%;transform:translateY(-50%);opacity:0.7;pointer-events:none;}
+.hero-stats{display:flex;gap:2.5rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stat span{font-size:1.6rem;font-weight:700;display:block;color:var(--lima);}
+.hero-stat small{font-size:0.75rem;opacity:0.7;text-transform:uppercase;letter-spacing:0.1em;}
+.main-wrap{max-width:1400px;margin:0 auto;padding:2rem 3.5rem;display:grid;grid-template-columns:240px 1fr;gap:2rem;align-items:start;}
+.sidebar{position:sticky;top:90px;}
+.sidebar-title{font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gris-texto);margin-bottom:0.75rem;padding:0 0.5rem;}
+.cat-btn{width:100%;display:flex;align-items:center;gap:0.75rem;padding:0.6rem 0.75rem;border:none;background:transparent;border-radius:8px;cursor:pointer;transition:all .2s;text-align:left;margin-bottom:2px;}
+.cat-btn:hover{background:rgba(0,0,0,0.05);}
+.cat-btn.active{background:white;box-shadow:0 1px 4px rgba(0,0,0,0.1);}
+.cat-badge{width:26px;height:26px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:0.65rem;font-weight:800;color:white;flex-shrink:0;}
+.cat-label{font-size:0.82rem;font-weight:500;color:var(--texto);flex:1;}
+.cat-count{font-size:0.7rem;font-weight:600;color:var(--gris-texto);background:rgba(0,0,0,0.06);padding:2px 6px;border-radius:10px;}
+.cat-btn.active .cat-count{background:var(--lima);color:white;}
+.sidebar-divider{height:1px;background:var(--borde);margin:1rem 0;}
+.cult-title{font-size:0.65rem;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--gris-texto);margin-bottom:0.75rem;padding:0 0.5rem;}
+.cult-btns{display:flex;flex-wrap:wrap;gap:0.4rem;padding:0 0.25rem;}
+.cult-btn{font-size:0.72rem;font-weight:500;padding:4px 10px;border-radius:20px;border:1px solid var(--borde);background:white;cursor:pointer;transition:all .2s;color:var(--gris-texto);}
+.cult-btn.active{background:var(--verde);color:white;border-color:var(--verde);}
+.cult-btn:hover:not(.active){border-color:var(--verde);color:var(--verde);}
+.products-area{min-width:0;}
+.area-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1rem;flex-wrap:wrap;gap:0.5rem;}
+.area-title{font-family:'Fraunces',serif;font-size:1.4rem;font-weight:700;}
+.results-count{font-size:0.8rem;color:var(--gris-texto);}
+.sub-chips{display:flex;flex-wrap:wrap;gap:0.4rem;margin-bottom:1.25rem;}
+.sub-chip{font-size:0.72rem;font-weight:500;padding:5px 12px;border-radius:20px;border:1px solid var(--borde);background:white;cursor:pointer;transition:all .2s;color:var(--gris-texto);}
+.sub-chip.active{background:var(--verde);color:white;border-color:var(--verde);}
+.sub-chip:hover:not(.active){border-color:var(--verde);color:var(--verde);}
+.chip-todos{font-weight:600;}
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.25rem;}
+.prod-card{background:white;border-radius:14px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,0.08);transition:all .25s;border:1px solid var(--borde);}
+.prod-card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,0.13);}
+.prod-img{height:130px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;}
+.prod-img-icon{display:flex;align-items:center;justify-content:center;width:100%;height:100%;}
+.prod-img-letter{font-size:3rem;font-weight:900;opacity:0.1;position:absolute;right:10px;bottom:2px;line-height:1;}
+.prod-body{padding:0.9rem;}
+.prod-grupo-tag{font-size:0.62rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;margin-bottom:0.35rem;display:block;}
+.prod-nombre{font-size:0.875rem;font-weight:600;line-height:1.35;color:var(--texto);margin-bottom:0.3rem;}
+.prod-ia{font-size:0.71rem;color:var(--gris-texto);margin-bottom:0.55rem;font-style:italic;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1em;}
+.prod-pres{font-size:0.62rem;color:#aaa;margin-bottom:0.45rem;}
+.prod-cultivos{display:flex;flex-wrap:wrap;gap:3px;margin-bottom:0.75rem;min-height:18px;}
+.cult-tag{font-size:0.6rem;font-weight:600;padding:2px 7px;border-radius:10px;background:rgba(0,0,0,0.06);color:var(--gris-texto);}
+.prod-btn{display:block;text-align:center;background:var(--verde);color:white;font-size:0.75rem;font-weight:600;padding:0.5rem;border-radius:8px;text-decoration:none;transition:background .2s;}
+.prod-btn:hover{background:var(--verde-vivo);}
+.no-results{grid-column:1/-1;text-align:center;padding:4rem 2rem;color:var(--gris-texto);}
+.no-results h3{font-family:'Fraunces',serif;font-size:1.5rem;margin-bottom:0.5rem;}
+footer{background:#f0f2ed;border-top:1px solid var(--borde);padding:2rem 3.5rem;margin-top:4rem;}
+.foot-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;}
+.foot-logo-img{height:40px;object-fit:contain;}
+.foot-copy{font-size:0.78rem;color:var(--gris-texto);}
+.foot-back{font-size:0.78rem;color:var(--verde);font-weight:600;text-decoration:none;}
+@media(max-width:900px){
+  .main-wrap{grid-template-columns:1fr;padding:1.5rem;}
+  .sidebar{position:static;display:flex;flex-wrap:wrap;gap:0.4rem;}
+  .sidebar-title,.sidebar-divider,.cult-title,.cult-btns{display:none;}
+  .cat-btn{width:auto;padding:0.4rem 0.75rem;background:white;border:1px solid var(--borde);border-radius:20px;}
+  .cat-btn.active{background:var(--verde);}
+  .cat-btn.active .cat-label{color:white;}
+  .cat-btn.active .cat-count{background:rgba(255,255,255,0.25);}
+  .cat-badge{display:none;}
+  .hero-inner{padding:3rem 1.5rem 1.5rem;}
+  nav{padding:0 1.5rem;}
+  footer{padding:1.5rem;}
+}
+@media(max-width:600px){.prod-grid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));}.hero-stats{gap:1.5rem;}}
+</style>
+</head>
+<body>
+<nav id="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo"><img src="logo_agro.png" alt="AgroDemeneghi"></a>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="tienda.html" class="active">Catalogo</a></li>
+      <li><a href="nosotros.html">Nosotros</a></li>
+      <li><a href="index.html#contacto">Contacto</a></li>
+      <li><a href="https://wa.me/522831055810" class="nav-btn">Cotizar</a></li>
+    </ul>
+  </div>
+</nav>
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Catalogo completo</div>
+    <h1 class="hero-title">Todo lo que tu campo <em>necesita.</em></h1>
+    <p class="hero-sub">Explora mas de 268 productos. Filtra por categoria, cultivo o ingrediente activo y cotiza directo por WhatsApp.</p>
+    <div class="hero-search">
+      <svg class="search-ico" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="search-input" placeholder="Buscar producto o ingrediente activo..." oninput="filtrar()">
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><span>268</span><small>Productos</small></div>
+      <div class="hero-stat"><span>8</span><small>Categorias</small></div>
+      <div class="hero-stat"><span>8</span><small>Cultivos</small></div>
+    </div>
+  </div>
+</section>
+<div class="main-wrap">
+  <aside class="sidebar">
+    <div class="sidebar-title">Categorias</div>
+    <button class="cat-btn active" data-grupo="TODOS" onclick="setGrupo('TODOS')">
+      <span class="cat-badge" style="background:#374151">T</span>
+      <span class="cat-label">Todos</span>
+      <span class="cat-count">268</span>
+    </button>
+<button class="cat-btn" data-grupo="NUTRICION" onclick="setGrupo('NUTRICION')"><span class="cat-badge" style="background:#2d6e1e">N</span><span class="cat-label">Nutricion</span><span class="cat-count">81</span></button>
+<button class="cat-btn" data-grupo="FUNGICIDA" onclick="setGrupo('FUNGICIDA')"><span class="cat-badge" style="background:#7c3d0a">F</span><span class="cat-label">Fungicidas</span><span class="cat-count">37</span></button>
+<button class="cat-btn" data-grupo="HERBICIDA" onclick="setGrupo('HERBICIDA')"><span class="cat-badge" style="background:#4d7a0a">H</span><span class="cat-label">Herbicidas</span><span class="cat-count">45</span></button>
+<button class="cat-btn" data-grupo="INSECTICIDA" onclick="setGrupo('INSECTICIDA')"><span class="cat-badge" style="background:#c2410c">I</span><span class="cat-label">Insecticidas</span><span class="cat-count">63</span></button>
+<button class="cat-btn" data-grupo="BACTERICIDA" onclick="setGrupo('BACTERICIDA')"><span class="cat-badge" style="background:#5b21b6">B</span><span class="cat-label">Bactericidas</span><span class="cat-count">9</span></button>
+<button class="cat-btn" data-grupo="COADYUVANTE" onclick="setGrupo('COADYUVANTE')"><span class="cat-badge" style="background:#0369a1">C</span><span class="cat-label">Coadyuvantes</span><span class="cat-count">15</span></button>
+<button class="cat-btn" data-grupo="GAS ETILENO" onclick="setGrupo('GAS ETILENO')"><span class="cat-badge" style="background:#0f766e">G</span><span class="cat-label">Gas Etileno</span><span class="cat-count">7</span></button>
+<button class="cat-btn" data-grupo="EQUIPO" onclick="setGrupo('EQUIPO')"><span class="cat-badge" style="background:#374151">E</span><span class="cat-label">Equipo</span><span class="cat-count">11</span></button>
+    <div class="sidebar-divider"></div>
+    <div class="cult-title">Filtrar por cultivo</div>
+    <div class="cult-btns"><button class="cult-btn" data-cult="PINA" onclick="toggleCult('PINA')">Pina</button><button class="cult-btn" data-cult="MAIZ" onclick="toggleCult('MAIZ')">Maiz</button><button class="cult-btn" data-cult="CITRICOS" onclick="toggleCult('CITRICOS')">Citricos</button><button class="cult-btn" data-cult="CANA" onclick="toggleCult('CANA')">Cana</button><button class="cult-btn" data-cult="SANDIA" onclick="toggleCult('SANDIA')">Sandia</button><button class="cult-btn" data-cult="PICANTE" onclick="toggleCult('PICANTE')">Picante</button><button class="cult-btn" data-cult="FRIJOL" onclick="toggleCult('FRIJOL')">Frijol</button><button class="cult-btn" data-cult="SORGO" onclick="toggleCult('SORGO')">Sorgo</button></div>
+  </aside>
+  <div class="products-area">
+    <div class="area-header">
+      <h2 class="area-title" id="area-title">Todos los productos</h2>
+      <span class="results-count" id="results-count">268 productos</span>
+    </div>
+    <div class="sub-chips" id="sub-chips">
+      <button class="sub-chip chip-todos active" onclick="setSub('TODOS')">Todos</button><div class="sub-chips-group" data-grupo="NUTRICION" style="display:none"><button class="sub-chip" data-sub="BIOESTIMULANTE" onclick="setSub('BIOESTIMULANTE')">Bioestimulante</button><button class="sub-chip" data-sub="BIOLÓGICOS" onclick="setSub('BIOLÓGICOS')">Biológicos</button><button class="sub-chip" data-sub="ENRAIZADOR" onclick="setSub('ENRAIZADOR')">Enraizador</button><button class="sub-chip" data-sub="FERTILIZANTE" onclick="setSub('FERTILIZANTE')">Fertilizante</button><button class="sub-chip" data-sub="MEJORADOR DE SUELOS" onclick="setSub('MEJORADOR DE SUELOS')">Mejorador De Suelos</button><button class="sub-chip" data-sub="NUTRICION CALCIO" onclick="setSub('NUTRICION CALCIO')">Nutricion Calcio</button><button class="sub-chip" data-sub="REGULADOR DE CRECIMIENTO" onclick="setSub('REGULADOR DE CRECIMIENTO')">Regulador De Crecimiento</button></div><div class="sub-chips-group" data-grupo="FUNGICIDA" style="display:none"><button class="sub-chip" data-sub="BIOLÓGICOS" onclick="setSub('BIOLÓGICOS')">Biológicos</button></div><div class="sub-chips-group" data-grupo="HERBICIDA" style="display:none"><button class="sub-chip" data-sub="POTREROS" onclick="setSub('POTREROS')">Potreros</button><button class="sub-chip" data-sub="QUEMANTE" onclick="setSub('QUEMANTE')">Quemante</button></div><div class="sub-chips-group" data-grupo="INSECTICIDA" style="display:none"><button class="sub-chip" data-sub="NEMATICIDA" onclick="setSub('NEMATICIDA')">Nematicida</button></div><div class="sub-chips-group" data-grupo="COADYUVANTE" style="display:none"><button class="sub-chip" data-sub="ACIDO HUMICO" onclick="setSub('ACIDO HUMICO')">Acido Humico</button><button class="sub-chip" data-sub="ADHERENTE" onclick="setSub('ADHERENTE')">Adherente</button><button class="sub-chip" data-sub="DISPERSANTE" onclick="setSub('DISPERSANTE')">Dispersante</button><button class="sub-chip" data-sub="REGULADOR DE PH" onclick="setSub('REGULADOR DE PH')">Regulador De Ph</button></div><div class="sub-chips-group" data-grupo="GAS ETILENO" style="display:none"><button class="sub-chip" data-sub="GAS ETILENO" onclick="setSub('GAS ETILENO')">Gas Etileno</button></div><div class="sub-chips-group" data-grupo="EQUIPO" style="display:none"><button class="sub-chip" data-sub="ASPERSORA" onclick="setSub('ASPERSORA')">Aspersora</button><button class="sub-chip" data-sub="BOMBA" onclick="setSub('BOMBA')">Bomba</button></div>
+    </div>
+    <div class="prod-grid" id="prod-grid"></div>
+  </div>
+</div>
+<footer>
+  <div class="foot-inner">
+    <img src="logo_agro.png" alt="AgroDemeneghi" class="foot-logo-img">
+    <span class="foot-copy">&copy; 2025 AgroDemeneghi &mdash; Isla, Veracruz.</span>
+    <a href="index.html" class="foot-back">Volver al inicio</a>
+  </div>
+</footer>
+<script>
+const PRODUCTOS = [
+{"id":0,"nombre":"Aciggib 10% React Max","nombreFull":"ACIGGIB 10% React Max","grupo":"NUTRICION","sub":"REGULADOR DE CRECIMIENTO","ia":"ÁCIDO GIBERÉLICO","cultivos":"","pres":["ACIGGIB 10% React Max 12 X 1 L"],"img":"imagenes_productos/001_ACIGGIB_10_React_Max_12_X_1_L.jpg"},
+{"id":1,"nombre":"Aciggib 10% Reactmax","nombreFull":"ACIGGIB 10% ReactMax","grupo":"NUTRICION","sub":"REGULADOR DE CRECIMIENTO","ia":"ÁCIDO GIBERÉLICO","cultivos":"","pres":["ACIGGIB 10% ReactMax 60 X 250 ML"],"img":"imagenes_productos/002_ACIGGIB_10_ReactMax_60_X_250_ML.jpg"},
+{"id":2,"nombre":"Agromil 5 Adstrong","nombreFull":"AGROMIL 5 ADSTRONG","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["AGROMIL 5 ADSTRONG 12 X 1 L","AGROMIL 5 AdStrong 1 X 20 L (IEPS 0%)","AGROMIL 5 AdStrong 4 x 5"],"img":"imagenes_productos/003_AGROMIL_5_ADSTRONG_12_X_1_L.jpg"},
+{"id":3,"nombre":"Agromil Plus React Maxx","nombreFull":"AGROMIL PLUS REACT MAXX","grupo":"NUTRICION","sub":"REGULADOR DE CRECIMIENTO","ia":"CITOCININAS","cultivos":"","pres":["AGROMIL PLUS REACT MAXX 1 X 20 L (IEPS 0","AGROMIL PLUS REACT MAXX 12 X 1 L","AGROMIL PLUS REACT MAXX 4 X 5 L","AGROMIL PLUS REACT MAXX 60X250 ML"],"img":"imagenes_productos/006_AGROMIL_PLUS_REACT_MAXX_1_X_20_L_IEPS_0.jpg"},
+{"id":4,"nombre":"Agroplex Bmo","nombreFull":"AGROPLEX BMo","grupo":"NUTRICION","sub":"","ia":"BORO MOLIBDENO","cultivos":"","pres":["AGROPLEX BMo 1 X 20 L (IEPS 0%)","AGROPLEX BMo 12 x 1 L","AGROPLEX BMo 4 X 5 L (IEPS 0%)"],"img":"imagenes_productos/012_AGROPLEX_BMo_4_X_5_L_IEPS_0.jpg"},
+{"id":5,"nombre":"Aminocon Plus","nombreFull":"AMINOCON PLUS","grupo":"NUTRICION","sub":"","ia":"AMINOACIDOS","cultivos":"","pres":["AMINOCON PLUS 10 L","AMINOCON PLUS 20 L"]},
+{"id":6,"nombre":"Av5G","nombreFull":"AV5G","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["AV5G 1 x 20","AV5G 12 x 1 L"],"img":"imagenes_productos/015_AV5G_1_x_20.jpg"},
+{"id":7,"nombre":"Bayfolan Forte","nombreFull":"BAYFOLAN FORTE","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["BAYFOLAN FORTE 12 X 1 L"],"img":"imagenes_productos/017_BAYFOLAN_FORTE_12_X_1_L.jpg"},
+{"id":8,"nombre":"Bayfolan Forte Sl11","nombreFull":"BAYFOLAN FORTE SL11","grupo":"NUTRICION","sub":"","ia":"NUTRIENTES FOLIARES","cultivos":"","pres":["BAYFOLAN FORTE SL11"]},
+{"id":9,"nombre":"Bayfolan Solido","nombreFull":"BAYFOLAN SOLIDO","grupo":"NUTRICION","sub":"","ia":"NUTRIENTES FOLIARES","cultivos":"","pres":["BAYFOLAN SOLIDO","BAYFOLAN SOLIDO 12 X 1 KG BAG MX"]},
+{"id":10,"nombre":"Bioarranke 8-24    1 Lt","nombreFull":"BIOARRANKE 8-24    1 LT","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["BIOARRANKE 8-24    1 LT"],"img":"imagenes_productos/021_BIOARRANKE_8-24_1_LT.jpg"},
+{"id":11,"nombre":"Bioarranke 8-24    5 Litros","nombreFull":"BIOARRANKE 8-24    5 LITROS","grupo":"NUTRICION","sub":"","ia":"8-24-00","cultivos":"","pres":["BIOARRANKE 8-24    5 LITROS"]},
+{"id":12,"nombre":"Bioarranke 8-24   Pza 20 Lts","nombreFull":"BIOARRANKE 8-24   PZA 20 LTS","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["BIOARRANKE 8-24   PZA 20 LTS"]},
+{"id":13,"nombre":"Bioarranque 8-24","nombreFull":"BIOARRANQUE 8-24","grupo":"NUTRICION","sub":"ENRAIZADOR","ia":"","cultivos":"","pres":["BIOARRANQUE 8-24"]},
+{"id":14,"nombre":"Bioarranque 8-25","nombreFull":"BIOARRANQUE 8-25","grupo":"NUTRICION","sub":"ENRAIZADOR","ia":"","cultivos":"","pres":["BIOARRANQUE 8-25"]},
+{"id":15,"nombre":"Bioarranque 8-26","nombreFull":"BIOARRANQUE 8-26","grupo":"NUTRICION","sub":"ENRAIZADOR","ia":"","cultivos":"","pres":["BIOARRANQUE 8-26"]},
+{"id":16,"nombre":"Biogib Soluble","nombreFull":"BIOGIB SOLUBLE","grupo":"NUTRICION","sub":"REGULADOR DE CRECIMIENTO","ia":"GIBERELINAS","cultivos":"","pres":["BIOGIB SOLUBLE"],"img":"imagenes_productos/027_BIOGIB_SOLUBLE.jpg"},
+{"id":17,"nombre":"Biogib Soluble 240 X .010","nombreFull":"BIOGIB SOLUBLE 240 X .010","grupo":"NUTRICION","sub":"","ia":"ÁCIDO GIBERÉLICO","cultivos":"","pres":["BIOGIB SOLUBLE 240 X .010"],"img":"imagenes_productos/028_BIOGIB_SOLUBLE_240_X_010.jpg"},
+{"id":18,"nombre":"Biogib Uva","nombreFull":"BIOGIB UVA","grupo":"NUTRICION","sub":"REGULADOR DE CRECIMIENTO","ia":"GIBERELINAS","cultivos":"","pres":["BIOGIB UVA"],"img":"imagenes_productos/029_BIOGIB_UVA.jpg"},
+{"id":19,"nombre":"Biogib Uva 12 X .320 Grs","nombreFull":"BIOGIB UVA 12 X .320 GRS","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["BIOGIB UVA 12 X .320 GRS"],"img":"imagenes_productos/030_BIOGIB_UVA_12_X_320_GRS.jpg"},
+{"id":20,"nombre":"Biozyme Tf","nombreFull":"BIOZYME TF","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["BIOZYME TF 12 X 1 L"]},
+{"id":21,"nombre":"Biozyme Tf 24 X","nombreFull":"BIOZYME TF 24 X","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["BIOZYME TF 24 X 225 ML"]},
+{"id":22,"nombre":"Coron 25-0-0+0,5B","nombreFull":"CORON 25-0-0+0,5B","grupo":"NUTRICION","sub":"","ia":"NPK","cultivos":"","pres":["CORON 25-0-0+0,5B 1 X 20 LT"],"img":"imagenes_productos/033_CORON_25-0-005B_1_X_20_LT.jpg"},
+{"id":23,"nombre":"Cystar 10 X 1 Lt","nombreFull":"CYSTAR 10 X 1 LT","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["CYSTAR 10 X 1 LT"],"img":"imagenes_productos/034_CYSTAR_10_X_1_LT.jpg"},
+{"id":24,"nombre":"Cystar","nombreFull":"CYSTAR","grupo":"NUTRICION","sub":"REGULADOR DE CRECIMIENTO","ia":"","cultivos":"","pres":["CYSTAR 200ML"],"img":"imagenes_productos/035_CYSTAR_200ML.jpg"},
+{"id":25,"nombre":"Delfan Plus","nombreFull":"DELFAN PLUS","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["DELFAN PLUS 1 X 20 L"]},
+{"id":26,"nombre":"Elemax Enc","nombreFull":"ELEMAX ENC","grupo":"NUTRICION","sub":"","ia":"NPK","cultivos":"","pres":["ELEMAX ENC 12 x 1 L"],"img":"imagenes_productos/037_ELEMAX_ENC_12_x_1_L.jpg"},
+{"id":27,"nombre":"Elemax Enc 20 Lts","nombreFull":"ELEMAX ENC 20 LTS","grupo":"NUTRICION","sub":"","ia":"NPK","cultivos":"","pres":["ELEMAX ENC 20 LTS"]},
+{"id":28,"nombre":"Ethrel Sl240","nombreFull":"ETHREL SL240","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["ETHREL SL240 12 X 1 L BOT MX (IEPS 0%)"]},
+{"id":29,"nombre":"Excelgrow","nombreFull":"EXCELGROW","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["EXCELGROW 12X1 L"],"img":"imagenes_productos/040_EXCELGROW_12X1_L.jpg"},
+{"id":30,"nombre":"Fertigro 8-24-0","nombreFull":"FERTIGRO 8-24-0","grupo":"NUTRICION","sub":"FERTILIZANTE","ia":"NPK LIQUIDO","cultivos":"","pres":["FERTIGRO 8-24-0"],"img":"imagenes_productos/041_FERTIGRO_8-24-0.jpg"},
+{"id":31,"nombre":"Fertisynergy Kalidad 20 X","nombreFull":"FERTISYNERGY KALIDAD 20 x","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["FERTISYNERGY KALIDAD 20 x 1 Kg"],"img":"imagenes_productos/042_FERTISYNERGY_KALIDAD_20_x_1_Kg.jpg"},
+{"id":32,"nombre":"Foltron Xl","nombreFull":"FOLTRON XL","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["FOLTRON XL 12 X 1 L"]},
+{"id":33,"nombre":"Grofol 20-30-10","nombreFull":"GROFOL 20-30-10","grupo":"NUTRICION","sub":"FERTILIZANTE","ia":"NPK FOLIAR","cultivos":"","pres":["GROFOL 20-30-10"],"img":"imagenes_productos/045_GROFOL_20-30-10_15_x_1_Kg.jpg"},
+{"id":34,"nombre":"Grofol 20-30-10 15 X","nombreFull":"GROFOL 20-30-10 15 x","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["GROFOL 20-30-10 15 x 1 Kg"],"img":"imagenes_productos/045_GROFOL_20-30-10_15_x_1_Kg.jpg"},
+{"id":35,"nombre":"Grofol 7-25-0 L","nombreFull":"GROFOL 7-25-0 L","grupo":"NUTRICION","sub":"FERTILIZANTE","ia":"NPK FOLIAR","cultivos":"","pres":["GROFOL 7-25-0 L"]},
+{"id":36,"nombre":"Juniperus Stress Off","nombreFull":"JUNIPERUS STRESS OFF","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["JUNIPERUS STRESS OFF 1 x 20 L","JUNIPERUS STRESS OFF 12 X 1 L","JUNIPERUS STRESS OFF 4 x 5 L"],"img":"imagenes_productos/047_JUNIPERUS_STRESS_OFF_1_x_20_L.jpg"},
+{"id":37,"nombre":"K-Fol","nombreFull":"K-FOL","grupo":"NUTRICION","sub":"FERTILIZANTE","ia":"POTASIO FOLIAR","cultivos":"","pres":["K-FOL","K-FOL 12 X 1 Kg"],"img":"imagenes_productos/050_K-FOL.jpg"},
+{"id":38,"nombre":"Lpg456","nombreFull":"LPG456","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["LPG456 12 X 1 L"]},
+{"id":39,"nombre":"Mainstay Calcio","nombreFull":"MAINSTAY CALCIO","grupo":"NUTRICION","sub":"NUTRICION CALCIO","ia":"CALCIO BORO","cultivos":"","pres":["MAINSTAY CALCIO"],"img":"imagenes_productos/053_MAINSTAY_CALCIO.jpg"},
+{"id":40,"nombre":"Master Calcio Bzn","nombreFull":"MASTER CALCIO BZN","grupo":"NUTRICION","sub":"NUTRICION CALCIO","ia":"CALCIO BORO ZINC","cultivos":"","pres":["MASTER CALCIO BZN"],"img":"imagenes_productos/054_MASTER_CALCIO_BZN.jpg"},
+{"id":41,"nombre":"Master Calcio Bzn 1 Litro","nombreFull":"MASTER CALCIO BZN 1 LITRO","grupo":"NUTRICION","sub":"","ia":"CALCIO + BORO + ZINC","cultivos":"","pres":["MASTER CALCIO BZN 1 LITRO"],"img":"imagenes_productos/055_MASTER_CALCIO_BZN_1_LITRO.jpg"},
+{"id":42,"nombre":"Maxiengorde","nombreFull":"MAXIENGORDE","grupo":"NUTRICION","sub":"FERTILIZANTE","ia":"","cultivos":"","pres":["MAXIENGORDE"],"img":"imagenes_productos/056_MAXIENGORDE.jpg"},
+{"id":43,"nombre":"Mycoup Activ Biolog 10 X 1 K","nombreFull":"MYCOUP ACTIV BIOLOG 10 X 1 K","grupo":"NUTRICION","sub":"BIOLÓGICOS","ia":"MICORRIZAS","cultivos":"","pres":["MYCOUP ACTIV BIOLOG 10 X 1 K"]},
+{"id":44,"nombre":"Nautilus","nombreFull":"NAUTILUS","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["NAUTILUS 1 x 20 L","NAUTILUS 12 X 1 L"],"img":"imagenes_productos/058_NAUTILUS_1_x_20_L.jpg"},
+{"id":45,"nombre":"Novathrel","nombreFull":"NOVATHREL","grupo":"NUTRICION","sub":"","ia":"ETHEPHON","cultivos":"","pres":["NOVATHREL 12 x 1 L"]},
+{"id":46,"nombre":"Nucleos O-Phos","nombreFull":"NUCLEOS O-PHOS","grupo":"NUTRICION","sub":"","ia":"NPK","cultivos":"","pres":["NUCLEOS O-PHOS 1 X 20 LTS"],"img":"imagenes_productos/061_NUCLEOS_O-PHOS_1_X_20_LTS.jpg"},
+{"id":47,"nombre":"Paquete Cañotas 2 Ha 2 X 1","nombreFull":"PAQUETE CAÑOTAS 2 HA 2 X 1","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["PAQUETE CAÑOTAS 2 HA 2 X 1"]},
+{"id":48,"nombre":"Pilatus","nombreFull":"PILATUS","grupo":"NUTRICION","sub":"FERTILIZANTE","ia":"POTASIO LIQUIDO","cultivos":"","pres":["PILATUS"]},
+{"id":49,"nombre":"Pinafull","nombreFull":"PINAFULL","grupo":"NUTRICION","sub":"BIOESTIMULANTE","ia":"CPA","cultivos":"","pres":["PINAFULL","PINAFULL  250 ML"],"img":"imagenes_productos/064_PINAFULL.jpg"},
+{"id":50,"nombre":"Pinafull  1 Litro","nombreFull":"PINAFULL  1 LITRO","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["PINAFULL  1 LITRO"],"img":"imagenes_productos/065_PINAFULL_1_LITRO.jpg"},
+{"id":51,"nombre":"Plan-T 6X500 Grm","nombreFull":"PLAN-T 6x500 GRM","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["PLAN-T 6x500 GRM"],"img":"imagenes_productos/067_PLAN-T_6x500_GRM.jpg"},
+{"id":52,"nombre":"Planthrel 480","nombreFull":"PLANTHREL 480","grupo":"NUTRICION","sub":"","ia":"ETHEPHON","cultivos":"","pres":["PLANTHREL 480 12 x 1 L"],"img":"imagenes_productos/068_PLANTHREL_480_12_x_1_L.jpg"},
+{"id":53,"nombre":"Planthrel 720","nombreFull":"PLANTHREL 720","grupo":"NUTRICION","sub":"","ia":"ETHEPHON","cultivos":"","pres":["PLANTHREL 720 12 x 1 L"]},
+{"id":54,"nombre":"Poliquel Boro L 9%","nombreFull":"POLIQUEL BORO L 9%","grupo":"NUTRICION","sub":"","ia":"BORO","cultivos":"","pres":["POLIQUEL BORO L 9% 1 x 20 L","POLIQUEL BORO L 9% 12 X 1 L"]},
+{"id":55,"nombre":"Poliquel Calcio","nombreFull":"POLIQUEL CALCIO","grupo":"NUTRICION","sub":"","ia":"CALCIO + BORO","cultivos":"","pres":["POLIQUEL CALCIO 1 x 20"]},
+{"id":56,"nombre":"Poliquel Fe","nombreFull":"POLIQUEL Fe","grupo":"NUTRICION","sub":"","ia":"FIERRO","cultivos":"","pres":["POLIQUEL Fe 1 x 20 L","POLIQUEL Fe 12 x 1 L"],"img":"imagenes_productos/074_POLIQUEL_Fe_12_x_1_L.jpg"},
+{"id":57,"nombre":"Poliquel Multi","nombreFull":"POLIQUEL MULTI","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["POLIQUEL MULTI 12 X 1 L"],"img":"imagenes_productos/075_POLIQUEL_MULTI_12_X_1_L.jpg"},
+{"id":58,"nombre":"Poliquel Zn","nombreFull":"POLIQUEL Zn","grupo":"NUTRICION","sub":"","ia":"ZINC","cultivos":"","pres":["POLIQUEL Zn 1 x 20 L","POLIQUEL Zn 12 x 1 L"],"img":"imagenes_productos/076_POLIQUEL_Zn_1_x_20_L.jpg"},
+{"id":59,"nombre":"Progibb 40% Gs 250 Grs","nombreFull":"PROGIBB 40% GS 250 GRS","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["PROGIBB 40% GS 250 GRS"]},
+{"id":60,"nombre":"Querkus Smart Select","nombreFull":"QUERKUS SMART SELECT","grupo":"NUTRICION","sub":"MEJORADOR DE SUELOS","ia":"","cultivos":"","pres":["QUERKUS SMART SELECT 1 X 20 L","QUERKUS SMART SELECT 12 X 1 L","QUERKUS SMART SELECT 4 X 5 L"],"img":"imagenes_productos/080_QUERKUS_SMART_SELECT_12_X_1_L.jpg"},
+{"id":61,"nombre":"Raizal 400 15 X","nombreFull":"RAIZAL 400 15 x","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["RAIZAL 400 15 x 1 Kg"],"img":"imagenes_productos/082_RAIZAL_400_15_x_1_Kg.jpg"},
+{"id":62,"nombre":"Resid Mg","nombreFull":"RESID MG","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["RESID MG 1 x 10 KG"],"img":"imagenes_productos/083_RESID_MG_1_x_10_KG.jpg"},
+{"id":63,"nombre":"Retain 830Grs","nombreFull":"RETAIN 830GRS","grupo":"NUTRICION","sub":"REGULADOR DE CRECIMIENTO","ia":"","cultivos":"","pres":["RETAIN 830GRS"]},
+{"id":64,"nombre":"Rootex","nombreFull":"ROOTEX","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["ROOTEX 1 Kg"]},
+{"id":65,"nombre":"Rooting Nlt","nombreFull":"ROOTING NLT","grupo":"NUTRICION","sub":"ENRAIZADOR","ia":"","cultivos":"","pres":["ROOTING NLT 1 X 20 L","ROOTING NLT 12 X 1 L"]},
+{"id":66,"nombre":"Silex","nombreFull":"SILEX","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["SILEX 1 X 20 L","SILEX 12 X 1 L"],"img":"imagenes_productos/088_SILEX_1_X_20_L.jpg"},
+{"id":67,"nombre":"Styron","nombreFull":"STYRON","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["STYRON 12 X 1 L"]},
+{"id":68,"nombre":"Sumagrow","nombreFull":"SUMAGROW","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["SUMAGROW 1 X 10 L","SUMAGROW 12 X 1 L"],"img":"imagenes_productos/092_SUMAGROW_12_X_1_L.jpg"},
+{"id":69,"nombre":"Super Green 20-30-10 Ps","nombreFull":"SUPER GREEN 20-30-10 PS","grupo":"NUTRICION","sub":"FERTILIZANTE","ia":"NPK","cultivos":"","pres":["SUPER GREEN 20-30-10 PS"],"img":"imagenes_productos/093_SUPER_GREEN_20-30-10_PS.jpg"},
+{"id":70,"nombre":"Supra Engorde Max","nombreFull":"SUPRA ENGORDE MAX","grupo":"NUTRICION","sub":"","ia":"POTASIO COLOIDAL","cultivos":"","pres":["SUPRA ENGORDE MAX 1 X 20 L","SUPRA ENGORDE MAX 12 X 1 L","SUPRA ENGORDE MAX 4 X 5 L"],"img":"imagenes_productos/095_SUPRA_ENGORDE_MAX_12_X_1_L.jpg"},
+{"id":71,"nombre":"Supra Fe","nombreFull":"SUPRA Fe","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["SUPRA Fe 1 X 20 L"]},
+{"id":72,"nombre":"Supra Hard","nombreFull":"SUPRA HARD","grupo":"NUTRICION","sub":"","ia":"CALCIO + BORO","cultivos":"","pres":["SUPRA HARD 1 X 20 L (IEPS 0%)","SUPRA HARD 12 X 1 L"],"img":"imagenes_productos/098_SUPRA_HARD_1_X_20_L_IEPS_0.jpg"},
+{"id":73,"nombre":"Supra Hormonal","nombreFull":"SUPRA HORMONAL","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["SUPRA HORMONAL 1 X 20","SUPRA HORMONAL 12 X 1 L","SUPRA HORMONAL 4 X 5 L"],"img":"imagenes_productos/100_SUPRA_HORMONAL_1_X_20.jpg"},
+{"id":74,"nombre":"Supra Mg","nombreFull":"SUPRA MG","grupo":"NUTRICION","sub":"","ia":"MAGNESIO","cultivos":"","pres":["SUPRA MG 1 X 20 L","SUPRA MG 12 x 1 L"],"img":"imagenes_productos/104_SUPRA_MG_12_x_1_L.jpg"},
+{"id":75,"nombre":"Turbo Root 20 Lt","nombreFull":"TURBO ROOT 20 LT","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["TURBO ROOT 20 LT"],"img":"imagenes_productos/105_TURBO_ROOT_20_LT.jpg"},
+{"id":76,"nombre":"Utrisha N Bagpet","nombreFull":"UTRISHA N BAGPET","grupo":"NUTRICION","sub":"BIOLÓGICOS","ia":"AZOSPIRILLUM","cultivos":"","pres":["UTRISHA N BAGPET"],"img":"imagenes_productos/107_UTRISHA_N_BAGPET_30_x_033_KG_MEX.jpg"},
+{"id":77,"nombre":"Utrisha N Bagpet 30 X 0.33 Kg Mex","nombreFull":"UTRISHA N BAGPET 30 x 0.33 KG MEX","grupo":"NUTRICION","sub":"","ia":"","cultivos":"","pres":["UTRISHA N BAGPET 30 x 0.33 KG MEX"],"img":"imagenes_productos/107_UTRISHA_N_BAGPET_30_x_033_KG_MEX.jpg"},
+{"id":78,"nombre":"Vitasoil 6 X","nombreFull":"VITASOIL 6 x","grupo":"NUTRICION","sub":"BIOLÓGICOS","ia":"COMPLEJO BACTERIANO","cultivos":"","pres":["VITASOIL 6 x 2 Kg"],"img":"imagenes_productos/108_VITASOIL_6_x_2_Kg.jpg"},
+{"id":79,"nombre":"Voltan 10 X 1 K","nombreFull":"VOLTAN 10 X 1 K","grupo":"NUTRICION","sub":"BIOLÓGICOS","ia":"","cultivos":"","pres":["VOLTAN 10 X 1 K"],"img":"imagenes_productos/109_VOLTAN_10_X_1_K.jpg"},
+{"id":80,"nombre":"Yucatech","nombreFull":"YUCATECH","grupo":"NUTRICION","sub":"BIOESTIMULANTE","ia":"","cultivos":"","pres":["YUCATECH"],"img":"imagenes_productos/110_YUCATECH.jpg"},
+{"id":81,"nombre":"Aliette (Cv) Wg80","nombreFull":"ALIETTE (CV) WG80","grupo":"FUNGICIDA","sub":"","ia":"FOSETIL ALUMINIO","cultivos":"","pres":["ALIETTE (CV) WG80"],"img":"imagenes_productos/111_ALIETTE_CV_WG80.jpg"},
+{"id":82,"nombre":"Aliette 6 X 2 Kg (Ieps 0%)","nombreFull":"ALIETTE 6 X 2 KG (IEPS 0%)","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["ALIETTE 6 X 2 KG (IEPS 0%)"]},
+{"id":83,"nombre":"Antracol Wp70","nombreFull":"ANTRACOL WP70","grupo":"FUNGICIDA","sub":"","ia":"PROPINEB","cultivos":"","pres":["ANTRACOL WP70"]},
+{"id":84,"nombre":"Apolo 10 X 1 K","nombreFull":"APOLO 10 X 1 K","grupo":"FUNGICIDA","sub":"BIOLÓGICOS","ia":"","cultivos":"","pres":["APOLO 10 X 1 K"],"img":"imagenes_productos/114_APOLO_10_X_1_K.jpg"},
+{"id":85,"nombre":"Aproach Power","nombreFull":"APROACH POWER","grupo":"FUNGICIDA","sub":"","ia":"PICOXISTROBINA+CIPROCONAZOLE","cultivos":"","pres":["APROACH POWER"]},
+{"id":86,"nombre":"Barbet 720 Sa","nombreFull":"BARBET 720 SA","grupo":"FUNGICIDA","sub":"","ia":"CLOROTALONIL","cultivos":"","pres":["BARBET 720 SA 12x950ML"],"img":"imagenes_productos/116_BARBET_720_SA_12x950ML.jpg"},
+{"id":87,"nombre":"Bumper 25 Ce","nombreFull":"BUMPER 25 CE","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["BUMPER 25 CE 12 x 1 L"],"img":"imagenes_productos/117_BUMPER_25_CE_12_x_1_L.jpg"},
+{"id":88,"nombre":"Consento (Cv) Sc450","nombreFull":"CONSENTO (CV) SC450","grupo":"FUNGICIDA","sub":"","ia":"PROPAMOCARB+FENAMIDONA","cultivos":"","pres":["CONSENTO (CV) SC450"]},
+{"id":89,"nombre":"Consist Max Sc500","nombreFull":"CONSIST MAX SC500","grupo":"FUNGICIDA","sub":"","ia":"MANDIPROPAMID","cultivos":"","pres":["CONSIST MAX SC500","CONSIST MAX SC500 12 X 1 L"],"img":"imagenes_productos/120_CONSIST_MAX_SC500_12_X_1_L.jpg"},
+{"id":90,"nombre":"Cupravit Hydro Wp50","nombreFull":"CUPRAVIT HYDRO WP50","grupo":"FUNGICIDA","sub":"","ia":"COBRE","cultivos":"","pres":["CUPRAVIT HYDRO WP50"],"img":"imagenes_productos/121_CUPRAVIT_HYDRO_WP50.jpg"},
+{"id":91,"nombre":"Cupravit Hydro Wp50 20 X 1 K (Ieps 0%)","nombreFull":"CUPRAVIT HYDRO WP50 20 X 1 K (IEPS 0%)","grupo":"FUNGICIDA","sub":"","ia":"HIDROXIDO DE CÚPRICO","cultivos":"","pres":["CUPRAVIT HYDRO WP50 20 X 1 K (IEPS 0%)"],"img":"imagenes_productos/122_CUPRAVIT_HYDRO_WP50_20_X_1_K_IEPS_0.jpg"},
+{"id":92,"nombre":"Dominus 800 Pza 656 Grs","nombreFull":"DOMINUS 800 PZA 656 GRS","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["DOMINUS 800 PZA 656 GRS"],"img":"imagenes_productos/123_DOMINUS_800_PZA_656_GRS.jpg"},
+{"id":93,"nombre":"Famster 16 X 1 Kg 6% Ieps","nombreFull":"FAMSTER 16 X 1 KG 6% IEPS","grupo":"FUNGICIDA","sub":"","ia":"TIOFANATO DE METILO","cultivos":"","pres":["FAMSTER 16 X 1 KG 6% IEPS"],"img":"imagenes_productos/124_FAMSTER_16_X_1_KG_6_IEPS.jpg"},
+{"id":94,"nombre":"Fungoxyl 77 Ph 18 X 1 K (Ieps 6%)","nombreFull":"FUNGOXYL 77 PH 18 X 1 K (IEPS 6%)","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["FUNGOXYL 77 PH 18 X 1 K (IEPS 6%)"],"img":"imagenes_productos/125_FUNGOXYL_77_PH_18_X_1_K_IEPS_6.jpg"},
+{"id":95,"nombre":"Furonto 80Wg(Fosetil Aluminio) 16 X 1 K","nombreFull":"FURONTO 80WG(Fosetil Aluminio) 16 x 1 K","grupo":"FUNGICIDA","sub":"","ia":"FOSETIL ALUMINIO","cultivos":"","pres":["FURONTO 80WG(Fosetil Aluminio) 16 x 1 K"],"img":"imagenes_productos/126_FURONTO_80WGFosetil_Aluminio_16_x_1_K.jpg"},
+{"id":96,"nombre":"Galathos Wg 20 X","nombreFull":"GALATHOS WG 20 X","grupo":"FUNGICIDA","sub":"","ia":"HIDROXIDO DE COBRE","cultivos":"","pres":["GALATHOS WG 20 X 1 Kg"],"img":"imagenes_productos/127_GALATHOS_WG_20_X_1_Kg.jpg"},
+{"id":97,"nombre":"Globtyl-Al 80 Wdg","nombreFull":"GLOBTYL-AL 80 WDG","grupo":"FUNGICIDA","sub":"","ia":"FOSETIL ALUMINIO","cultivos":"","pres":["GLOBTYL-AL 80 WDG"],"img":"imagenes_productos/128_GLOBTYL-AL_80_WDG.jpg"},
+{"id":98,"nombre":"Globtyl-Al 80 Wdg 6 X 2 K","nombreFull":"GLOBTYL-AL 80 WDG 6 X 2 K","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["GLOBTYL-AL 80 WDG 6 X 2 K"],"img":"imagenes_productos/129_GLOBTYL-AL_80_WDG_6_X_2_K.jpg"},
+{"id":99,"nombre":"Jabali 80% Gd 10X1 Kg","nombreFull":"JABALI 80% GD 10x1 KG","grupo":"FUNGICIDA","sub":"","ia":"FOSETIL ALUMINIO","cultivos":"","pres":["JABALI 80% GD 10x1 KG"],"img":"imagenes_productos/130_JABALI_80_GD_10x1_KG.jpg"},
+{"id":100,"nombre":"K3","nombreFull":"K3","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["K3 12 x 1 K"],"img":"imagenes_productos/131_K3_12_x_1_K.jpg"},
+{"id":101,"nombre":"Linaje 70% Ph","nombreFull":"LINAJE 70% PH","grupo":"FUNGICIDA","sub":"","ia":"TIOFANATO DE METILO","cultivos":"","pres":["LINAJE 70% PH 12x1 KG"],"img":"imagenes_productos/132_LINAJE_70_PH_12x1_KG.jpg"},
+{"id":102,"nombre":"Mancolaxyl 72 Wp 1 Kg (Ieps 6%)","nombreFull":"MANCOLAXYL 72 WP 1 Kg (IEPS 6%)","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["MANCOLAXYL 72 WP 1 Kg (IEPS 6%)"],"img":"imagenes_productos/133_MANCOLAXYL_72_WP_1_Kg_IEPS_6.jpg"},
+{"id":103,"nombre":"Mantarraya 1K","nombreFull":"MANTARRAYA 1K","grupo":"FUNGICIDA","sub":"","ia":"MANCOZEB","cultivos":"","pres":["MANTARRAYA 1K"]},
+{"id":104,"nombre":"Mastercop Sc","nombreFull":"MASTERCOP SC","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["MASTERCOP SC 12 X 1 L"]},
+{"id":105,"nombre":"Mastercop Sc 2 X","nombreFull":"MASTERCOP SC 2 X","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["MASTERCOP SC 2 X 10 L"]},
+{"id":106,"nombre":"Previcur Energy Sl840","nombreFull":"PREVICUR ENERGY SL840","grupo":"FUNGICIDA","sub":"","ia":"PROPAMOCARB+FOSETIL","cultivos":"","pres":["PREVICUR ENERGY SL840"],"img":"imagenes_productos/137_PREVICUR_ENERGY_SL840.jpg"},
+{"id":107,"nombre":"Pyro","nombreFull":"PYRO","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["PYRO 12 X 1 K"],"img":"imagenes_productos/138_PYRO_12_X_1_K.jpg"},
+{"id":108,"nombre":"Ranman 345 Sc","nombreFull":"RANMAN 345 SC","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["RANMAN 345 SC 12X1 L"]},
+{"id":109,"nombre":"Serenade Aso","nombreFull":"SERENADE ASO","grupo":"FUNGICIDA","sub":"BIOLÓGICOS","ia":"BACILLUS SUBTILIS","cultivos":"","pres":["SERENADE ASO","SERENADE ASO 12 X 1 L"],"img":"imagenes_productos/141_SERENADE_ASO_12_X_1_L.jpg"},
+{"id":110,"nombre":"Serenade Aso 2 X","nombreFull":"SERENADE ASO 2 X","grupo":"FUNGICIDA","sub":"","ia":"BACILLUS SUBTILIS","cultivos":"","pres":["SERENADE ASO 2 X 10 L"],"img":"imagenes_productos/142_SERENADE_ASO_2_X_10_L.jpg"},
+{"id":111,"nombre":"Star Tall 240 Ce 12 X .950 L","nombreFull":"STAR TALL 240 CE 12 X .950 L","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["STAR TALL 240 CE 12 X .950 L"],"img":"imagenes_productos/143_STAR_TALL_240_CE_12_X_950_L.jpg"},
+{"id":112,"nombre":"Strategy 25% Ce","nombreFull":"STRATEGY 25% CE","grupo":"FUNGICIDA","sub":"","ia":"","cultivos":"","pres":["STRATEGY 25% CE 12 x 950 ML"],"img":"imagenes_productos/144_STRATEGY_25_CE_12_x_950_ML.jpg"},
+{"id":113,"nombre":"Tokat 240 Ce 16X1 L","nombreFull":"TOKAT 240 CE 16X1 L","grupo":"FUNGICIDA","sub":"","ia":"METALAXIL","cultivos":"","pres":["TOKAT 240 CE 16X1 L"],"img":"imagenes_productos/145_TOKAT_240_CE_16X1_L.jpg"},
+{"id":114,"nombre":"Trichosym Bio","nombreFull":"TRICHOSYM BIO","grupo":"FUNGICIDA","sub":"BIOLÓGICOS","ia":"TRICHODERMA","cultivos":"","pres":["TRICHOSYM BIO 12 X 1 L"],"img":"imagenes_productos/146_TRICHOSYM_BIO_12_X_1_L.jpg"},
+{"id":115,"nombre":"Twinstar Xtra","nombreFull":"TWINSTAR XTRA","grupo":"FUNGICIDA","sub":"","ia":"TRIFLOXISTROBINA+TEBUCONAZOLE","cultivos":"","pres":["TWINSTAR XTRA 12X1L"],"img":"imagenes_productos/147_TWINSTAR_XTRA_12X1L.jpg"},
+{"id":116,"nombre":"Voltio 500 Ph 16X1 Kg","nombreFull":"VOLTIO 500 PH 16x1 KG","grupo":"FUNGICIDA","sub":"","ia":"CARBENDAZIM","cultivos":"","pres":["VOLTIO 500 PH 16x1 KG"],"img":"imagenes_productos/148_VOLTIO_500_PH_16x1_KG.jpg"},
+{"id":117,"nombre":"Vondozeb 80 24 X 1 K (0% Ieps)","nombreFull":"VONDOZEB 80 24 X 1 K (0% IEPS)","grupo":"FUNGICIDA","sub":"","ia":"MANCOZEB","cultivos":"","pres":["VONDOZEB 80 24 X 1 K (0% IEPS)"],"img":"imagenes_productos/149_VONDOZEB_80_24_X_1_K_0_IEPS.jpg"},
+{"id":118,"nombre":"Alien 60% Gd 250X10 G","nombreFull":"ALIEN 60% GD 250x10 G","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["ALIEN 60% GD 250x10 G"]},
+{"id":119,"nombre":"Ametrex 80 Wg 1 Kg (Ieps 0%) A","nombreFull":"AMETREX 80 WG 1 KG (IEPS 0%) a","grupo":"HERBICIDA","sub":"","ia":"AMETRINA","cultivos":"","pres":["AMETREX 80 WG 1 KG (IEPS 0%) a"]},
+{"id":120,"nombre":"Arrow 80% Gd","nombreFull":"ARROW 80% GD","grupo":"HERBICIDA","sub":"","ia":"AMETRINA","cultivos":"","pres":["ARROW 80% GD 1 KG"]},
+{"id":121,"nombre":"Bullterrier 4% Od","nombreFull":"BULLTERRIER 4% OD","grupo":"HERBICIDA","sub":"","ia":"NICOSULFURON","cultivos":"","pres":["BULLTERRIER 4% OD 12x1 L"],"img":"imagenes_productos/153_BULLTERRIER_4_OD_12x1_L.jpg"},
+{"id":122,"nombre":"Cayaana 41% Ls 15X950 Ml","nombreFull":"CAYAANA 41% LS 15x950 ML","grupo":"HERBICIDA","sub":"","ia":"GLIFOSATO","cultivos":"","pres":["CAYAANA 41% LS 15x950 ML"],"img":"imagenes_productos/154_CAYAANA_41_LS_15x950_ML.jpg"},
+{"id":123,"nombre":"Cayaana 41% Ls 2X10 L","nombreFull":"CAYAANA 41% LS 2x10 L","grupo":"HERBICIDA","sub":"","ia":"GLIFOSATO","cultivos":"","pres":["CAYAANA 41% LS 2x10 L"]},
+{"id":124,"nombre":"Cayaana 41% Ls","nombreFull":"CAYAANA 41% LS","grupo":"HERBICIDA","sub":"","ia":"GLIFOSATO","cultivos":"","pres":["CAYAANA 41% LS 4x5 L"],"img":"imagenes_productos/154_CAYAANA_41_LS_15x950_ML.jpg"},
+{"id":125,"nombre":"Convey Combinado (Kit 0.1 + 1L)","nombreFull":"CONVEY COMBINADO (KIT 0.1 + 1L)","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["CONVEY COMBINADO (KIT 0.1 + 1L)"]},
+{"id":126,"nombre":"Durmina 40 Sc","nombreFull":"DURMINA 40 SC","grupo":"HERBICIDA","sub":"","ia":"2,4-D","cultivos":"","pres":["DURMINA 40 SC 950 ML"]},
+{"id":127,"nombre":"Faena Clasico","nombreFull":"FAENA CLASICO","grupo":"HERBICIDA","sub":"","ia":"GLIFOSATO","cultivos":"","pres":["FAENA CLASICO 12 X 1 L 0% IEPS"],"img":"imagenes_productos/160_FAENA_CLASICO_2_X_10_0_IEPS.jpg"},
+{"id":128,"nombre":"Faena Clasico 2 X 10 0% Ieps","nombreFull":"FAENA CLASICO 2 X 10 0% IEPS","grupo":"HERBICIDA","sub":"","ia":"GLIFOSATO","cultivos":"","pres":["FAENA CLASICO 2 X 10 0% IEPS"],"img":"imagenes_productos/160_FAENA_CLASICO_2_X_10_0_IEPS.jpg"},
+{"id":129,"nombre":"Faena Fuerte","nombreFull":"FAENA FUERTE","grupo":"HERBICIDA","sub":"","ia":"GLIFOSATO + ADHERENTE","cultivos":"","pres":["FAENA FUERTE 12 X 1 L"],"img":"imagenes_productos/161_FAENA_FUERTE_12_X_1_L.jpg"},
+{"id":130,"nombre":"Faena Fuerte 2 X 10","nombreFull":"FAENA FUERTE 2 X 10","grupo":"HERBICIDA","sub":"","ia":"GLIFOSATO + ADHERENTE","cultivos":"","pres":["FAENA FUERTE 2 X 10"]},
+{"id":131,"nombre":"Gabino 80 Wg","nombreFull":"GABINO 80 WG","grupo":"HERBICIDA","sub":"","ia":"DIURON","cultivos":"","pres":["GABINO 80 WG 12 X 1 K"]},
+{"id":132,"nombre":"Galant Ultra","nombreFull":"GALANT ULTRA","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["GALANT ULTRA 12 X 1 L (IEPS 0%)"]},
+{"id":133,"nombre":"Galant Ultra 2 X 10 L (0% Ieps)","nombreFull":"GALANT ULTRA 2 X 10 L (0% IEPS)","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["GALANT ULTRA 2 X 10 L (0% IEPS)"]},
+{"id":134,"nombre":"Ixi (Paraquat)","nombreFull":"IXI (PARAQUAT)","grupo":"HERBICIDA","sub":"QUEMANTE","ia":"PARAQUAT","cultivos":"","pres":["IXI (PARAQUAT) 12 X 900ML","IXI (PARAQUAT) 4 X 5 L"]},
+{"id":135,"nombre":"Karmex  80 Xp","nombreFull":"KARMEX  80 XP","grupo":"HERBICIDA","sub":"","ia":"DIURON","cultivos":"","pres":["KARMEX  80 XP 12 X 1 K"],"img":"imagenes_productos/168_KARMEX_80_XP_12_X_1_K.jpg"},
+{"id":136,"nombre":"Legacy 24X350Ml","nombreFull":"LEGACY 24X350ML","grupo":"HERBICIDA","sub":"","ia":"MESOTRIONE","cultivos":"","pres":["LEGACY 24X350ML"],"img":"imagenes_productos/169_LEGACY_24X350ML.jpg"},
+{"id":137,"nombre":"Multitron","nombreFull":"MULTITRON","grupo":"HERBICIDA","sub":"","ia":"PICLORAM + 2,4-D","cultivos":"","pres":["MULTITRON 12 x 1 L"],"img":"imagenes_productos/171_MULTITRON_2_x_10_L.jpg"},
+{"id":138,"nombre":"Multitron 2 X","nombreFull":"MULTITRON 2 x","grupo":"HERBICIDA","sub":"","ia":"PICLORAM + 2,4-D","cultivos":"","pres":["MULTITRON 2 x 10 L"],"img":"imagenes_productos/171_MULTITRON_2_x_10_L.jpg"},
+{"id":139,"nombre":"Nisrut","nombreFull":"NISRUT","grupo":"HERBICIDA","sub":"","ia":"NICOSULFURON 40G/L","cultivos":"","pres":["NISRUT 12X1L"],"img":"imagenes_productos/172_NISRUT_12X1L.jpg"},
+{"id":140,"nombre":"Orion Agave 700 Wg","nombreFull":"ORION AGAVE 700 WG","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["ORION AGAVE 700 WG 12 X 1 K 6% IEPS"],"img":"imagenes_productos/173_ORION_AGAVE_700_WG_12_X_1_K_6_IEPS.jpg"},
+{"id":141,"nombre":"Orus 101 26% Sc","nombreFull":"ORUS 101 26% SC","grupo":"HERBICIDA","sub":"POTREROS","ia":"PICLORAM + 2,4-D","cultivos":"","pres":["ORUS 101 26% SC 12x950 ML","ORUS 101 26% SC 4x5 L"],"img":"imagenes_productos/174_ORUS_101_26_SC_12x950_ML.jpg"},
+{"id":142,"nombre":"Orus 101 26% Sc 2X10 L","nombreFull":"ORUS 101 26% SC 2x10 L","grupo":"HERBICIDA","sub":"POTREROS","ia":"PICLORAM + 2,4-D","cultivos":"","pres":["ORUS 101 26% SC 2x10 L"]},
+{"id":143,"nombre":"Orus Max 96% Gd","nombreFull":"ORUS MAX 96% GD","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["ORUS MAX 96% GD 12x500 GR"]},
+{"id":144,"nombre":"Polar 90","nombreFull":"POLAR 90","grupo":"HERBICIDA","sub":"","ia":"ATRAZINA","cultivos":"","pres":["POLAR 90 1 Kg"],"img":"imagenes_productos/178_POLAR_90_1_Kg.jpg"},
+{"id":145,"nombre":"Prylla (Diuron 80% Wg)","nombreFull":"PRYLLA (Diuron 80% WG)","grupo":"HERBICIDA","sub":"","ia":"DIURON","cultivos":"","pres":["PRYLLA (Diuron 80% WG) 12 x 1 Kg"],"img":"imagenes_productos/179_PRYLLA_Diuron_80_WG_12_x_1_Kg.jpg"},
+{"id":146,"nombre":"Quatro 200 Gr I.A./L","nombreFull":"QUATRO 200 GR I.A./L","grupo":"HERBICIDA","sub":"","ia":"PARAQUAT","cultivos":"","pres":["QUATRO 200 GR I.A./L 4x5"],"img":"imagenes_productos/180_QUATRO_200_GR_IAL_4x5.jpg"},
+{"id":147,"nombre":"Rainvar","nombreFull":"RAINVAR","grupo":"HERBICIDA","sub":"","ia":"BROMACILO 80%","cultivos":"","pres":["RAINVAR 12X1K"],"img":"imagenes_productos/181_RAINVAR_12X1K.jpg"},
+{"id":148,"nombre":"Rayoquat 25% Sc","nombreFull":"RAYOQUAT 25% SC","grupo":"HERBICIDA","sub":"QUEMANTE","ia":"PARAQUAT","cultivos":"","pres":["RAYOQUAT 25% SC 900ML"]},
+{"id":149,"nombre":"Rino Duo Sc","nombreFull":"RINO DUO SC","grupo":"HERBICIDA","sub":"","ia":"PARAQUAT + DIURON","cultivos":"","pres":["RINO DUO SC 12x900 ML","RINO DUO SC 5 L"],"img":"imagenes_productos/183_RINO_DUO_SC_12x900_ML.jpg"},
+{"id":150,"nombre":"Select Ultra","nombreFull":"SELECT ULTRA","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["SELECT ULTRA 12 X 1 L"],"img":"imagenes_productos/185_SELECT_ULTRA_12_X_1_L.jpg"},
+{"id":151,"nombre":"Sencor Sc480","nombreFull":"SENCOR SC480","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["SENCOR SC480 12 X 1 L (IEPS 0%)"]},
+{"id":152,"nombre":"Shadow 240Ce 24X500Ml","nombreFull":"SHADOW 240CE 24X500ML","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["SHADOW 240CE 24X500ML"],"img":"imagenes_productos/187_SHADOW_240CE_24X500ML.jpg"},
+{"id":153,"nombre":"Tacoma H375 41% Ce","nombreFull":"TACOMA H375 41% CE","grupo":"HERBICIDA","sub":"","ia":"AMETRINA + 2,4-D","cultivos":"","pres":["TACOMA H375 41% CE 950ML"],"img":"imagenes_productos/188_TACOMA_H375_41_CE_950ML.jpg"},
+{"id":154,"nombre":"Tarang 150 Sl","nombreFull":"TARANG 150 SL","grupo":"HERBICIDA","sub":"","ia":"GLUFOSINATO DE AMONIO","cultivos":"","pres":["TARANG 150 SL 12 X 1 L"],"img":"imagenes_productos/189_TARANG_150_SL_12_X_1_L.jpg"},
+{"id":155,"nombre":"Tarang","nombreFull":"TARANG","grupo":"HERBICIDA","sub":"","ia":"GLUFOSINATO DE AMONIO","cultivos":"","pres":["TARANG 4 X 5 L"],"img":"imagenes_productos/189_TARANG_150_SL_12_X_1_L.jpg"},
+{"id":156,"nombre":"Tarang Ultra 280 Sl","nombreFull":"TARANG ULTRA 280 SL","grupo":"HERBICIDA","sub":"","ia":"GLUFOSINATO DE AMONIO","cultivos":"","pres":["TARANG ULTRA 280 SL 12 X 1 L"],"img":"imagenes_productos/191_TARANG_ULTRA_280_SL_12_X_1_L.jpg"},
+{"id":157,"nombre":"Tomahawk 200 Ce","nombreFull":"TOMAHAWK 200 CE","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["TOMAHAWK 200 CE 12 X 1 L"],"img":"imagenes_productos/192_TOMAHAWK_200_CE_12_X_1_L.jpg"},
+{"id":158,"nombre":"Tordon Xt","nombreFull":"TORDON XT","grupo":"HERBICIDA","sub":"","ia":"AMINOPYRALID + 2,4.D","cultivos":"","pres":["TORDON XT 12 X 1 L"],"img":"imagenes_productos/193_TORDON_XT_12_X_1_L.jpg"},
+{"id":159,"nombre":"Tronador D","nombreFull":"TRONADOR D","grupo":"HERBICIDA","sub":"","ia":"HALOXIFOP-P METIL","cultivos":"","pres":["TRONADOR D","TRONADOR D 12 X 1 L"],"img":"imagenes_productos/194_TRONADOR_D.jpg"},
+{"id":160,"nombre":"Uniamina 480","nombreFull":"UNIAMINA 480","grupo":"HERBICIDA","sub":"","ia":"","cultivos":"","pres":["UNIAMINA 480 4 X 5 L"]},
+{"id":161,"nombre":"Uniquat","nombreFull":"UNIQUAT","grupo":"HERBICIDA","sub":"QUEMANTE","ia":"","cultivos":"","pres":["UNIQUAT 12 X 900 ML","UNIQUAT 4 X 5 L"],"img":"imagenes_productos/197_UNIQUAT_12_X_900_ML.jpg"},
+{"id":162,"nombre":"Versatil (Ametrina + 2,4-D) 16 X","nombreFull":"VERSATIL (AMETRINA + 2,4-D) 16 X","grupo":"HERBICIDA","sub":"","ia":"AMETRINA + 2,4-D","cultivos":"","pres":["VERSATIL (AMETRINA + 2,4-D) 16 X 950 ML"],"img":"imagenes_productos/199_VERSATIL_AMETRINA_24-D_16_X_950_ML.jpg"},
+{"id":163,"nombre":"Alicante 38% Ce","nombreFull":"ALICANTE 38% CE","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["ALICANTE 38% CE 950 ML"],"img":"imagenes_productos/200_ALICANTE_38_CE_950_ML.jpg"},
+{"id":164,"nombre":"Alicante Ce 24X240 Ml","nombreFull":"ALICANTE CE 24x240 ML","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["ALICANTE CE 24x240 ML"],"img":"imagenes_productos/201_ALICANTE_CE_24x240_ML.jpg"},
+{"id":165,"nombre":"Aspid Max 300","nombreFull":"ASPID MAX 300","grupo":"INSECTICIDA","sub":"","ia":"ACETAMIPRID","cultivos":"","pres":["ASPID MAX 300"]},
+{"id":166,"nombre":"Batam","nombreFull":"BATAM","grupo":"INSECTICIDA","sub":"","ia":"THIODICARB","cultivos":"","pres":["BATAM 12x1 L"]},
+{"id":167,"nombre":"Batam 24X500 Ml","nombreFull":"BATAM 24x500 ML","grupo":"INSECTICIDA","sub":"","ia":"THIODICARB","cultivos":"","pres":["BATAM 24x500 ML"]},
+{"id":168,"nombre":"Bavaron 1.80% Ce","nombreFull":"BAVARON 1.80% CE","grupo":"INSECTICIDA","sub":"","ia":"ABAMECTINA","cultivos":"","pres":["BAVARON 1.80% CE 12x1 L BANDA VERDE"]},
+{"id":169,"nombre":"Belt Sc480","nombreFull":"BELT SC480","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["BELT SC480"]},
+{"id":170,"nombre":"Botmidy 24 X","nombreFull":"BOTMIDY 24 x","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["BOTMIDY 24 x 500 ML"]},
+{"id":171,"nombre":"Botmidy 24X500Ml","nombreFull":"BOTMIDY 24X500ML","grupo":"INSECTICIDA","sub":"","ia":"BETA-CIFLUTRINA+IMIDACLOPRID","cultivos":"","pres":["BOTMIDY 24X500ML"]},
+{"id":172,"nombre":"Chlorban 400 Ce","nombreFull":"CHLORBAN 400 CE","grupo":"INSECTICIDA","sub":"","ia":"CLORPIRIFOS","cultivos":"","pres":["CHLORBAN 400 CE 1 X 20 L (IEPS 7%)","CHLORBAN 400 CE 12 X 970 ML"]},
+{"id":173,"nombre":"Clavis Sc480","nombreFull":"CLAVIS SC480","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["CLAVIS SC480"]},
+{"id":174,"nombre":"Clavis Sc481","nombreFull":"CLAVIS SC481","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["CLAVIS SC481"],"img":"imagenes_productos/212_CLAVIS_SC481.jpg"},
+{"id":175,"nombre":"Confidor Blue Sc350","nombreFull":"CONFIDOR BLUE SC350","grupo":"INSECTICIDA","sub":"","ia":"IMIDACLOPRID","cultivos":"","pres":["CONFIDOR BLUE SC350"],"img":"imagenes_productos/213_CONFIDOR_BLUE_SC350.jpg"},
+{"id":176,"nombre":"Convey Combinado","nombreFull":"CONVEY COMBINADO","grupo":"INSECTICIDA","sub":"","ia":"CLORANTRANILIPROL+TIAMETOXAM","cultivos":"","pres":["CONVEY COMBINADO"],"img":"imagenes_productos/214_CONVEY_COMBINADO.jpg"},
+{"id":177,"nombre":"Curbix Sc200","nombreFull":"CURBIX SC200","grupo":"INSECTICIDA","sub":"","ia":"ETHIPROLE","cultivos":"","pres":["CURBIX SC200"],"img":"imagenes_productos/215_CURBIX_SC200.jpg"},
+{"id":178,"nombre":"Decis Forte Ec100","nombreFull":"DECIS FORTE EC100","grupo":"INSECTICIDA","sub":"","ia":"DELTAMETRINA","cultivos":"","pres":["DECIS FORTE EC100"]},
+{"id":179,"nombre":"Demon","nombreFull":"DEMON","grupo":"INSECTICIDA","sub":"","ia":"CIPERMETRINA","cultivos":"","pres":["DEMON 950ML"]},
+{"id":180,"nombre":"Diazol 600 Ew","nombreFull":"DIAZOL 600 EW","grupo":"INSECTICIDA","sub":"","ia":"DIAZINON","cultivos":"","pres":["DIAZOL 600 EW 12 X 1"],"img":"imagenes_productos/218_DIAZOL_600_EW_12_X_1.jpg"},
+{"id":181,"nombre":"Diazol 600 Ew 2 X","nombreFull":"DIAZOL 600 EW 2 X","grupo":"INSECTICIDA","sub":"","ia":"DIAZINON","cultivos":"","pres":["DIAZOL 600 EW 2 X 10 L"]},
+{"id":182,"nombre":"Dynamo Sc (Fipronil) 16 X","nombreFull":"DYNAMO SC (FIPRONIL) 16 X","grupo":"INSECTICIDA","sub":"","ia":"FIPRONIL","cultivos":"","pres":["DYNAMO SC (FIPRONIL) 16 X 1 L"],"img":"imagenes_productos/220_DYNAMO_SC_FIPRONIL_16_X_1_L.jpg"},
+{"id":183,"nombre":"Dynamo Sc (Fipronil) 64 X","nombreFull":"DYNAMO SC (FIPRONIL) 64 X","grupo":"INSECTICIDA","sub":"","ia":"FIPRONIL","cultivos":"","pres":["DYNAMO SC (FIPRONIL) 64 X 250 ML"],"img":"imagenes_productos/221_DYNAMO_SC_FIPRONIL_64_X_250_ML.jpg"},
+{"id":184,"nombre":"Fidato","nombreFull":"FIDATO","grupo":"INSECTICIDA","sub":"","ia":"CLORANTRANILIPROL","cultivos":"","pres":["FIDATO"]},
+{"id":185,"nombre":"Fidato 24 X 300 Grs","nombreFull":"FIDATO 24 x 300 GRS","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["FIDATO 24 x 300 GRS"]},
+{"id":186,"nombre":"Gargola 48% Ce","nombreFull":"GARGOLA 48% CE","grupo":"INSECTICIDA","sub":"","ia":"CLORPIRIFOS","cultivos":"","pres":["GARGOLA 48% CE 12x950 ML","GARGOLA 48% CE 1x20 L"],"img":"imagenes_productos/224_GARGOLA_48_CE_12x950_ML.jpg"},
+{"id":187,"nombre":"Jupiter 40% Ce 20X1 L","nombreFull":"JUPITER 40% CE 20x1 L","grupo":"INSECTICIDA","sub":"","ia":"DIMETOATO","cultivos":"","pres":["JUPITER 40% CE 20x1 L"],"img":"imagenes_productos/226_JUPITER_40_CE_20x1_L.jpg"},
+{"id":188,"nombre":"Jupiter 400 Ce","nombreFull":"JUPITER 400 CE","grupo":"INSECTICIDA","sub":"","ia":"DIMETOATO","cultivos":"","pres":["JUPITER 400 CE 20 L"],"img":"imagenes_productos/227_JUPITER_400_CE_20_L.jpg"},
+{"id":189,"nombre":"Kik 100 Ce 64 X","nombreFull":"KIK 100 CE 64 X","grupo":"INSECTICIDA","sub":"","ia":"ALFACIPERMETRINA","cultivos":"","pres":["KIK 100 CE 64 X 250 ML"]},
+{"id":190,"nombre":"Knox Out 12 X .950 Ml","nombreFull":"KNOX OUT 12 X .950 ML","grupo":"INSECTICIDA","sub":"","ia":"CLORPIRIFOS + PERMETRINA","cultivos":"","pres":["KNOX OUT 12 X .950 ML"]},
+{"id":191,"nombre":"Loxton 16 X","nombreFull":"LOXTON 16 X","grupo":"INSECTICIDA","sub":"","ia":"ALFACIPERMETRINA + IMIDACLOPRID","cultivos":"","pres":["LOXTON 16 X 1 L"],"img":"imagenes_productos/230_LOXTON_16_X_1_L.jpg"},
+{"id":192,"nombre":"Loxton 64 X","nombreFull":"LOXTON 64 X","grupo":"INSECTICIDA","sub":"","ia":"ALFACIPERMETRINA + IMIDACLOPRID","cultivos":"","pres":["LOXTON 64 X 250 ML"],"img":"imagenes_productos/231_LOXTON_64_X_250_ML.jpg"},
+{"id":193,"nombre":"Majesty","nombreFull":"MAJESTY","grupo":"INSECTICIDA","sub":"NEMATICIDA","ia":"","cultivos":"","pres":["MAJESTY 12 X 1 L"]},
+{"id":194,"nombre":"Malat 1000","nombreFull":"MALAT 1000","grupo":"INSECTICIDA","sub":"","ia":"MALATHION","cultivos":"","pres":["MALAT 1000  12x1 L BANDA AZUL","MALAT 1000  12x1 L VERDE"],"img":"imagenes_productos/234_MALAT_1000_12x1_L_VERDE.jpg"},
+{"id":195,"nombre":"Malat 1000 Verde","nombreFull":"MALAT 1000 VERDE","grupo":"INSECTICIDA","sub":"","ia":"MALATHION","cultivos":"","pres":["MALAT 1000 VERDE  1X20L"]},
+{"id":196,"nombre":"Malphos 1000","nombreFull":"MALPHOS 1000","grupo":"INSECTICIDA","sub":"","ia":"MALATHION","cultivos":"","pres":["MALPHOS 1000 1 X 20 L (IEPS 6%)"],"img":"imagenes_productos/236_MALPHOS_1000_1_X_20_L_IEPS_6.jpg"},
+{"id":197,"nombre":"Malphos1000","nombreFull":"MALPHOS1000","grupo":"INSECTICIDA","sub":"","ia":"MALATHION","cultivos":"","pres":["MALPHOS1000 12 X 950 ML"],"img":"imagenes_productos/237_MALPHOS1000_12_X_950_ML.jpg"},
+{"id":198,"nombre":"Masai 350Gr","nombreFull":"MASAI 350GR","grupo":"INSECTICIDA","sub":"","ia":"IMIDACLOPRID","cultivos":"","pres":["MASAI 350GR 12x1L"],"img":"imagenes_productos/238_MASAI_350GR_12x1L.jpg"},
+{"id":199,"nombre":"Masai 350Gr 24X200Ml","nombreFull":"MASAI 350GR 24x200ML","grupo":"INSECTICIDA","sub":"","ia":"IMIDACLOPRID","cultivos":"","pres":["MASAI 350GR 24x200ML"],"img":"imagenes_productos/239_MASAI_350GR_24x200ML.jpg"},
+{"id":200,"nombre":"Monoupel 600 Sl","nombreFull":"MONOUPEL 600 SL","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["MONOUPEL 600 SL 12 X 970 ML"]},
+{"id":201,"nombre":"Muralla Max","nombreFull":"MURALLA MAX","grupo":"INSECTICIDA","sub":"","ia":"BIFENTRINA+IMIDACLOPRID","cultivos":"","pres":["MURALLA MAX"],"img":"imagenes_productos/241_MURALLA_MAX.jpg"},
+{"id":202,"nombre":"Muralla Max 20 X 500 Ml (Ieps 6%)","nombreFull":"MURALLA MAX 20 X 500 ML (IEPS 6%)","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["MURALLA MAX 20 X 500 ML (IEPS 6%)"],"img":"imagenes_productos/242_MURALLA_MAX_20_X_500_ML_IEPS_6.jpg"},
+{"id":203,"nombre":"New Leverage Od85","nombreFull":"NEW LEVERAGE OD85","grupo":"INSECTICIDA","sub":"","ia":"BUPROFEZIN+IMIDACLOPRID","cultivos":"","pres":["NEW LEVERAGE OD85","NEW LEVERAGE OD85 12 X 1 L BOT MX"],"img":"imagenes_productos/244_NEW_LEVERAGE_OD85_12_X_1_L_BOT_MX.jpg"},
+{"id":204,"nombre":"Nugor 400","nombreFull":"NUGOR 400","grupo":"INSECTICIDA","sub":"","ia":"DIMETOATO","cultivos":"","pres":["NUGOR 400 1 X 20 L (IEPS 7%)","NUGOR 400 12 X 970 ML"]},
+{"id":205,"nombre":"Oxtro","nombreFull":"OXTRO","grupo":"INSECTICIDA","sub":"NEMATICIDA","ia":"OXAMYL 240G/L","cultivos":"","pres":["OXTRO"],"img":"imagenes_productos/247_OXTRO.jpg"},
+{"id":206,"nombre":"Oxtro (Oxamyl 240G/L Sl)","nombreFull":"OXTRO (OXAMYL 240G/L SL)","grupo":"INSECTICIDA","sub":"","ia":"OXAMYL","cultivos":"","pres":["OXTRO (OXAMYL 240G/L SL) 10 L"],"img":"imagenes_productos/249_OXTRO_OXAMYL_240GL_SL_1LD_12x1_L.jpg"},
+{"id":207,"nombre":"Oxtro (Oxamyl 240G/L Sl) 1L/D","nombreFull":"OXTRO (OXAMYL 240G/L SL) 1L/D","grupo":"INSECTICIDA","sub":"NEMATICIDA","ia":"OXAMYL","cultivos":"","pres":["OXTRO (OXAMYL 240G/L SL) 1L/D  12x1 L"],"img":"imagenes_productos/249_OXTRO_OXAMYL_240GL_SL_1LD_12x1_L.jpg"},
+{"id":208,"nombre":"Palgus","nombreFull":"PALGUS","grupo":"INSECTICIDA","sub":"","ia":"FENPIROXIMATE","cultivos":"","pres":["PALGUS"],"img":"imagenes_productos/251_PALGUS_48_X_100_ML.jpg"},
+{"id":209,"nombre":"Palgus 48 X","nombreFull":"PALGUS 48 X","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["PALGUS 48 X 100 ML"],"img":"imagenes_productos/251_PALGUS_48_X_100_ML.jpg"},
+{"id":210,"nombre":"Pardo 90% Ps 100 X","nombreFull":"PARDO 90% PS 100 x","grupo":"INSECTICIDA","sub":"","ia":"METOMILO","cultivos":"","pres":["PARDO 90% PS 100 x 100 G"],"img":"imagenes_productos/252_PARDO_90_PS_100_x_100_G.jpg"},
+{"id":211,"nombre":"Perkil 50 Ec","nombreFull":"PERKIL 50 EC","grupo":"INSECTICIDA","sub":"","ia":"PERMETRINA","cultivos":"","pres":["PERKIL 50 EC 12 X 970 ML (IEPS 7%)"]},
+{"id":212,"nombre":"Piraña 340 Ce 24X240Ml","nombreFull":"PIRAÑA 340 CE 24x240ML","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["PIRAÑA 340 CE 24x240ML"],"img":"imagenes_productos/254_PIRAÑA_340_CE_24x240ML.jpg"},
+{"id":213,"nombre":"Raptor 20% Gd 20 Grs (Sobre)","nombreFull":"RAPTOR 20% GD 20 GRS (SOBRE)","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["RAPTOR 20% GD 20 GRS (SOBRE)"],"img":"imagenes_productos/255_RAPTOR_20_GD_20_GRS_SOBRE.jpg"},
+{"id":214,"nombre":"Scarlet 180 Ec","nombreFull":"SCARLET 180 EC","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["SCARLET 180 EC 12 X 1 L"]},
+{"id":215,"nombre":"Semevin Fs350","nombreFull":"SEMEVIN FS350","grupo":"INSECTICIDA","sub":"","ia":"TIAMETOXAM+SEDAXANE","cultivos":"","pres":["SEMEVIN FS350","SEMEVIN FS350 12 X 1 L (IEPS 6%)"],"img":"imagenes_productos/257_SEMEVIN_FS350.jpg"},
+{"id":216,"nombre":"Semevin Fs350 20 X","nombreFull":"SEMEVIN FS350 20 X","grupo":"INSECTICIDA","sub":"","ia":"THIODICARB","cultivos":"","pres":["SEMEVIN FS350 20 X 500 ML"]},
+{"id":217,"nombre":"Sivanto Prime Sl200","nombreFull":"SIVANTO PRIME SL200","grupo":"INSECTICIDA","sub":"","ia":"FLUPYRADIFURONE","cultivos":"","pres":["SIVANTO PRIME SL200"],"img":"imagenes_productos/260_SIVANTO_PRIME_SL200.jpg"},
+{"id":218,"nombre":"Stargold","nombreFull":"STARGOLD","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["STARGOLD 7 G 1 X 20 K"],"img":"imagenes_productos/261_STARGOLD_7_G_1_X_20_K.jpg"},
+{"id":219,"nombre":"Stinguo 70 64 X","nombreFull":"STINGUO 70 64 x","grupo":"INSECTICIDA","sub":"","ia":"","cultivos":"","pres":["STINGUO 70 64 x 250 ML"]},
+{"id":220,"nombre":"Supremo 20 Ec","nombreFull":"SUPREMO 20 EC","grupo":"INSECTICIDA","sub":"","ia":"CIPERMETRINA","cultivos":"","pres":["SUPREMO 20 EC 12 X 970ML"],"img":"imagenes_productos/263_SUPREMO_20_EC_12_X_970ML.jpg"},
+{"id":221,"nombre":"Tega","nombreFull":"TEGA","grupo":"INSECTICIDA","sub":"","ia":"SPIROTETRAMAT","cultivos":"","pres":["TEGA"],"img":"imagenes_productos/264_TEGA.jpg"},
+{"id":222,"nombre":"Turbulans","nombreFull":"TURBULANS","grupo":"INSECTICIDA","sub":"","ia":"TERBUFOS","cultivos":"","pres":["TURBULANS 15G 1 X 7 K (IEPS 9%)","TURBULANS 5 G 1 X 20 KGS (IEPS 9%)"]},
+{"id":223,"nombre":"Uniprid 350 Sc","nombreFull":"UNIPRID 350 SC","grupo":"INSECTICIDA","sub":"","ia":"IMIDACLOPRID","cultivos":"","pres":["UNIPRID 350 SC 12 X 1 L"],"img":"imagenes_productos/267_UNIPRID_350_SC_12_X_1_L.jpg"},
+{"id":224,"nombre":"Uniprid","nombreFull":"UNIPRID","grupo":"INSECTICIDA","sub":"","ia":"IMIDACLOPRID","cultivos":"","pres":["UNIPRID 8G 1 X 20 Kg"],"img":"imagenes_productos/268_UNIPRID_8G_1_X_20_Kg.jpg"},
+{"id":225,"nombre":"Vydate C-Lv","nombreFull":"VYDATE C-LV","grupo":"INSECTICIDA","sub":"NEMATICIDA","ia":"OXAMYL","cultivos":"","pres":["VYDATE C-LV","VYDATE C-LV 12 X 1 L","VYDATE C-LV 4X4 L"],"img":"imagenes_productos/271_VYDATE_C-LV_4X4_L.jpg"},
+{"id":226,"nombre":"Bactrix","nombreFull":"BACTRIX","grupo":"BACTERICIDA","sub":"","ia":"","cultivos":"","pres":["BACTRIX 1 X 20 L","BACTRIX 12 X 1 L","BACTRIX 4 X 5 L"],"img":"imagenes_productos/272_BACTRIX_1_X_20_L.jpg"},
+{"id":227,"nombre":"Blissful (Oxit+Estrep) 16 X","nombreFull":"BLISSFUL (Oxit+Estrep) 16 x","grupo":"BACTERICIDA","sub":"","ia":"OXITETRACICLINA + ESTREPTOMICINA","cultivos":"","pres":["BLISSFUL (Oxit+Estrep) 16 x 1 Kg"],"img":"imagenes_productos/275_BLISSFUL_OxitEstrep_16_x_1_Kg.jpg"},
+{"id":228,"nombre":"Bridon 100 Ph 10X1 Kg","nombreFull":"BRIDON 100 PH 10x1 Kg","grupo":"BACTERICIDA","sub":"","ia":"","cultivos":"","pres":["BRIDON 100 PH 10x1 Kg"],"img":"imagenes_productos/276_BRIDON_100_PH_10x1_Kg.jpg"},
+{"id":229,"nombre":"Bridon 500 Ph","nombreFull":"BRIDON 500 PH","grupo":"BACTERICIDA","sub":"","ia":"","cultivos":"","pres":["BRIDON 500 PH 1 Kg"],"img":"imagenes_productos/277_BRIDON_500_PH_1_Kg.jpg"},
+{"id":230,"nombre":"Kasuglob 4% Sl","nombreFull":"KASUGLOB 4% SL","grupo":"BACTERICIDA","sub":"","ia":"","cultivos":"","pres":["KASUGLOB 4% SL 12 X 1 L"],"img":"imagenes_productos/278_KASUGLOB_4_SL_12_X_1_L.jpg"},
+{"id":231,"nombre":"Kasumin 20 Sl","nombreFull":"KASUMIN 20 SL","grupo":"BACTERICIDA","sub":"","ia":"KASUGAMICINA","cultivos":"","pres":["KASUMIN 20 SL  12 X 1 0% IEPS"],"img":"imagenes_productos/279_KASUMIN_20_SL_12_X_1_0_IEPS.jpg"},
+{"id":232,"nombre":"Kasumin","nombreFull":"KASUMIN","grupo":"BACTERICIDA","sub":"","ia":"KASUGAMICINA","cultivos":"","pres":["KASUMIN 4 L 12x1 L"],"img":"imagenes_productos/280_KASUMIN_4_L_12x1_L.jpg"},
+{"id":233,"nombre":"Kaxtoli (Sulfato Kanamicina) 16 X","nombreFull":"KAXTOLI (Sulfato Kanamicina) 16 x","grupo":"BACTERICIDA","sub":"","ia":"SULFATO DE KANAMICINA","cultivos":"","pres":["KAXTOLI (Sulfato Kanamicina) 16 x 1 Kg"]},
+{"id":234,"nombre":"Kukulcan 41Cs 24X500Ml","nombreFull":"KUKULCAN 41CS 24x500ML","grupo":"BACTERICIDA","sub":"","ia":"KASUGAMICINA","cultivos":"","pres":["KUKULCAN 41CS 24x500ML"],"img":"imagenes_productos/282_KUKULCAN_41CS_24x500ML.jpg"},
+{"id":235,"nombre":"Agrex Abc","nombreFull":"AGREX ABC","grupo":"COADYUVANTE","sub":"REGULADOR DE PH","ia":"ÁCIDOS INORGÁNICOS Y DIOCTIL SULFOSUCCINATO","cultivos":"","pres":["AGREX ABC 1 x 20 L","AGREX ABC 12 X 1"],"img":"imagenes_productos/283_AGREX_ABC_1_x_20_L.jpg"},
+{"id":236,"nombre":"Agrex F","nombreFull":"AGREX F","grupo":"COADYUVANTE","sub":"ADHERENTE","ia":"TENSOACTIVOS","cultivos":"","pres":["AGREX F 1 X 20 L (IEPS 0%)","AGREX F 12 X 1 L","AGREX F 4 X 5 L"],"img":"imagenes_productos/285_AGREX_F_1_X_20_L_IEPS_0.jpg"},
+{"id":237,"nombre":"Agrex Rp","nombreFull":"AGREX RP","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["AGREX RP 1 X 20 L","AGREX RP 12 X 1 L","AGREX RP 4 x 5 L"],"img":"imagenes_productos/288_AGREX_RP_1_X_20_L.jpg"},
+{"id":238,"nombre":"Bionex","nombreFull":"BIONEX","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["BIONEX 1 x 20","BIONEX 12 x 1"]},
+{"id":239,"nombre":"Dutel Max","nombreFull":"DUTEL MAX","grupo":"COADYUVANTE","sub":"ADHERENTE","ia":"ÁCIDOS HÚMICOS","cultivos":"","pres":["DUTEL MAX","DUTEL MAX 1 Kg"],"img":"imagenes_productos/294_DUTEL_MAX_1_Kg.jpg"},
+{"id":240,"nombre":"Humiplex 50 G Esferico","nombreFull":"HUMIPLEX 50 G ESFERICO","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["HUMIPLEX 50 G ESFERICO 1 x 20 KG"]},
+{"id":241,"nombre":"Humiplex 8G Esferico","nombreFull":"HUMIPLEX 8G ESFERICO","grupo":"COADYUVANTE","sub":"ACIDO HUMICO","ia":"","cultivos":"","pres":["HUMIPLEX 8G ESFERICO"],"img":"imagenes_productos/296_HUMIPLEX_8G_ESFERICO.jpg"},
+{"id":242,"nombre":"Humiplex R","nombreFull":"HUMIPLEX R","grupo":"COADYUVANTE","sub":"ACIDO HUMICO","ia":"","cultivos":"","pres":["HUMIPLEX R"],"img":"imagenes_productos/297_HUMIPLEX_R.jpg"},
+{"id":243,"nombre":"Humistar","nombreFull":"HUMISTAR","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["HUMISTAR 1 X 20 L"],"img":"imagenes_productos/298_HUMISTAR_1_X_20_L.jpg"},
+{"id":244,"nombre":"Inex-A 15X1 Lt","nombreFull":"INEX-A 15x1 Lt","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["INEX-A 15x1 Lt"],"img":"imagenes_productos/299_INEX-A_15x1_Lt.jpg"},
+{"id":245,"nombre":"Inex-A","nombreFull":"INEX-A","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["INEX-A 1x20 Lts"],"img":"imagenes_productos/299_INEX-A_15x1_Lt.jpg"},
+{"id":246,"nombre":"K-Tionic","nombreFull":"K-TIONIC","grupo":"COADYUVANTE","sub":"","ia":"SUSTANCIAS FÚLVICAS","cultivos":"","pres":["K-TIONIC 1 X 20 L 0% IEPS","K-TIONIC 12 X 1 L 0% IEPS"],"img":"imagenes_productos/301_K-TIONIC_1_X_20_L_0_IEPS.jpg"},
+{"id":247,"nombre":"Nanopro","nombreFull":"NANOPRO","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["NANOPRO 12 X 1 L"]},
+{"id":248,"nombre":"Purshade","nombreFull":"PURSHADE","grupo":"COADYUVANTE","sub":"","ia":"","cultivos":"","pres":["PURSHADE 1 X 18.90 KGS"],"img":"imagenes_productos/304_PURSHADE_1_X_1890_KGS.jpg"},
+{"id":249,"nombre":"Silwet Maxx","nombreFull":"SILWET MAXX","grupo":"COADYUVANTE","sub":"DISPERSANTE","ia":"","cultivos":"","pres":["SILWET MAXX 12 X 1 L","SILWET MAXX 12 x 250ML"],"img":"imagenes_productos/305_SILWET_MAXX_12_X_1_L.jpg"},
+{"id":250,"nombre":"Carbon 046","nombreFull":"CARBON 046","grupo":"GAS ETILENO","sub":"GAS ETILENO","ia":"ETILENO","cultivos":"","pres":["CARBON 046","CARBON 046 1 X 20 KGS (16% IVA)"],"img":"imagenes_productos/309_CARBON_046_CR.jpg"},
+{"id":251,"nombre":"Carbon 046 Cr","nombreFull":"CARBON 046 CR","grupo":"GAS ETILENO","sub":"GAS ETILENO","ia":"ETILENO","cultivos":"","pres":["CARBON 046 CR"],"img":"imagenes_productos/309_CARBON_046_CR.jpg"},
+{"id":252,"nombre":"Carbon Bm8","nombreFull":"CARBON BM8","grupo":"GAS ETILENO","sub":"GAS ETILENO","ia":"ETILENO","cultivos":"","pres":["CARBON BM8","CARBON BM8 1 X 20 KGS"],"img":"imagenes_productos/310_CARBON_BM8.jpg"},
+{"id":253,"nombre":"Gas Etileno 2.5 Tipo K 13 (16% Iva)","nombreFull":"GAS ETILENO 2.5 TIPO K 13 (16% IVA)","grupo":"GAS ETILENO","sub":"","ia":"","cultivos":"","pres":["GAS ETILENO 2.5 TIPO K 13 (16% IVA)"],"img":"imagenes_productos/312_GAS_ETILENO_25_TIPO_K_13_16_IVA.jpg"},
+{"id":254,"nombre":"Malla Sombra Hibrida 50% 52.48 X 164 O/R","nombreFull":"MALLA SOMBRA HIBRIDA 50% 52.48 x 164 O/R","grupo":"GAS ETILENO","sub":"","ia":"","cultivos":"","pres":["MALLA SOMBRA HIBRIDA 50% 52.48 x 164 O/R"],"img":"imagenes_productos/313_MALLA_SOMBRA_HIBRIDA_50_5248_x_164_OR.jpg"},
+{"id":255,"nombre":"Negro Acolchado Piña 35 G G 11.80X300","nombreFull":"NEGRO ACOLCHADO PIÑA 35 G G 11.80X300","grupo":"GAS ETILENO","sub":"","ia":"","cultivos":"","pres":["NEGRO ACOLCHADO PIÑA 35 G G 11.80X300"]},
+{"id":256,"nombre":"Rafia Twine 1050 4 Kg -","nombreFull":"RAFIA TWINE 1050 4 KG -","grupo":"GAS ETILENO","sub":"","ia":"","cultivos":"","pres":["RAFIA TWINE 1050 4 KG -"]},
+{"id":257,"nombre":"Aspersora 425","nombreFull":"ASPERSORA 425","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA 425 15L"]},
+{"id":258,"nombre":"Aspersora A P/Tractor Swissmex","nombreFull":"ASPERSORA A P/TRACTOR SWISSMEX","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA A P/TRACTOR SWISSMEX 600L"],"img":"imagenes_productos/317_ASPERSORA_A_PTRACTOR_SWISSMEX_600L.jpg"},
+{"id":259,"nombre":"Aspersora Cosmos","nombreFull":"ASPERSORA COSMOS","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA COSMOS 15L"],"img":"imagenes_productos/318_ASPERSORA_COSMOS_15L.jpg"},
+{"id":260,"nombre":"Aspersora Gloria","nombreFull":"ASPERSORA GLORIA","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA GLORIA 15L"]},
+{"id":261,"nombre":"Aspersora Manual Lola Safe","nombreFull":"ASPERSORA MANUAL LOLA SAFE","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA MANUAL LOLA SAFE 20L"],"img":"imagenes_productos/320_ASPERSORA_MANUAL_LOLA_SAFE_20L.jpg"},
+{"id":262,"nombre":"Aspersora Manual Pacto","nombreFull":"ASPERSORA MANUAL PACTO","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA MANUAL PACTO 20L"],"img":"imagenes_productos/321_ASPERSORA_MANUAL_PACTO_20L.jpg"},
+{"id":263,"nombre":"Aspersora Manual Sola","nombreFull":"ASPERSORA MANUAL SOLA","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA MANUAL SOLA 15L"],"img":"imagenes_productos/322_ASPERSORA_MANUAL_SOLA_15L.jpg"},
+{"id":264,"nombre":"Aspersora Motorizada Agricola 2T/25L","nombreFull":"ASPERSORA MOTORIZADA AGRICOLA 2T/25L","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA MOTORIZADA AGRICOLA 2T/25L"],"img":"imagenes_productos/323_ASPERSORA_MOTORIZADA_AGRICOLA_2T25L.jpg"},
+{"id":265,"nombre":"Aspersora Motorizada Agricola 4T/25L","nombreFull":"ASPERSORA MOTORIZADA AGRICOLA 4T/25L","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA MOTORIZADA AGRICOLA 4T/25L"]},
+{"id":266,"nombre":"Aspersora Swissmex","nombreFull":"ASPERSORA SWISSMEX","grupo":"EQUIPO","sub":"ASPERSORA","ia":"","cultivos":"","pres":["ASPERSORA SWISSMEX 15L"]},
+{"id":267,"nombre":"Bomba Agricola De Precision Kappa 43 C1","nombreFull":"BOMBA AGRICOLA DE PRECISION KAPPA 43 C1","grupo":"EQUIPO","sub":"BOMBA","ia":"","cultivos":"","pres":["BOMBA AGRICOLA DE PRECISION KAPPA 43 C1"]}
+];
+const CATS = {"NUTRICION": {"label": "Nutricion", "color": "#2d6e1e", "bg": "#d8f0c8", "icon": "N"}, "FUNGICIDA": {"label": "Fungicidas", "color": "#7c3d0a", "bg": "#fde8cc", "icon": "F"}, "HERBICIDA": {"label": "Herbicidas", "color": "#4d7a0a", "bg": "#e8f5c0", "icon": "H"}, "INSECTICIDA": {"label": "Insecticidas", "color": "#c2410c", "bg": "#fdddd5", "icon": "I"}, "BACTERICIDA": {"label": "Bactericidas", "color": "#5b21b6", "bg": "#ede9fe", "icon": "B"}, "COADYUVANTE": {"label": "Coadyuvantes", "color": "#0369a1", "bg": "#d0ecfc", "icon": "C"}, "GAS ETILENO": {"label": "Gas Etileno", "color": "#0f766e", "bg": "#c4f7f0", "icon": "G"}, "EQUIPO": {"label": "Equipo", "color": "#374151", "bg": "#e5e7eb", "icon": "E"}};
+const SVG_ICONS = {"NUTRICION": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M12 22V12\"/><path d=\"M12 12C12 7 8 4 4 4s4 4 8 8\"/><path d=\"M12 12c0-5 4-8 8-8s-4 4-8 8\"/></svg>", "FUNGICIDA": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M12 2C8 2 4 5.5 4 9.5c0 2.5 1.5 4.5 3 6h10c1.5-1.5 3-3.5 3-6C20 5.5 16 2 12 2z\"/><path d=\"M9 21h6M10.5 15v6M13.5 15v6\"/></svg>", "HERBICIDA": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M6 3v18\"/><path d=\"M6 7c3-2 8-2 10 2s-3 5-6 4-6-1-4 4\"/></svg>", "INSECTICIDA": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><ellipse cx=\"12\" cy=\"13\" rx=\"4\" ry=\"5\"/><circle cx=\"12\" cy=\"6\" r=\"2\"/><path d=\"M8 9L4 6M16 9l4-6M8 13H3M21 13h-5M8 17l-4 3M16 17l4 3\"/></svg>", "BACTERICIDA": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><circle cx=\"12\" cy=\"12\" r=\"5\"/><path d=\"M12 2v3M12 19v3M2 12h3M19 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1\"/></svg>", "COADYUVANTE": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M12 2l2.5 7.5H20l-5 3.5 2 7L12 16l-5 4 2-7-5-3.5h5.5L12 2z\"/></svg>", "GAS ETILENO": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><rect x=\"7\" y=\"4\" width=\"10\" height=\"16\" rx=\"3\"/><path d=\"M10 4V2h4v2M10 20v2h4v-2\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/></svg>", "EQUIPO": "<svg width=\"52\" height=\"52\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3-3a8 8 0 01-10 10l-6.2 6.2a2.83 2.83 0 01-4-4L8 13.7A8 8 0 0114.7 6.3z\"/></svg>"};
+const CULT_LBL = {"PINA": "Pina", "MAIZ": "Maiz", "CITRICOS": "Citricos", "CANA": "Cana", "SANDIA": "Sandia", "PICANTE": "Picante", "FRIJOL": "Frijol", "SORGO": "Sorgo"};
+let grupoActivo='TODOS', subActivo='TODOS', cultActivos=new Set();
+
+function setGrupo(g){
+  grupoActivo=g; subActivo='TODOS';
+  document.querySelectorAll('.cat-btn').forEach(b=>b.classList.toggle('active',b.dataset.grupo===g));
+  document.querySelectorAll('.sub-chips-group').forEach(el=>el.style.display=el.dataset.grupo===g?'contents':'none');
+  document.querySelectorAll('.sub-chip').forEach(b=>b.classList.toggle('active',b.classList.contains('chip-todos')));
+  const cat=CATS[g];
+  document.getElementById('area-title').textContent=cat?cat.label:'Todos los productos';
+  filtrar();
+}
+
+function setSub(s){
+  subActivo=s;
+  document.querySelectorAll('.sub-chip').forEach(b=>b.classList.toggle('active',s==='TODOS'?b.classList.contains('chip-todos'):b.dataset.sub===s));
+  filtrar();
+}
+
+function toggleCult(c){
+  cultActivos.has(c)?cultActivos.delete(c):cultActivos.add(c);
+  document.querySelectorAll('.cult-btn').forEach(b=>b.classList.toggle('active',cultActivos.has(b.dataset.cult)));
+  filtrar();
+}
+
+function filtrar(){
+  const q=document.getElementById('search-input').value.toLowerCase().trim();
+  const grid=document.getElementById('prod-grid');
+  const f=PRODUCTOS.filter(p=>{
+    if(grupoActivo!=='TODOS'&&p.grupo!==grupoActivo)return false;
+    if(subActivo!=='TODOS'&&p.sub!==subActivo)return false;
+    if(cultActivos.size>0){const cs=p.cultivos?p.cultivos.split(','):[];for(const c of cultActivos)if(!cs.includes(c))return false;}
+    if(q){const h=(p.nombre+' '+p.ia+' '+p.sub).toLowerCase();if(!h.includes(q))return false;}
+    return true;
+  });
+  document.getElementById('results-count').textContent=f.length+' productos';
+  if(!f.length){
+    grid.innerHTML='<div class="no-results"><h3>Sin resultados</h3><p>Intenta con otro termino o categoria.</p></div>';
+    return;
+  }
+  grid.innerHTML=f.map(p=>renderCard(p)).join('');
+}
+
+function renderCard(p){
+  const cat=CATS[p.grupo]||{color:'#374151',bg:'#f3f4f6',label:p.grupo,icon:'.'};
+  const icon=SVG_ICONS[p.grupo]||'';
+  const cultivos=p.cultivos?p.cultivos.split(',').filter(Boolean).map(c=>'<span class="cult-tag">'+(CULT_LBL[c]||c)+'</span>').join(''):'';
+  const waMsg=encodeURIComponent('Hola AgroDemeneghi, me interesa cotizar: '+(p.nombreFull||p.nombre));
+  const pres=p.pres&&p.pres.length>1?'<div class="prod-pres">'+p.pres.length+' presentaciones disponibles</div>':'';
+  return '<div class="prod-card">'
+    +'<div class="prod-img" style="background:linear-gradient(135deg,'+cat.bg+' 0%,'+cat.color+'33 100%)">'
+    +(p.img
+      ?'<img src="'+p.img+'" alt="'+p.nombre+'" style="width:100%;height:100%;object-fit:contain;padding:8px;">'
+      :'<div class="prod-img-icon" style="color:'+cat.color+'">'+icon+'</div>'
+       +'<div class="prod-img-letter" style="color:'+cat.color+'">'+cat.icon+'</div>')
+    +'</div>'
+    +'<div class="prod-body">'
+    +'<span class="prod-grupo-tag" style="color:'+cat.color+'">'+cat.label+'</span>'
+    +'<div class="prod-nombre">'+p.nombre+'</div>'
+    +(p.ia?'<div class="prod-ia">'+p.ia+'</div>':'<div class="prod-ia"></div>')
+    +pres
+    +'<div class="prod-cultivos">'+cultivos+'</div>'
+    +'<a href="https://wa.me/522831055810?text='+waMsg+'" class="prod-btn" target="_blank">Cotizar por WhatsApp</a>'
+    +'</div></div>';
+}
+
+filtrar();
+</script>
+</body>
+</html>

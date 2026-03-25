@@ -1,0 +1,2610 @@
+[
+  {
+    "nombre": "ACIGGIB 10% React Max 12 X 1 L",
+    "base": "ACIGGIB 10% React Max",
+    "grupo": "NUTRICION",
+    "subgrupo": "REGULADOR DE CRECIMIENTO",
+    "ia": "ÁCIDO GIBERÉLICO",
+    "cultivos": []
+  },
+  {
+    "nombre": "ACIGGIB 10% ReactMax 60 X 250 ML",
+    "base": "ACIGGIB 10% ReactMax",
+    "grupo": "NUTRICION",
+    "subgrupo": "REGULADOR DE CRECIMIENTO",
+    "ia": "ÁCIDO GIBERÉLICO",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROMIL 5 ADSTRONG 12 X 1 L",
+    "base": "AGROMIL 5 ADSTRONG",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROMIL 5 AdStrong 1 X 20 L (IEPS 0%)",
+    "base": "AGROMIL 5 AdStrong",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROMIL 5 AdStrong 4 x 5",
+    "base": "AGROMIL 5 AdStrong",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROMIL PLUS REACT MAXX 1 X 20 L (IEPS 0",
+    "base": "AGROMIL PLUS REACT MAXX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROMIL PLUS REACT MAXX 12 X 1 L",
+    "base": "AGROMIL PLUS REACT MAXX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROMIL PLUS REACT MAXX 4 X 5 L",
+    "base": "AGROMIL PLUS REACT MAXX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROMIL PLUS REACT MAXX 60X250 ML",
+    "base": "AGROMIL PLUS REACT MAXX",
+    "grupo": "NUTRICION",
+    "subgrupo": "REGULADOR DE CRECIMIENTO",
+    "ia": "CITOCININAS",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROPLEX BMo 1 X 20 L (IEPS 0%)",
+    "base": "AGROPLEX BMo",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "BORO MOLIBDENO",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROPLEX BMo 12 x 1 L",
+    "base": "AGROPLEX BMo",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGROPLEX BMo 4 X 5 L (IEPS 0%)",
+    "base": "AGROPLEX BMo",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AMINOCON PLUS 10 L",
+    "base": "AMINOCON PLUS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "AMINOACIDOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "AMINOCON PLUS 20 L",
+    "base": "AMINOCON PLUS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "AMINOACIDOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "AV5G 1 x 20",
+    "base": "AV5G",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AV5G 12 x 1 L",
+    "base": "AV5G",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BAYFOLAN FORTE 12 X 1 L",
+    "base": "BAYFOLAN FORTE",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BAYFOLAN FORTE SL11",
+    "base": "BAYFOLAN FORTE SL11",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "NUTRIENTES FOLIARES",
+    "cultivos": []
+  },
+  {
+    "nombre": "BAYFOLAN SOLIDO",
+    "base": "BAYFOLAN SOLIDO",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "NUTRIENTES FOLIARES",
+    "cultivos": []
+  },
+  {
+    "nombre": "BAYFOLAN SOLIDO 12 X 1 KG BAG MX",
+    "base": "BAYFOLAN SOLIDO",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOARRANKE 8-24    1 LT",
+    "base": "BIOARRANKE 8-24    1 LT",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOARRANKE 8-24    5 LITROS",
+    "base": "BIOARRANKE 8-24    5 LITROS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "8-24-00",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOARRANKE 8-24   PZA 20 LTS",
+    "base": "BIOARRANKE 8-24   PZA 20 LTS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOARRANQUE 8-24",
+    "base": "BIOARRANQUE 8-24",
+    "grupo": "NUTRICION",
+    "subgrupo": "ENRAIZADOR",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOARRANQUE 8-25",
+    "base": "BIOARRANQUE 8-25",
+    "grupo": "NUTRICION",
+    "subgrupo": "ENRAIZADOR",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOARRANQUE 8-26",
+    "base": "BIOARRANQUE 8-26",
+    "grupo": "NUTRICION",
+    "subgrupo": "ENRAIZADOR",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOGIB SOLUBLE",
+    "base": "BIOGIB SOLUBLE",
+    "grupo": "NUTRICION",
+    "subgrupo": "REGULADOR DE CRECIMIENTO",
+    "ia": "GIBERELINAS",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOGIB SOLUBLE 240 X .010",
+    "base": "BIOGIB SOLUBLE 240 X .010",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "ÁCIDO GIBERÉLICO",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOGIB UVA",
+    "base": "BIOGIB UVA",
+    "grupo": "NUTRICION",
+    "subgrupo": "REGULADOR DE CRECIMIENTO",
+    "ia": "GIBERELINAS",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOGIB UVA 12 X .320 GRS",
+    "base": "BIOGIB UVA 12 X .320 GRS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOZYME TF 12 X 1 L",
+    "base": "BIOZYME TF",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIOZYME TF 24 X 225 ML",
+    "base": "BIOZYME TF 24 X",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CORON 25-0-0+0,5B 1 X 20 LT",
+    "base": "CORON 25-0-0+0,5B",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "NPK",
+    "cultivos": []
+  },
+  {
+    "nombre": "CYSTAR 10 X 1 LT",
+    "base": "CYSTAR 10 X 1 LT",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CYSTAR 200ML",
+    "base": "CYSTAR",
+    "grupo": "NUTRICION",
+    "subgrupo": "REGULADOR DE CRECIMIENTO",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "DELFAN PLUS 1 X 20 L",
+    "base": "DELFAN PLUS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ELEMAX ENC 12 x 1 L",
+    "base": "ELEMAX ENC",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "NPK",
+    "cultivos": []
+  },
+  {
+    "nombre": "ELEMAX ENC 20 LTS",
+    "base": "ELEMAX ENC 20 LTS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "NPK",
+    "cultivos": []
+  },
+  {
+    "nombre": "ETHREL SL240 12 X 1 L BOT MX (IEPS 0%)",
+    "base": "ETHREL SL240",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "EXCELGROW 12X1 L",
+    "base": "EXCELGROW",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "FERTIGRO 8-24-0",
+    "base": "FERTIGRO 8-24-0",
+    "grupo": "NUTRICION",
+    "subgrupo": "FERTILIZANTE",
+    "ia": "NPK LIQUIDO",
+    "cultivos": []
+  },
+  {
+    "nombre": "FERTISYNERGY KALIDAD 20 x 1 Kg",
+    "base": "FERTISYNERGY KALIDAD 20 x",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "FOLTRON XL 12 X 1 L",
+    "base": "FOLTRON XL",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "GROFOL 20-30-10",
+    "base": "GROFOL 20-30-10",
+    "grupo": "NUTRICION",
+    "subgrupo": "FERTILIZANTE",
+    "ia": "NPK FOLIAR",
+    "cultivos": []
+  },
+  {
+    "nombre": "GROFOL 20-30-10 15 x 1 Kg",
+    "base": "GROFOL 20-30-10 15 x",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "GROFOL 7-25-0 L",
+    "base": "GROFOL 7-25-0 L",
+    "grupo": "NUTRICION",
+    "subgrupo": "FERTILIZANTE",
+    "ia": "NPK FOLIAR",
+    "cultivos": []
+  },
+  {
+    "nombre": "JUNIPERUS STRESS OFF 1 x 20 L",
+    "base": "JUNIPERUS STRESS OFF",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "JUNIPERUS STRESS OFF 12 X 1 L",
+    "base": "JUNIPERUS STRESS OFF",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "JUNIPERUS STRESS OFF 4 x 5 L",
+    "base": "JUNIPERUS STRESS OFF",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "K-FOL",
+    "base": "K-FOL",
+    "grupo": "NUTRICION",
+    "subgrupo": "FERTILIZANTE",
+    "ia": "POTASIO FOLIAR",
+    "cultivos": []
+  },
+  {
+    "nombre": "K-FOL 12 X 1 Kg",
+    "base": "K-FOL",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "POTASIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "LPG456 12 X 1 L",
+    "base": "LPG456",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "MAINSTAY CALCIO",
+    "base": "MAINSTAY CALCIO",
+    "grupo": "NUTRICION",
+    "subgrupo": "NUTRICION CALCIO",
+    "ia": "CALCIO BORO",
+    "cultivos": []
+  },
+  {
+    "nombre": "MASTER CALCIO BZN",
+    "base": "MASTER CALCIO BZN",
+    "grupo": "NUTRICION",
+    "subgrupo": "NUTRICION CALCIO",
+    "ia": "CALCIO BORO ZINC",
+    "cultivos": []
+  },
+  {
+    "nombre": "MASTER CALCIO BZN 1 LITRO",
+    "base": "MASTER CALCIO BZN 1 LITRO",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "CALCIO + BORO + ZINC",
+    "cultivos": []
+  },
+  {
+    "nombre": "MAXIENGORDE",
+    "base": "MAXIENGORDE",
+    "grupo": "NUTRICION",
+    "subgrupo": "FERTILIZANTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "MYCOUP ACTIV BIOLOG 10 X 1 K",
+    "base": "MYCOUP ACTIV BIOLOG 10 X 1 K",
+    "grupo": "NUTRICION",
+    "subgrupo": "BIOLÓGICOS",
+    "ia": "MICORRIZAS",
+    "cultivos": []
+  },
+  {
+    "nombre": "NAUTILUS 1 x 20 L",
+    "base": "NAUTILUS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "NAUTILUS 12 X 1 L",
+    "base": "NAUTILUS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "NOVATHREL 12 x 1 L",
+    "base": "NOVATHREL",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "ETHEPHON",
+    "cultivos": []
+  },
+  {
+    "nombre": "NUCLEOS O-PHOS 1 X 20 LTS",
+    "base": "NUCLEOS O-PHOS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "NPK",
+    "cultivos": []
+  },
+  {
+    "nombre": "PAQUETE CAÑOTAS 2 HA 2 X 1",
+    "base": "PAQUETE CAÑOTAS 2 HA 2 X 1",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "PILATUS",
+    "base": "PILATUS",
+    "grupo": "NUTRICION",
+    "subgrupo": "FERTILIZANTE",
+    "ia": "POTASIO LIQUIDO",
+    "cultivos": []
+  },
+  {
+    "nombre": "PINAFULL",
+    "base": "PINAFULL",
+    "grupo": "NUTRICION",
+    "subgrupo": "BIOESTIMULANTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "PINAFULL  1 LITRO",
+    "base": "PINAFULL  1 LITRO",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "PINAFULL  250 ML",
+    "base": "PINAFULL",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "CPA",
+    "cultivos": []
+  },
+  {
+    "nombre": "PLAN-T 6x500 GRM",
+    "base": "PLAN-T 6x500 GRM",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "PLANTHREL 480 12 x 1 L",
+    "base": "PLANTHREL 480",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "ETHEPHON",
+    "cultivos": []
+  },
+  {
+    "nombre": "PLANTHREL 720 12 x 1 L",
+    "base": "PLANTHREL 720",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "ETHEPHON",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL BORO L 9% 1 x 20 L",
+    "base": "POLIQUEL BORO L 9%",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "BORO",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL BORO L 9% 12 X 1 L",
+    "base": "POLIQUEL BORO L 9%",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "BORO",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL CALCIO 1 x 20",
+    "base": "POLIQUEL CALCIO",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "CALCIO + BORO",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL Fe 1 x 20 L",
+    "base": "POLIQUEL Fe",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "FIERRO",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL Fe 12 x 1 L",
+    "base": "POLIQUEL Fe",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "FIERRO",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL MULTI 12 X 1 L",
+    "base": "POLIQUEL MULTI",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL Zn 1 x 20 L",
+    "base": "POLIQUEL Zn",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "ZINC",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLIQUEL Zn 12 x 1 L",
+    "base": "POLIQUEL Zn",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "ZINC",
+    "cultivos": []
+  },
+  {
+    "nombre": "PROGIBB 40% GS 250 GRS",
+    "base": "PROGIBB 40% GS 250 GRS",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "QUERKUS SMART SELECT 1 X 20 L",
+    "base": "QUERKUS SMART SELECT",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "QUERKUS SMART SELECT 12 X 1 L",
+    "base": "QUERKUS SMART SELECT",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "QUERKUS SMART SELECT 4 X 5 L",
+    "base": "QUERKUS SMART SELECT",
+    "grupo": "NUTRICION",
+    "subgrupo": "MEJORADOR DE SUELOS",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "RAIZAL 400 15 x 1 Kg",
+    "base": "RAIZAL 400 15 x",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "RESID MG 1 x 10 KG",
+    "base": "RESID MG",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "RETAIN 830GRS",
+    "base": "RETAIN 830GRS",
+    "grupo": "NUTRICION",
+    "subgrupo": "REGULADOR DE CRECIMIENTO",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ROOTEX 1 Kg",
+    "base": "ROOTEX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ROOTING NLT 1 X 20 L",
+    "base": "ROOTING NLT",
+    "grupo": "NUTRICION",
+    "subgrupo": "ENRAIZADOR",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ROOTING NLT 12 X 1 L",
+    "base": "ROOTING NLT",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SILEX 1 X 20 L",
+    "base": "SILEX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SILEX 12 X 1 L",
+    "base": "SILEX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "STYRON 12 X 1 L",
+    "base": "STYRON",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUMAGROW 1 X 10 L",
+    "base": "SUMAGROW",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUMAGROW 12 X 1 L",
+    "base": "SUMAGROW",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPER GREEN 20-30-10 PS",
+    "base": "SUPER GREEN 20-30-10 PS",
+    "grupo": "NUTRICION",
+    "subgrupo": "FERTILIZANTE",
+    "ia": "NPK",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA ENGORDE MAX 1 X 20 L",
+    "base": "SUPRA ENGORDE MAX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "POTASIO COLOIDAL",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA ENGORDE MAX 12 X 1 L",
+    "base": "SUPRA ENGORDE MAX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "POTASIO COLOIDAL",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA ENGORDE MAX 4 X 5 L",
+    "base": "SUPRA ENGORDE MAX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "POTASIO COLOIDAL",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA Fe 1 X 20 L",
+    "base": "SUPRA Fe",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA HARD 1 X 20 L (IEPS 0%)",
+    "base": "SUPRA HARD",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "CALCIO + BORO",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA HARD 12 X 1 L",
+    "base": "SUPRA HARD",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "CALCIO + BORO",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA HORMONAL 1 X 20",
+    "base": "SUPRA HORMONAL",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA HORMONAL 12 X 1 L",
+    "base": "SUPRA HORMONAL",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA HORMONAL 4 X 5 L",
+    "base": "SUPRA HORMONAL",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA MG 1 X 20 L",
+    "base": "SUPRA MG",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "MAGNESIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPRA MG 12 x 1 L",
+    "base": "SUPRA MG",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "TURBO ROOT 20 LT",
+    "base": "TURBO ROOT 20 LT",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "UTRISHA N BAGPET",
+    "base": "UTRISHA N BAGPET",
+    "grupo": "NUTRICION",
+    "subgrupo": "BIOLÓGICOS",
+    "ia": "AZOSPIRILLUM",
+    "cultivos": []
+  },
+  {
+    "nombre": "UTRISHA N BAGPET 30 x 0.33 KG MEX",
+    "base": "UTRISHA N BAGPET 30 x 0.33 KG MEX",
+    "grupo": "NUTRICION",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "VITASOIL 6 x 2 Kg",
+    "base": "VITASOIL 6 x",
+    "grupo": "NUTRICION",
+    "subgrupo": "BIOLÓGICOS",
+    "ia": "COMPLEJO BACTERIANO",
+    "cultivos": []
+  },
+  {
+    "nombre": "VOLTAN 10 X 1 K",
+    "base": "VOLTAN 10 X 1 K",
+    "grupo": "NUTRICION",
+    "subgrupo": "BIOLÓGICOS",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "YUCATECH",
+    "base": "YUCATECH",
+    "grupo": "NUTRICION",
+    "subgrupo": "BIOESTIMULANTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ALIETTE (CV) WG80",
+    "base": "ALIETTE (CV) WG80",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "FOSETIL ALUMINIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "ALIETTE 6 X 2 KG (IEPS 0%)",
+    "base": "ALIETTE 6 X 2 KG (IEPS 0%)",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ANTRACOL WP70",
+    "base": "ANTRACOL WP70",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "PROPINEB",
+    "cultivos": []
+  },
+  {
+    "nombre": "APOLO 10 X 1 K",
+    "base": "APOLO 10 X 1 K",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "BIOLÓGICOS",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "APROACH POWER",
+    "base": "APROACH POWER",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "PICOXISTROBINA+CIPROCONAZOLE",
+    "cultivos": []
+  },
+  {
+    "nombre": "BARBET 720 SA 12x950ML",
+    "base": "BARBET 720 SA",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "CLOROTALONIL",
+    "cultivos": []
+  },
+  {
+    "nombre": "BUMPER 25 CE 12 x 1 L",
+    "base": "BUMPER 25 CE",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CONSENTO (CV) SC450",
+    "base": "CONSENTO (CV) SC450",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "PROPAMOCARB+FENAMIDONA",
+    "cultivos": []
+  },
+  {
+    "nombre": "CONSIST MAX SC500",
+    "base": "CONSIST MAX SC500",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "MANDIPROPAMID",
+    "cultivos": []
+  },
+  {
+    "nombre": "CONSIST MAX SC500 12 X 1 L",
+    "base": "CONSIST MAX SC500",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CUPRAVIT HYDRO WP50",
+    "base": "CUPRAVIT HYDRO WP50",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "COBRE",
+    "cultivos": []
+  },
+  {
+    "nombre": "CUPRAVIT HYDRO WP50 20 X 1 K (IEPS 0%)",
+    "base": "CUPRAVIT HYDRO WP50 20 X 1 K (IEPS 0%)",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "HIDROXIDO DE CÚPRICO",
+    "cultivos": []
+  },
+  {
+    "nombre": "DOMINUS 800 PZA 656 GRS",
+    "base": "DOMINUS 800 PZA 656 GRS",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "FAMSTER 16 X 1 KG 6% IEPS",
+    "base": "FAMSTER 16 X 1 KG 6% IEPS",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "TIOFANATO DE METILO",
+    "cultivos": []
+  },
+  {
+    "nombre": "FUNGOXYL 77 PH 18 X 1 K (IEPS 6%)",
+    "base": "FUNGOXYL 77 PH 18 X 1 K (IEPS 6%)",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "FURONTO 80WG(Fosetil Aluminio) 16 x 1 K",
+    "base": "FURONTO 80WG(Fosetil Aluminio) 16 x 1 K",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "FOSETIL ALUMINIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "GALATHOS WG 20 X 1 Kg",
+    "base": "GALATHOS WG 20 X",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "HIDROXIDO DE COBRE",
+    "cultivos": []
+  },
+  {
+    "nombre": "GLOBTYL-AL 80 WDG",
+    "base": "GLOBTYL-AL 80 WDG",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "FOSETIL ALUMINIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "GLOBTYL-AL 80 WDG 6 X 2 K",
+    "base": "GLOBTYL-AL 80 WDG 6 X 2 K",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "JABALI 80% GD 10x1 KG",
+    "base": "JABALI 80% GD 10x1 KG",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "FOSETIL ALUMINIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "K3 12 x 1 K",
+    "base": "K3",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "LINAJE 70% PH 12x1 KG",
+    "base": "LINAJE 70% PH",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "TIOFANATO DE METILO",
+    "cultivos": []
+  },
+  {
+    "nombre": "MANCOLAXYL 72 WP 1 Kg (IEPS 6%)",
+    "base": "MANCOLAXYL 72 WP 1 Kg (IEPS 6%)",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "MANTARRAYA 1K",
+    "base": "MANTARRAYA 1K",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "MANCOZEB",
+    "cultivos": []
+  },
+  {
+    "nombre": "MASTERCOP SC 12 X 1 L",
+    "base": "MASTERCOP SC",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "MASTERCOP SC 2 X 10 L",
+    "base": "MASTERCOP SC 2 X",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "PREVICUR ENERGY SL840",
+    "base": "PREVICUR ENERGY SL840",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "PROPAMOCARB+FOSETIL",
+    "cultivos": []
+  },
+  {
+    "nombre": "PYRO 12 X 1 K",
+    "base": "PYRO",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "RANMAN 345 SC 12X1 L",
+    "base": "RANMAN 345 SC",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SERENADE ASO",
+    "base": "SERENADE ASO",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "BIOLÓGICOS",
+    "ia": "BACILLUS SUBTILIS",
+    "cultivos": []
+  },
+  {
+    "nombre": "SERENADE ASO 12 X 1 L",
+    "base": "SERENADE ASO",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "BACILLUS SUBTILIS",
+    "cultivos": []
+  },
+  {
+    "nombre": "SERENADE ASO 2 X 10 L",
+    "base": "SERENADE ASO 2 X",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "BACILLUS SUBTILIS",
+    "cultivos": []
+  },
+  {
+    "nombre": "STAR TALL 240 CE 12 X .950 L",
+    "base": "STAR TALL 240 CE 12 X .950 L",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "STRATEGY 25% CE 12 x 950 ML",
+    "base": "STRATEGY 25% CE",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "TOKAT 240 CE 16X1 L",
+    "base": "TOKAT 240 CE 16X1 L",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "METALAXIL",
+    "cultivos": []
+  },
+  {
+    "nombre": "TRICHOSYM BIO 12 X 1 L",
+    "base": "TRICHOSYM BIO",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "BIOLÓGICOS",
+    "ia": "TRICHODERMA",
+    "cultivos": []
+  },
+  {
+    "nombre": "TWINSTAR XTRA 12X1L",
+    "base": "TWINSTAR XTRA",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "TRIFLOXISTROBINA+TEBUCONAZOLE",
+    "cultivos": []
+  },
+  {
+    "nombre": "VOLTIO 500 PH 16x1 KG",
+    "base": "VOLTIO 500 PH 16x1 KG",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "CARBENDAZIM",
+    "cultivos": []
+  },
+  {
+    "nombre": "VONDOZEB 80 24 X 1 K (0% IEPS)",
+    "base": "VONDOZEB 80 24 X 1 K (0% IEPS)",
+    "grupo": "FUNGICIDA",
+    "subgrupo": "",
+    "ia": "MANCOZEB",
+    "cultivos": []
+  },
+  {
+    "nombre": "ALIEN 60% GD 250x10 G",
+    "base": "ALIEN 60% GD 250x10 G",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AMETREX 80 WG 1 KG (IEPS 0%) a",
+    "base": "AMETREX 80 WG 1 KG (IEPS 0%) a",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "AMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "ARROW 80% GD 1 KG",
+    "base": "ARROW 80% GD",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "AMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "BULLTERRIER 4% OD 12x1 L",
+    "base": "BULLTERRIER 4% OD",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "NICOSULFURON",
+    "cultivos": []
+  },
+  {
+    "nombre": "CAYAANA 41% LS 15x950 ML",
+    "base": "CAYAANA 41% LS 15x950 ML",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLIFOSATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "CAYAANA 41% LS 2x10 L",
+    "base": "CAYAANA 41% LS 2x10 L",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLIFOSATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "CAYAANA 41% LS 4x5 L",
+    "base": "CAYAANA 41% LS",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLIFOSATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "CONVEY COMBINADO (KIT 0.1 + 1L)",
+    "base": "CONVEY COMBINADO (KIT 0.1 + 1L)",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "DURMINA 40 SC 950 ML",
+    "base": "DURMINA 40 SC",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "FAENA CLASICO 12 X 1 L 0% IEPS",
+    "base": "FAENA CLASICO",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLIFOSATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "FAENA CLASICO 2 X 10 0% IEPS",
+    "base": "FAENA CLASICO 2 X 10 0% IEPS",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLIFOSATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "FAENA FUERTE 12 X 1 L",
+    "base": "FAENA FUERTE",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLIFOSATO + ADHERENTE",
+    "cultivos": []
+  },
+  {
+    "nombre": "FAENA FUERTE 2 X 10",
+    "base": "FAENA FUERTE 2 X 10",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLIFOSATO + ADHERENTE",
+    "cultivos": []
+  },
+  {
+    "nombre": "GABINO 80 WG 12 X 1 K",
+    "base": "GABINO 80 WG",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "DIURON",
+    "cultivos": []
+  },
+  {
+    "nombre": "GALANT ULTRA 12 X 1 L (IEPS 0%)",
+    "base": "GALANT ULTRA",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "GALANT ULTRA 2 X 10 L (0% IEPS)",
+    "base": "GALANT ULTRA 2 X 10 L (0% IEPS)",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "IXI (PARAQUAT) 12 X 900ML",
+    "base": "IXI (PARAQUAT)",
+    "grupo": "HERBICIDA",
+    "subgrupo": "QUEMANTE",
+    "ia": "PARAQUAT",
+    "cultivos": []
+  },
+  {
+    "nombre": "IXI (PARAQUAT) 4 X 5 L",
+    "base": "IXI (PARAQUAT)",
+    "grupo": "HERBICIDA",
+    "subgrupo": "QUEMANTE",
+    "ia": "PARAQUAT",
+    "cultivos": []
+  },
+  {
+    "nombre": "KARMEX  80 XP 12 X 1 K",
+    "base": "KARMEX  80 XP",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "DIURON",
+    "cultivos": []
+  },
+  {
+    "nombre": "LEGACY 24X350ML",
+    "base": "LEGACY 24X350ML",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "MESOTRIONE",
+    "cultivos": []
+  },
+  {
+    "nombre": "MULTITRON 12 x 1 L",
+    "base": "MULTITRON",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "PICLORAM + 2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "MULTITRON 2 x 10 L",
+    "base": "MULTITRON 2 x",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "PICLORAM + 2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "NISRUT 12X1L",
+    "base": "NISRUT",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "NICOSULFURON 40G/L",
+    "cultivos": []
+  },
+  {
+    "nombre": "ORION AGAVE 700 WG 12 X 1 K 6% IEPS",
+    "base": "ORION AGAVE 700 WG",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ORUS 101 26% SC 12x950 ML",
+    "base": "ORUS 101 26% SC",
+    "grupo": "HERBICIDA",
+    "subgrupo": "POTREROS",
+    "ia": "PICLORAM + 2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "ORUS 101 26% SC 2x10 L",
+    "base": "ORUS 101 26% SC 2x10 L",
+    "grupo": "HERBICIDA",
+    "subgrupo": "POTREROS",
+    "ia": "PICLORAM + 2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "ORUS 101 26% SC 4x5 L",
+    "base": "ORUS 101 26% SC",
+    "grupo": "HERBICIDA",
+    "subgrupo": "POTREROS",
+    "ia": "PICLORAM + 2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "ORUS MAX 96% GD 12x500 GR",
+    "base": "ORUS MAX 96% GD",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "POLAR 90 1 Kg",
+    "base": "POLAR 90",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "ATRAZINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "PRYLLA (Diuron 80% WG) 12 x 1 Kg",
+    "base": "PRYLLA (Diuron 80% WG)",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "DIURON",
+    "cultivos": []
+  },
+  {
+    "nombre": "QUATRO 200 GR I.A./L 4x5",
+    "base": "QUATRO 200 GR I.A./L",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "PARAQUAT",
+    "cultivos": []
+  },
+  {
+    "nombre": "RAINVAR 12X1K",
+    "base": "RAINVAR",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "BROMACILO 80%",
+    "cultivos": []
+  },
+  {
+    "nombre": "RAYOQUAT 25% SC 900ML",
+    "base": "RAYOQUAT 25% SC",
+    "grupo": "HERBICIDA",
+    "subgrupo": "QUEMANTE",
+    "ia": "PARAQUAT",
+    "cultivos": []
+  },
+  {
+    "nombre": "RINO DUO SC 12x900 ML",
+    "base": "RINO DUO SC",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "PARAQUAT + DIURON",
+    "cultivos": []
+  },
+  {
+    "nombre": "RINO DUO SC 5 L",
+    "base": "RINO DUO SC",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "PARAQUAT + DIURON",
+    "cultivos": []
+  },
+  {
+    "nombre": "SELECT ULTRA 12 X 1 L",
+    "base": "SELECT ULTRA",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SENCOR SC480 12 X 1 L (IEPS 0%)",
+    "base": "SENCOR SC480",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SHADOW 240CE 24X500ML",
+    "base": "SHADOW 240CE 24X500ML",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "TACOMA H375 41% CE 950ML",
+    "base": "TACOMA H375 41% CE",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "AMETRINA + 2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "TARANG 150 SL 12 X 1 L",
+    "base": "TARANG 150 SL",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLUFOSINATO DE AMONIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "TARANG 4 X 5 L",
+    "base": "TARANG",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLUFOSINATO DE AMONIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "TARANG ULTRA 280 SL 12 X 1 L",
+    "base": "TARANG ULTRA 280 SL",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "GLUFOSINATO DE AMONIO",
+    "cultivos": []
+  },
+  {
+    "nombre": "TOMAHAWK 200 CE 12 X 1 L",
+    "base": "TOMAHAWK 200 CE",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "TORDON XT 12 X 1 L",
+    "base": "TORDON XT",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "AMINOPYRALID + 2,4.D",
+    "cultivos": []
+  },
+  {
+    "nombre": "TRONADOR D",
+    "base": "TRONADOR D",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "HALOXIFOP-P METIL",
+    "cultivos": []
+  },
+  {
+    "nombre": "TRONADOR D 12 X 1 L",
+    "base": "TRONADOR D",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "UNIAMINA 480 4 X 5 L",
+    "base": "UNIAMINA 480",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "UNIQUAT 12 X 900 ML",
+    "base": "UNIQUAT",
+    "grupo": "HERBICIDA",
+    "subgrupo": "QUEMANTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "UNIQUAT 4 X 5 L",
+    "base": "UNIQUAT",
+    "grupo": "HERBICIDA",
+    "subgrupo": "QUEMANTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "VERSATIL (AMETRINA + 2,4-D) 16 X 950 ML",
+    "base": "VERSATIL (AMETRINA + 2,4-D) 16 X",
+    "grupo": "HERBICIDA",
+    "subgrupo": "",
+    "ia": "AMETRINA + 2,4-D",
+    "cultivos": []
+  },
+  {
+    "nombre": "ALICANTE 38% CE 950 ML",
+    "base": "ALICANTE 38% CE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ALICANTE CE 24x240 ML",
+    "base": "ALICANTE CE 24x240 ML",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPID MAX 300",
+    "base": "ASPID MAX 300",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "ACETAMIPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "BATAM 12x1 L",
+    "base": "BATAM",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "THIODICARB",
+    "cultivos": []
+  },
+  {
+    "nombre": "BATAM 24x500 ML",
+    "base": "BATAM 24x500 ML",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "THIODICARB",
+    "cultivos": []
+  },
+  {
+    "nombre": "BAVARON 1.80% CE 12x1 L BANDA VERDE",
+    "base": "BAVARON 1.80% CE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "ABAMECTINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "BELT SC480",
+    "base": "BELT SC480",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BOTMIDY 24 x 500 ML",
+    "base": "BOTMIDY 24 x",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BOTMIDY 24X500ML",
+    "base": "BOTMIDY 24X500ML",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "BETA-CIFLUTRINA+IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "CHLORBAN 400 CE 1 X 20 L (IEPS 7%)",
+    "base": "CHLORBAN 400 CE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CLORPIRIFOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "CHLORBAN 400 CE 12 X 970 ML",
+    "base": "CHLORBAN 400 CE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CLORPIRIFOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "CLAVIS SC480",
+    "base": "CLAVIS SC480",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CLAVIS SC481",
+    "base": "CLAVIS SC481",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CONFIDOR BLUE SC350",
+    "base": "CONFIDOR BLUE SC350",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "CONVEY COMBINADO",
+    "base": "CONVEY COMBINADO",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CLORANTRANILIPROL+TIAMETOXAM",
+    "cultivos": []
+  },
+  {
+    "nombre": "CURBIX SC200",
+    "base": "CURBIX SC200",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "ETHIPROLE",
+    "cultivos": []
+  },
+  {
+    "nombre": "DECIS FORTE EC100",
+    "base": "DECIS FORTE EC100",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "DELTAMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "DEMON 950ML",
+    "base": "DEMON",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CIPERMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "DIAZOL 600 EW 12 X 1",
+    "base": "DIAZOL 600 EW",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "DIAZINON",
+    "cultivos": []
+  },
+  {
+    "nombre": "DIAZOL 600 EW 2 X 10 L",
+    "base": "DIAZOL 600 EW 2 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "DIAZINON",
+    "cultivos": []
+  },
+  {
+    "nombre": "DYNAMO SC (FIPRONIL) 16 X 1 L",
+    "base": "DYNAMO SC (FIPRONIL) 16 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "FIPRONIL",
+    "cultivos": []
+  },
+  {
+    "nombre": "DYNAMO SC (FIPRONIL) 64 X 250 ML",
+    "base": "DYNAMO SC (FIPRONIL) 64 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "FIPRONIL",
+    "cultivos": []
+  },
+  {
+    "nombre": "FIDATO",
+    "base": "FIDATO",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CLORANTRANILIPROL",
+    "cultivos": []
+  },
+  {
+    "nombre": "FIDATO 24 x 300 GRS",
+    "base": "FIDATO 24 x 300 GRS",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "GARGOLA 48% CE 12x950 ML",
+    "base": "GARGOLA 48% CE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CLORPIRIFOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "GARGOLA 48% CE 1x20 L",
+    "base": "GARGOLA 48% CE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CLORPIRIFOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "JUPITER 40% CE 20x1 L",
+    "base": "JUPITER 40% CE 20x1 L",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "DIMETOATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "JUPITER 400 CE 20 L",
+    "base": "JUPITER 400 CE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "DIMETOATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "KIK 100 CE 64 X 250 ML",
+    "base": "KIK 100 CE 64 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "ALFACIPERMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "KNOX OUT 12 X .950 ML",
+    "base": "KNOX OUT 12 X .950 ML",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CLORPIRIFOS + PERMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "LOXTON 16 X 1 L",
+    "base": "LOXTON 16 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "ALFACIPERMETRINA + IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "LOXTON 64 X 250 ML",
+    "base": "LOXTON 64 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "ALFACIPERMETRINA + IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "MAJESTY 12 X 1 L",
+    "base": "MAJESTY",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "NEMATICIDA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "MALAT 1000  12x1 L BANDA AZUL",
+    "base": "MALAT 1000",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "MALATHION",
+    "cultivos": []
+  },
+  {
+    "nombre": "MALAT 1000  12x1 L VERDE",
+    "base": "MALAT 1000",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "MALATHION",
+    "cultivos": []
+  },
+  {
+    "nombre": "MALAT 1000 VERDE  1X20L",
+    "base": "MALAT 1000 VERDE",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "MALATHION",
+    "cultivos": []
+  },
+  {
+    "nombre": "MALPHOS 1000 1 X 20 L (IEPS 6%)",
+    "base": "MALPHOS 1000",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "MALATHION",
+    "cultivos": []
+  },
+  {
+    "nombre": "MALPHOS1000 12 X 950 ML",
+    "base": "MALPHOS1000",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "MALATHION",
+    "cultivos": []
+  },
+  {
+    "nombre": "MASAI 350GR 12x1L",
+    "base": "MASAI 350GR",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "MASAI 350GR 24x200ML",
+    "base": "MASAI 350GR 24x200ML",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "MONOUPEL 600 SL 12 X 970 ML",
+    "base": "MONOUPEL 600 SL",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "MURALLA MAX",
+    "base": "MURALLA MAX",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "BIFENTRINA+IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "MURALLA MAX 20 X 500 ML (IEPS 6%)",
+    "base": "MURALLA MAX 20 X 500 ML (IEPS 6%)",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "NEW LEVERAGE OD85",
+    "base": "NEW LEVERAGE OD85",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "BUPROFEZIN+IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "NEW LEVERAGE OD85 12 X 1 L BOT MX",
+    "base": "NEW LEVERAGE OD85",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "NUGOR 400 1 X 20 L (IEPS 7%)",
+    "base": "NUGOR 400",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "DIMETOATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "NUGOR 400 12 X 970 ML",
+    "base": "NUGOR 400",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "DIMETOATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "OXTRO",
+    "base": "OXTRO",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "NEMATICIDA",
+    "ia": "OXAMYL 240G/L",
+    "cultivos": []
+  },
+  {
+    "nombre": "OXTRO (OXAMYL 240G/L SL) 10 L",
+    "base": "OXTRO (OXAMYL 240G/L SL)",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "OXAMYL",
+    "cultivos": []
+  },
+  {
+    "nombre": "OXTRO (OXAMYL 240G/L SL) 1L/D  12x1 L",
+    "base": "OXTRO (OXAMYL 240G/L SL) 1L/D",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "NEMATICIDA",
+    "ia": "OXAMYL",
+    "cultivos": []
+  },
+  {
+    "nombre": "PALGUS",
+    "base": "PALGUS",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "FENPIROXIMATE",
+    "cultivos": []
+  },
+  {
+    "nombre": "PALGUS 48 X 100 ML",
+    "base": "PALGUS 48 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "PARDO 90% PS 100 x 100 G",
+    "base": "PARDO 90% PS 100 x",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "METOMILO",
+    "cultivos": []
+  },
+  {
+    "nombre": "PERKIL 50 EC 12 X 970 ML (IEPS 7%)",
+    "base": "PERKIL 50 EC",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "PERMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "PIRAÑA 340 CE 24x240ML",
+    "base": "PIRAÑA 340 CE 24x240ML",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "RAPTOR 20% GD 20 GRS (SOBRE)",
+    "base": "RAPTOR 20% GD 20 GRS (SOBRE)",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SCARLET 180 EC 12 X 1 L",
+    "base": "SCARLET 180 EC",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SEMEVIN FS350",
+    "base": "SEMEVIN FS350",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "TIAMETOXAM+SEDAXANE",
+    "cultivos": []
+  },
+  {
+    "nombre": "SEMEVIN FS350 12 X 1 L (IEPS 6%)",
+    "base": "SEMEVIN FS350",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "THIODICARB",
+    "cultivos": []
+  },
+  {
+    "nombre": "SEMEVIN FS350 20 X 500 ML",
+    "base": "SEMEVIN FS350 20 X",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "THIODICARB",
+    "cultivos": []
+  },
+  {
+    "nombre": "SIVANTO PRIME SL200",
+    "base": "SIVANTO PRIME SL200",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "FLUPYRADIFURONE",
+    "cultivos": []
+  },
+  {
+    "nombre": "STARGOLD 7 G 1 X 20 K",
+    "base": "STARGOLD",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "STINGUO 70 64 x 250 ML",
+    "base": "STINGUO 70 64 x",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SUPREMO 20 EC 12 X 970ML",
+    "base": "SUPREMO 20 EC",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "CIPERMETRINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "TEGA",
+    "base": "TEGA",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "SPIROTETRAMAT",
+    "cultivos": []
+  },
+  {
+    "nombre": "TURBULANS 15G 1 X 7 K (IEPS 9%)",
+    "base": "TURBULANS",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "TURBULANS 5 G 1 X 20 KGS (IEPS 9%)",
+    "base": "TURBULANS",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "TERBUFOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "UNIPRID 350 SC 12 X 1 L",
+    "base": "UNIPRID 350 SC",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "UNIPRID 8G 1 X 20 Kg",
+    "base": "UNIPRID",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "IMIDACLOPRID",
+    "cultivos": []
+  },
+  {
+    "nombre": "VYDATE C-LV",
+    "base": "VYDATE C-LV",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "NEMATICIDA",
+    "ia": "OXAMYL",
+    "cultivos": []
+  },
+  {
+    "nombre": "VYDATE C-LV 12 X 1 L",
+    "base": "VYDATE C-LV",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "VYDATE C-LV 4X4 L",
+    "base": "VYDATE C-LV",
+    "grupo": "INSECTICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BACTRIX 1 X 20 L",
+    "base": "BACTRIX",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BACTRIX 12 X 1 L",
+    "base": "BACTRIX",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BACTRIX 4 X 5 L",
+    "base": "BACTRIX",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BLISSFUL (Oxit+Estrep) 16 x 1 Kg",
+    "base": "BLISSFUL (Oxit+Estrep) 16 x",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "OXITETRACICLINA + ESTREPTOMICINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "BRIDON 100 PH 10x1 Kg",
+    "base": "BRIDON 100 PH 10x1 Kg",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BRIDON 500 PH 1 Kg",
+    "base": "BRIDON 500 PH",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "KASUGLOB 4% SL 12 X 1 L",
+    "base": "KASUGLOB 4% SL",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "KASUMIN 20 SL  12 X 1 0% IEPS",
+    "base": "KASUMIN 20 SL",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "KASUGAMICINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "KASUMIN 4 L 12x1 L",
+    "base": "KASUMIN",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "KASUGAMICINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "KAXTOLI (Sulfato Kanamicina) 16 x 1 Kg",
+    "base": "KAXTOLI (Sulfato Kanamicina) 16 x",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "SULFATO DE KANAMICINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "KUKULCAN 41CS 24x500ML",
+    "base": "KUKULCAN 41CS 24x500ML",
+    "grupo": "BACTERICIDA",
+    "subgrupo": "",
+    "ia": "KASUGAMICINA",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX ABC 1 x 20 L",
+    "base": "AGREX ABC",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX ABC 12 X 1",
+    "base": "AGREX ABC",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "REGULADOR DE PH",
+    "ia": "ÁCIDOS INORGÁNICOS Y DIOCTIL SULFOSUCCINATO",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX F 1 X 20 L (IEPS 0%)",
+    "base": "AGREX F",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "ADHERENTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX F 12 X 1 L",
+    "base": "AGREX F",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "ADHERENTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX F 4 X 5 L",
+    "base": "AGREX F",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "ADHERENTE",
+    "ia": "TENSOACTIVOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX RP 1 X 20 L",
+    "base": "AGREX RP",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX RP 12 X 1 L",
+    "base": "AGREX RP",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "AGREX RP 4 x 5 L",
+    "base": "AGREX RP",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIONEX 1 x 20",
+    "base": "BIONEX",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BIONEX 12 x 1",
+    "base": "BIONEX",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "DUTEL MAX",
+    "base": "DUTEL MAX",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "ADHERENTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "DUTEL MAX 1 Kg",
+    "base": "DUTEL MAX",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "ÁCIDOS HÚMICOS",
+    "cultivos": []
+  },
+  {
+    "nombre": "HUMIPLEX 50 G ESFERICO 1 x 20 KG",
+    "base": "HUMIPLEX 50 G ESFERICO",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "HUMIPLEX 8G ESFERICO",
+    "base": "HUMIPLEX 8G ESFERICO",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "ACIDO HUMICO",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "HUMIPLEX R",
+    "base": "HUMIPLEX R",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "ACIDO HUMICO",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "HUMISTAR 1 X 20 L",
+    "base": "HUMISTAR",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "INEX-A 15x1 Lt",
+    "base": "INEX-A 15x1 Lt",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "INEX-A 1x20 Lts",
+    "base": "INEX-A",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "K-TIONIC 1 X 20 L 0% IEPS",
+    "base": "K-TIONIC",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "SUSTANCIAS FÚLVICAS",
+    "cultivos": []
+  },
+  {
+    "nombre": "K-TIONIC 12 X 1 L 0% IEPS",
+    "base": "K-TIONIC",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "SUSTANCIAS FÚLVICAS",
+    "cultivos": []
+  },
+  {
+    "nombre": "NANOPRO 12 X 1 L",
+    "base": "NANOPRO",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "PURSHADE 1 X 18.90 KGS",
+    "base": "PURSHADE",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SILWET MAXX 12 X 1 L",
+    "base": "SILWET MAXX",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "SILWET MAXX 12 x 250ML",
+    "base": "SILWET MAXX",
+    "grupo": "COADYUVANTE",
+    "subgrupo": "DISPERSANTE",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CARBON 046",
+    "base": "CARBON 046",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "GAS ETILENO",
+    "ia": "ETILENO",
+    "cultivos": []
+  },
+  {
+    "nombre": "CARBON 046 1 X 20 KGS (16% IVA)",
+    "base": "CARBON 046",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "CARBON 046 CR",
+    "base": "CARBON 046 CR",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "GAS ETILENO",
+    "ia": "ETILENO",
+    "cultivos": []
+  },
+  {
+    "nombre": "CARBON BM8",
+    "base": "CARBON BM8",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "GAS ETILENO",
+    "ia": "ETILENO",
+    "cultivos": []
+  },
+  {
+    "nombre": "CARBON BM8 1 X 20 KGS",
+    "base": "CARBON BM8",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "GAS ETILENO 2.5 TIPO K 13 (16% IVA)",
+    "base": "GAS ETILENO 2.5 TIPO K 13 (16% IVA)",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "MALLA SOMBRA HIBRIDA 50% 52.48 x 164 O/R",
+    "base": "MALLA SOMBRA HIBRIDA 50% 52.48 x 164 O/R",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "NEGRO ACOLCHADO PIÑA 35 G G 11.80X300",
+    "base": "NEGRO ACOLCHADO PIÑA 35 G G 11.80X300",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "RAFIA TWINE 1050 4 KG -",
+    "base": "RAFIA TWINE 1050 4 KG -",
+    "grupo": "GAS ETILENO",
+    "subgrupo": "",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA 425 15L",
+    "base": "ASPERSORA 425",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA A P/TRACTOR SWISSMEX 600L",
+    "base": "ASPERSORA A P/TRACTOR SWISSMEX",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA COSMOS 15L",
+    "base": "ASPERSORA COSMOS",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA GLORIA 15L",
+    "base": "ASPERSORA GLORIA",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA MANUAL LOLA SAFE 20L",
+    "base": "ASPERSORA MANUAL LOLA SAFE",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA MANUAL PACTO 20L",
+    "base": "ASPERSORA MANUAL PACTO",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA MANUAL SOLA 15L",
+    "base": "ASPERSORA MANUAL SOLA",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA MOTORIZADA AGRICOLA 2T/25L",
+    "base": "ASPERSORA MOTORIZADA AGRICOLA 2T/25L",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA MOTORIZADA AGRICOLA 4T/25L",
+    "base": "ASPERSORA MOTORIZADA AGRICOLA 4T/25L",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "ASPERSORA SWISSMEX 15L",
+    "base": "ASPERSORA SWISSMEX",
+    "grupo": "EQUIPO",
+    "subgrupo": "ASPERSORA",
+    "ia": "",
+    "cultivos": []
+  },
+  {
+    "nombre": "BOMBA AGRICOLA DE PRECISION KAPPA 43 C1",
+    "base": "BOMBA AGRICOLA DE PRECISION KAPPA 43 C1",
+    "grupo": "EQUIPO",
+    "subgrupo": "BOMBA",
+    "ia": "",
+    "cultivos": []
+  }
+]

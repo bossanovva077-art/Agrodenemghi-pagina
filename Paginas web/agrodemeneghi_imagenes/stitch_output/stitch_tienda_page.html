@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>AgroDemeneghi | Catálogo Agrícola Premium</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-low": "#f2f4f0",
+              "on-tertiary": "#ffffff",
+              "primary-fixed-dim": "#91d87b",
+              "tertiary-container": "#9d3e6d",
+              "surface-tint": "#2b6c1c",
+              "surface-container-highest": "#e1e3df",
+              "on-error": "#ffffff",
+              "surface-variant": "#e1e3df",
+              "on-surface": "#191c1a",
+              "on-error-container": "#93000a",
+              "on-background": "#191c1a",
+              "surface-container-lowest": "#ffffff",
+              "tertiary": "#7f2655",
+              "inverse-on-surface": "#eff1ed",
+              "primary-container": "#2d6e1e",
+              "tertiary-fixed-dim": "#ffb0d0",
+              "outline-variant": "#c1c9b8",
+              "on-secondary-fixed-variant": "#304f00",
+              "on-surface-variant": "#41493c",
+              "surface": "#f8faf6",
+              "tertiary-fixed": "#ffd8e6",
+              "primary": "#115504",
+              "on-tertiary-fixed-variant": "#7d2453",
+              "on-secondary-container": "#467000",
+              "inverse-primary": "#91d87b",
+              "on-primary-container": "#a6ee8e",
+              "error-container": "#ffdad6",
+              "secondary-fixed-dim": "#96d939",
+              "on-tertiary-container": "#ffcfe0",
+              "on-secondary-fixed": "#102000",
+              "on-primary-fixed-variant": "#0e5302",
+              "secondary-fixed": "#b1f754",
+              "surface-container-high": "#e7e9e5",
+              "surface-container": "#eceeeb",
+              "on-tertiary-fixed": "#3d0024",
+              "inverse-surface": "#2e312f",
+              "on-secondary": "#ffffff",
+              "background": "#f8faf6",
+              "outline": "#717a6b",
+              "surface-bright": "#f8faf6",
+              "on-primary-fixed": "#022100",
+              "on-primary": "#ffffff",
+              "error": "#ba1a1a",
+              "secondary": "#416900",
+              "surface-dim": "#d8dbd7",
+              "secondary-container": "#b1f754",
+              "primary-fixed": "#acf594"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Work Sans", "sans-serif"],
+              "label": ["Work Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(17, 85, 4, 0.08);
+            border-color: #416900;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            height: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f2f4f0;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #b1f754;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-[#f8faf6]/80 dark:bg-emerald-950/80 backdrop-blur-xl shadow-[0_20px_40px_rgba(17,85,4,0.06)]">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 text-emerald-900 dark:text-emerald-100 hover:bg-emerald-50 dark:hover:bg-emerald-800/40 p-2 rounded-full">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="text-emerald-900 dark:text-emerald-50 font-['Newsreader'] font-bold text-2xl tracking-tight">AgroDemeneghi</h1>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-emerald-700 dark:text-lime-400 font-bold transition-colors" href="#">Inicio</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-900 dark:hover:text-emerald-50 transition-colors" href="#">Catálogo</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-900 dark:hover:text-emerald-50 transition-colors" href="#">Nosotros</a>
+<a class="text-emerald-800/70 dark:text-emerald-200/60 hover:text-emerald-900 dark:hover:text-emerald-50 transition-colors" href="#">Contacto</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="active:scale-95 duration-200 text-emerald-900 dark:text-emerald-100 hover:bg-emerald-50 dark:hover:bg-emerald-800/40 p-2 rounded-full">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="active:scale-95 duration-200 text-emerald-900 dark:text-emerald-100 hover:bg-emerald-50 dark:hover:bg-emerald-800/40 p-2 rounded-full relative">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="absolute top-1 right-1 w-2 h-2 bg-secondary rounded-full"></span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-12 pb-24">
+<!-- Hero Search Section -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-12">
+<div class="max-w-2xl">
+<span class="text-secondary font-semibold tracking-widest uppercase text-xs mb-3 block">Excelencia en el Campo</span>
+<h2 class="font-headline text-5xl md:text-6xl text-primary leading-tight mb-6 italic font-bold">Insumos de alta calidad para tu cosecha.</h2>
+<p class="text-on-surface-variant text-lg max-w-lg">Encuentra soluciones especializadas para cada etapa de tu cultivo con el respaldo técnico de AgroDemeneghi.</p>
+</div>
+<div class="w-full md:w-96">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary">search</span>
+<input class="w-full pl-12 pr-4 py-4 bg-surface-container-highest rounded-xl border-none focus:ring-2 focus:ring-secondary transition-all placeholder:text-outline" placeholder="Buscar productos, marcas o equipos..." type="text"/>
+</div>
+</div>
+</div>
+<!-- Category Filters -->
+<div class="flex items-center gap-4 overflow-x-auto pb-4 custom-scrollbar">
+<button class="px-6 py-2.5 rounded-full bg-secondary text-on-secondary font-medium whitespace-nowrap active:scale-95 transition-all shadow-md">All</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-medium whitespace-nowrap active:scale-95 transition-all">Fungicidas</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-medium whitespace-nowrap active:scale-95 transition-all">Herbicidas</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-medium whitespace-nowrap active:scale-95 transition-all">Insecticidas</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-medium whitespace-nowrap active:scale-95 transition-all">Nutrición</button>
+<button class="px-6 py-2.5 rounded-full bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high font-medium whitespace-nowrap active:scale-95 transition-all">Equipo</button>
+</div>
+</section>
+<!-- Product Grid -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Product Card 1 -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Fungicida Pro" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a professional agricultural fertilizer bottle in a clean laboratory setting with soft focus green plants in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSTUH5XRedfCJfKNsMQO6Drb1DVURkEWGu5UoVdvLowfjwjzozQl5P_T22b09mlPGUyyrodjAVoWm0eLy0OFHs8HsC8FHrp8SJecPaWURfv-NBjtoszQdq-brgVi3u10_Hso5krEWQiludsjlIHBhTuYCp1fUQ_cnYnzR500jqvmvVmubQy5maZqH7NQY5GfWjA874Ft_TDjvXv7vg1P6DpTFJBTzzG86poxds_2KcsM8i79Dsy3PJ27p5a5q4S1Mnf78XmdsE5fw"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant text-[10px] font-bold uppercase tracking-wider">Top Venta</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Fungicidas</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">BioProtect Ultra Flow</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Protección sistémica avanzada contra royas y cenicillas en hortalizas.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$1,250.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Herbicida Elite" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Wide angle shot of lush green agricultural fields stretching to horizon under a clear blue sky with soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgkgWgx0JLtndYxKzcbAcl7OnPfSVDoJgJo-zoVdG7d6hwDyRqhQF76s7heblgTmkigg7WTYZz7WCrjSJjkz9deWZOcV82t6tzU3Vsh193gcpKbxD0nhF2djRztDVzXOP1cxvaRTD1LyVuaovF8xPvjXrlUwHfahKvjkX8-uxmnQk1hmtAH4NH1ZNbWUdgXimy6npi2I5QADLMYhYqHPDgT1wqcxLhRXyDVx3-8yIyzH4YbG1u72V5-0w6ajKh8E3iFzeov3Eg1Kg"/>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Herbicidas</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">WeedKiller Max 500</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Control selectivo de maleza de hoja ancha en cultivos de maíz y sorgo.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$890.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Nutricion Foliar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Detailed close up of vibrant green plant leaves with dew drops captured in macro photography with natural bright lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUVtJ6T7iFFJX6RccBAxyiH42mvAcVRRcP0WdJn8KLwve9MjnBN8edxOFY5DxXE0G4H07QRTGFlbd5GV2sIx3V56YkELxB6YKSfosdKzuKvXV_OWDI3xcf2yd67h9PNGUZACRR0I-n9v5SSo_1SLQtoS0DCRl7wE9ihw04HJsMJ_LdcWZF16TbRt95-25UO7JqXhRM_50Xljr1seOamOUh4AK6sseqC2-CiRmjF2aRQ7FaIPk6SyejiMvT8WIi8qE6cjN635prYfk"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant text-[10px] font-bold uppercase tracking-wider">Nuevo</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Nutrición</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">AminoCrop Vitalizer</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Complejo de aminoácidos para recuperación de estrés hídrico y térmico.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$1,420.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+<!-- Product Card 4 -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Aspersora Manual" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High quality stainless steel agricultural tool on a rustic wooden table with gardening gloves and straw hat in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoP7mkkcknh1tYvM9GXKbD2YPbBltYDQRWOHhYBBHUIQaQMElvXo8ClS0v9TR56vrKn9JfGe-KhL_i3A4Zp9Bja8cZ8XcuCpn12owMxd4SAN4vw_1JiTaG3Z5lXfBMKQCYjorDQeL6QHfHtdRRX_fujew0SPMmQQofRx4gueRZS0ClytWzQFsJCy_GKcrQBba7wR7tNbc5rjXoEiZhVdOGooeWZXEdZgem57O7aIPGUR9-y94M51jA9w548_MaD-3rGxvy4CCygaU"/>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Equipo</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">Aspersora SwissMex 15L</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Equipo ergonómico de alta presión para aplicaciones precisas en invernadero.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$3,100.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+<!-- Product Card 5 (Repeated for Grid demonstration) -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Insecticida Total" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Modern minimalist interior of an agricultural supply store with clean wooden shelves and soft ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-IGBDCTQ3poGfFpDet58UDjT_mVQ5pktU6V0jb0y4qyjPxLZ7rp-F3rSy8jF3vhCIvABppG8HJukPi7G50G2Cn9KPORHQ6OYZaxfxi669ZSA85xO0SH5xgUDiKuyvu_esFZq1mb5ediFkT4rm7UVJCx2KfvMlLRo1JDHGhWbRqRxGqzx3LQu2f2uBEpJYshPssm4vEYgTPc7elf-3uEgeCTYuO2sudQ7CU30GOGES7Omaiun_rP5JqG5Pfp2qVzTt30i9P5Oyr24"/>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Insecticidas</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">BugBlocker Pro G</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Insecticida granulado para control de plagas de suelo en hortalizas.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$750.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+<!-- Product Card 6 -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Fertilizante Premium" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Overhead view of various agricultural seeds in small wooden bowls on a light textured surface with organic aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVYrXoFoNxxPBC7TK96OpdY5S9-Bbg6dqG19JlNd7pkcDYoUMcrIvQTEjKfoIN8gmHFNZNLuvhfXBxs3gF7MFqhla--YL4MTxPHhTXDVb3lXD6LdCOATmne9hGkbHy_4dShuZBBwaZVfZCHA95gE2_xws7J3aLQ_dweVL_Qp6nWdEgnMQElyZTK1gjL34FGNELWbq3637jg_HlE9XNs7Yes-74xAnrDW2cdUPLZilQkKPVwvuLWj10n5W7aHu4dXSaJDNXBTU7k0w"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-tertiary-container text-on-tertiary text-[10px] font-bold uppercase tracking-wider">Orgánico</span>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Nutrición</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">NitroGrow Bio Soluble</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Fertilizante de liberación lenta rico en nitrógeno orgánico mineral.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$2,100.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+<!-- Product Card 7 -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Equipo Riego" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Drip irrigation system in a farm field watering small green sprouts during sunset with warm lens flare" src="https://lh3.googleusercontent.com/aida-public/AB6AXuActAQsVSh2WjEWKTzm3MsYnH3Jmna6J6d1DDjd-e8PDRWqMj6GYReIvPw80xHbkfQede0_l1px4KB0HPrJT6LpWAExrIjtzwpYEtbMXrzv0041K6dhHHbG8O21ikDUN2zhOxTX3WnrXDvun2Al1nowMpGLW0lzYI0VRQI1I3gEFC_YpNGBCHdKMMFAgZyyLKU6eeyZCghqqUQcUcsa1j-gS0fyTkiUqiJuSy3ScC5naCOfQ5KyIWeLDobwA034u2ioEkkEBa5TXfM"/>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Equipo</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">Kit Riego Goteo Master</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Sistema completo para media hectárea con goteros autocompensados.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$5,400.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+<!-- Product Card 8 -->
+<div class="product-card group bg-surface-container-lowest p-4 rounded-[16px] transition-all duration-300 border-2 border-transparent">
+<div class="relative h-[200px] rounded-xl overflow-hidden bg-surface-container-low mb-4">
+<img alt="Semillas Calidad" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Close up of a farmer's hands holding a handful of dark rich soil and golden grain seeds in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIcXtyob2ZwANxBI6yI6a2MjDgftognnpyrvOulekxkfmi8pa_b_0W95gCmkLSTDx5EB7v1AVkHYTIxx_d2cXnowuUEoEh3JLS8NA8Y70oXbf6R3_hFLvKkd_ha3CYtCUH6WKHnk9_fVvhiSVrzOH64SPh5pQXlVU3Q6e76K6firEmzc4xuCVPLPAS7ZBonHUDJFU00mialqy0BShRYM2F19tgZxIcJzSst6hlL92hhf0ZniDVxGxMllJwt6z5TQNWrConkMx1fU4"/>
+</div>
+<div class="space-y-2">
+<span class="text-secondary text-xs font-bold tracking-tight uppercase">Nutrición</span>
+<h3 class="font-headline text-xl text-primary font-bold line-clamp-1 italic">RootBooster Plus</h3>
+<p class="text-on-surface-variant text-sm line-clamp-2">Enraizador hormonal con fósforo de alta asimilación para trasplante.</p>
+<div class="flex items-center justify-between pt-4">
+<span class="text-xl font-bold text-secondary">$1,150.00</span>
+<a class="flex items-center gap-2 px-4 py-2 bg-primary text-on-primary rounded-lg text-sm font-semibold hover:bg-surface-tint active:scale-95 transition-all" href="https://wa.me/1234567890">
+                            Cotizar
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Pagination -->
+<nav class="flex items-center justify-center gap-2 mt-20">
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-secondary text-on-secondary font-bold">1</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">2</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">3</button>
+<span class="px-2 text-outline">...</span>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">12</button>
+<button class="w-10 h-10 flex items-center justify-center rounded-lg bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</nav>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-2 bg-[#f8faf6]/80 backdrop-blur-xl shadow-[0_-10px_30px_rgba(17,85,4,0.08)] z-50 rounded-t-3xl">
+<a class="flex flex-col items-center justify-center text-emerald-800/60 px-5 py-2" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-widest font-semibold mt-1">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-lime-100 text-emerald-900 rounded-2xl px-5 py-2" href="#">
+<span class="material-symbols-outlined">potted_plant</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-widest font-semibold mt-1">Catálogo</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-800/60 px-5 py-2" href="#">
+<span class="material-symbols-outlined">heart_plus</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-widest font-semibold mt-1">Favoritos</span>
+</a>
+<a class="flex flex-col items-center justify-center text-emerald-800/60 px-5 py-2" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-['Work_Sans'] text-[10px] uppercase tracking-widest font-semibold mt-1">Carrito</span>
+</a>
+</nav>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary py-20 px-6">
+<div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+<div class="space-y-6">
+<h2 class="font-headline text-3xl italic font-bold">AgroDemeneghi</h2>
+<p class="text-on-primary-container leading-relaxed opacity-80">Líderes en proveeduría agrícola de alta tecnología para el productor moderno. Calidad garantizada en cada producto.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center hover:bg-surface-tint transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center hover:bg-surface-tint transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-lg">Categorías</h4>
+<ul class="space-y-4 opacity-80">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Fungicidas</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Herbicidas</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Insecticidas</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Nutrición Foliar</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-lg">Soporte</h4>
+<ul class="space-y-4 opacity-80">
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Asesoría Técnica</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Envíos y Logística</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Preguntas Frecuentes</a></li>
+<li><a class="hover:text-secondary-fixed transition-colors" href="#">Facturación</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-lg">Boletín</h4>
+<p class="text-sm opacity-80 mb-4">Recibe ofertas exclusivas y consejos agrícolas en tu correo.</p>
+<div class="flex">
+<input class="bg-primary-container border-none rounded-l-lg px-4 py-2 w-full focus:ring-0" placeholder="Tu email" type="email"/>
+<button class="bg-secondary px-4 py-2 rounded-r-lg font-bold">Unirse</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-primary-container flex flex-col md:flex-row justify-between items-center gap-4 opacity-60 text-sm">
+<p>© 2024 AgroDemeneghi. Todos los derechos reservados.</p>
+<div class="flex gap-8">
+<a href="#">Privacidad</a>
+<a href="#">Términos</a>
+</div>
+</div>
+</footer>
+</body></html>

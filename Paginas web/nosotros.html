@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nosotros — AgroDemeneghi · Isla, Veracruz</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,700;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+<style>
+
+:root {
+  --verde:      #2d6e1e;
+  --verde-vivo: #3d8a26;
+  --lima:       #7fc01e;
+  --naranja:    #d44a0f;
+  --celeste:    #3a9db8;
+  --negro:      #e4e7e1;
+  --carbon:     #d6dbd0;
+  --gris-oscuro:#c9cfc3;
+  --gris-medio: #a8b89e;
+  --gris-texto: #4e5e48;
+  --crema:      #f4f2ec;
+  --blanco:     #eceeed;
+  --texto:      #192218;
+  --borde:      rgba(0,0,0,0.09);
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:'Inter', sans-serif;
+  background: var(--negro);
+  color: var(--texto);
+  overflow-x: hidden;
+}
+
+/* NAV */
+nav {
+  position:fixed; top:0; width:100%; z-index:500;
+  height:70px;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:0 3.5rem;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--borde);
+}
+.nav-logo { display:flex; align-items:center; gap:0.75rem; text-decoration:none; }
+.nav-logo-icon { height:44px; width:auto; display:flex; align-items:center; }
+.nav-logo-icon img { height:44px; max-width:200px; object-fit:contain; }
+nav ul { list-style:none; display:flex; align-items:center; gap:0.25rem; }
+nav ul li a {
+  font-size:0.8rem; font-weight:500; color:rgba(25,34,24,0.65);
+  text-decoration:none; padding:0.5rem 0.9rem; border-radius:6px;
+  transition:all .2s; letter-spacing:0.01em;
+}
+nav ul li a:hover { color:var(--texto); background:rgba(0,0,0,0.05); }
+nav ul li a.active { color:var(--texto); }
+.nav-btn {
+  background:var(--verde) !important; color:white !important;
+  font-weight:600 !important; padding:0.5rem 1.2rem !important;
+  border-radius:6px !important; transition:background .2s !important;
+}
+.nav-btn:hover { background:var(--verde-vivo) !important; }
+
+/* HERO NOSOTROS */
+.nos-hero {
+  min-height:65vh; position:relative; overflow:hidden;
+  display:flex; align-items:flex-end;
+  padding-top:70px;
+}
+.nos-hero-img {
+  position:absolute; inset:0;
+  background-image:url("https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1800&q=85");
+  background-size:cover; background-position:center;
+  filter:brightness(0.55);
+}
+.nos-hero-overlay {
+  position:absolute; inset:0;
+  background:linear-gradient(to top, rgba(10,11,9,0.88) 0%, rgba(10,11,9,0.25) 55%, transparent 100%);
+}
+.nos-hero-content {
+  position:relative; z-index:2;
+  padding:0 3.5rem 5rem; width:100%;
+}
+.nos-hero-eyebrow {
+  font-size:0.68rem; font-weight:600; letter-spacing:0.22em;
+  text-transform:uppercase; color:var(--lima);
+  display:flex; align-items:center; gap:0.6rem; margin-bottom:1.2rem;
+}
+.nos-hero-eyebrow::before { content:''; width:24px; height:1.5px; background:var(--lima); }
+.nos-hero-title {
+  font-family:'Fraunces', serif;
+  font-size:clamp(2.8rem, 6vw, 5.2rem);
+  font-weight:700; line-height:1.06; color:white;
+  letter-spacing:-0.02em; margin-bottom:1.4rem;
+}
+.nos-hero-title em { font-style:italic; font-weight:300; color:rgba(127,192,30,0.9); }
+.nos-hero-sub {
+  font-size:1.1rem; color:rgba(255,255,255,0.88);
+  line-height:1.8; max-width:620px; font-weight:400;
+}
+
+/* STATS ROW — fondo oscuro para contraste */
+.nos-stats {
+  background:var(--texto);
+  display:grid; grid-template-columns:repeat(3,1fr);
+}
+.nos-stat {
+  padding:3rem 3.5rem; text-align:center;
+  border-right:1px solid rgba(255,255,255,0.1);
+}
+.nos-stat:last-child { border-right:none; }
+.nos-stat-num {
+  font-family:'Fraunces',serif; font-size:3.5rem; font-weight:700;
+  line-height:1; color:var(--lima); margin-bottom:0.4rem;
+}
+.nos-stat-label {
+  font-size:0.78rem; font-weight:500; color:rgba(255,255,255,0.65);
+  text-transform:uppercase; letter-spacing:0.06em;
+}
+
+/* FRANJA VERDE INSPIRADORA */
+.nos-franja {
+  background: linear-gradient(135deg, var(--verde) 0%, #1e5214 100%);
+  padding: 4.5rem 3.5rem;
+  text-align: center;
+}
+.nos-franja-quote {
+  font-family:'Fraunces', serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.6rem);
+  font-weight: 400; font-style:italic;
+  color: white; line-height: 1.5;
+  max-width: 820px; margin: 0 auto 1.4rem;
+}
+.nos-franja-attr {
+  font-size:0.75rem; font-weight:600; letter-spacing:0.2em;
+  text-transform:uppercase; color:rgba(255,255,255,0.55);
+}
+
+/* SECCIONES */
+.nos-section { padding:7rem 3.5rem; }
+.nos-section.alt { background:var(--crema); }
+.nos-section.dark { background:var(--texto); }
+.nos-grid { display:grid; grid-template-columns:1fr 1fr; gap:6rem; align-items:center; }
+.nos-grid.reverse { direction:rtl; }
+.nos-grid.reverse > * { direction:ltr; }
+.nos-img-wrap { border-radius:16px; overflow:hidden; }
+.nos-img-wrap img { width:100%; height:420px; object-fit:cover; display:block; }
+
+/* EYEBROWS */
+.nos-eyebrow {
+  font-size:0.68rem; font-weight:600; letter-spacing:0.22em;
+  text-transform:uppercase; color:var(--naranja);
+  display:flex; align-items:center; gap:0.6rem; margin-bottom:1.2rem;
+}
+.nos-eyebrow::before { content:''; width:24px; height:1.5px; background:var(--naranja); }
+.nos-eyebrow.celeste { color:var(--celeste); }
+.nos-eyebrow.celeste::before { background:var(--celeste); }
+.nos-eyebrow.verde { color:var(--lima); }
+.nos-eyebrow.verde::before { background:var(--lima); }
+
+/* TÍTULOS Y TEXTOS */
+.nos-h2 {
+  font-family:'Fraunces',serif; font-size:clamp(2rem,3.5vw,2.8rem);
+  font-weight:700; line-height:1.15; color:var(--texto);
+  letter-spacing:-0.02em; margin-bottom:1.5rem;
+}
+.nos-h2 em { font-style:italic; font-weight:300; color:var(--verde-vivo); }
+.nos-h2.light { color:white; }
+.nos-h2.light em { color:var(--lima); }
+
+/* Texto oscuro sobre fondo claro */
+.nos-p {
+  font-size:0.97rem; color:var(--texto);
+  line-height:1.9; margin-bottom:1rem;
+}
+/* Texto claro sobre fondo oscuro */
+.nos-p.light { color:rgba(255,255,255,0.82); }
+.nos-p b { color:var(--verde); font-weight:700; }
+.nos-p.light b { color:var(--lima); }
+
+.nos-divider { width:40px; height:2px; background:var(--verde); margin:1.8rem 0; }
+.nos-divider.naranja { background:var(--naranja); }
+.nos-divider.celeste { background:var(--celeste); }
+
+/* PROPUESTA DE VALOR (tarjetas sobre fondo oscuro) */
+.nos-propuesta {
+  display:grid; grid-template-columns:repeat(2,1fr); gap:1.2rem; margin-top:3rem;
+}
+.nos-prop-item {
+  background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.11);
+  border-radius:14px; padding:1.6rem;
+  transition:background .3s;
+}
+.nos-prop-item:hover { background:rgba(255,255,255,0.1); }
+.nos-prop-icon {
+  width:42px; height:42px; background:rgba(127,192,30,0.15);
+  border-radius:11px; display:flex; align-items:center; justify-content:center;
+  margin-bottom:0.9rem; color:var(--lima);
+}
+.nos-prop-item h3 { font-size:0.88rem; font-weight:700; color:white; margin-bottom:0.35rem; }
+.nos-prop-item p { font-size:0.78rem; color:rgba(255,255,255,0.68); line-height:1.65; }
+
+/* VALORES (tarjetas blancas sobre fondo claro) */
+.nos-valores-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:1.5rem; margin-top:4rem; }
+.nos-valor {
+  background:white; border:1px solid var(--borde);
+  border-radius:14px; padding:2rem;
+  transition:box-shadow .3s, transform .3s;
+}
+.nos-valor:hover { box-shadow:0 8px 32px rgba(45,110,30,0.12); transform:translateY(-3px); }
+.nos-valor-icon {
+  width:48px; height:48px; border-radius:12px;
+  display:flex; align-items:center; justify-content:center; margin-bottom:1rem;
+}
+.nos-valor-icon.verde  { background:rgba(61,138,38,0.1);  color:var(--verde-vivo); }
+.nos-valor-icon.naranja{ background:rgba(212,74,15,0.1);  color:var(--naranja); }
+.nos-valor-icon.celeste{ background:rgba(58,157,184,0.1); color:var(--celeste); }
+.nos-valor-icon.lima   { background:rgba(127,192,30,0.12);color:#5a9300; }
+.nos-valor h3 { font-size:0.95rem; font-weight:700; color:var(--texto); margin-bottom:0.5rem; }
+.nos-valor p  { font-size:0.82rem; color:#2e3d2c; line-height:1.72; }
+
+/* DIRECCIÓN */
+.nos-ubicacion {
+  background:var(--negro); padding:5rem 3.5rem;
+  border-top:1px solid var(--borde);
+  display:flex; align-items:center; justify-content:space-between; gap:3rem;
+}
+.nos-ubi-title {
+  font-family:'Fraunces',serif; font-size:clamp(1.8rem,3vw,2.5rem);
+  font-weight:700; color:var(--texto); margin-bottom:0.8rem;
+}
+.nos-ubi-addr {
+  font-size:0.95rem; color:var(--gris-texto); line-height:1.8;
+  display:flex; align-items:flex-start; gap:0.7rem;
+}
+.nos-ubi-addr svg { flex-shrink:0; margin-top:3px; color:var(--naranja); }
+.nos-ubi-email {
+  display:inline-block; margin-top:0.6rem;
+  font-size:0.88rem; font-weight:500; color:var(--verde);
+  text-decoration:none; border-bottom:1px solid rgba(45,110,30,0.3);
+  transition:border-color .2s;
+}
+.nos-ubi-email:hover { border-color:var(--verde); }
+.btn-wa-nos {
+  display:inline-flex; align-items:center; gap:0.6rem; flex-shrink:0;
+  background:#22c55e; color:white; font-size:0.85rem; font-weight:700;
+  padding:0.9rem 1.8rem; border-radius:8px; text-decoration:none;
+  transition:all .3s; letter-spacing:0.04em;
+}
+.btn-wa-nos:hover { background:#16a34a; transform:translateY(-2px); }
+
+/* FOOTER */
+footer {
+  background:var(--negro); border-top:1px solid var(--borde);
+  padding:3rem 3.5rem;
+  display:flex; align-items:center; justify-content:space-between; gap:2rem;
+  flex-wrap:wrap;
+}
+.foot-logo { font-size:1rem; font-weight:700; color:var(--texto); }
+.foot-logo span { color:var(--lima); }
+.foot-bottom-p { font-size:0.7rem; color:var(--gris-texto); opacity:0.6; }
+.foot-back {
+  font-size:0.8rem; font-weight:600; color:var(--gris-texto);
+  text-decoration:none; transition:color .2s;
+  border-bottom:1px solid var(--gris-medio); padding-bottom:1px;
+}
+.foot-back:hover { color:var(--verde); }
+
+/* WA FLOAT */
+.wa-float {
+  position:fixed; bottom:2rem; right:2rem; z-index:400;
+  width:54px; height:54px; border-radius:50%; background:#22c55e;
+  display:flex; align-items:center; justify-content:center;
+  text-decoration:none;
+  box-shadow:0 6px 24px rgba(34,197,94,0.4);
+  animation:wabounce 3.5s ease-in-out infinite;
+  transition:transform .3s;
+}
+.wa-float:hover { transform:scale(1.1) !important; animation:none; }
+@keyframes wabounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-7px)} }
+
+/* REVEAL */
+.rv { opacity:0; transform:translateY(28px); transition:opacity .7s ease, transform .7s ease; }
+.rv.in { opacity:1; transform:translateY(0); }
+.rv.d1 { transition-delay:.1s; } .rv.d2 { transition-delay:.2s; }
+.rv.d3 { transition-delay:.3s; } .rv.d4 { transition-delay:.4s; }
+
+/* RESPONSIVE */
+@media (max-width:1100px) {
+  .nos-grid { grid-template-columns:1fr; gap:3rem; }
+  .nos-grid.reverse { direction:ltr; }
+  .nos-valores-grid { grid-template-columns:1fr 1fr; }
+  .nos-stats { grid-template-columns:1fr 1fr; }
+  .nos-propuesta { grid-template-columns:1fr; }
+}
+@media (max-width:720px) {
+  nav { padding:0 1.5rem; }
+  nav ul { display:none; }
+  .nos-hero-content, .nos-section, .nos-franja, .nos-ubicacion, footer { padding-left:1.5rem; padding-right:1.5rem; }
+  .nos-stats { grid-template-columns:1fr; }
+  .nos-stat { border-right:none; border-bottom:1px solid rgba(255,255,255,0.1); padding:2rem 1.5rem; }
+  .nos-valores-grid { grid-template-columns:1fr; }
+  .nos-ubicacion { flex-direction:column; align-items:flex-start; }
+}
+</style>
+</head>
+<body>
+
+<a href="https://wa.me/522831055810" class="wa-float" target="_blank">
+  <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+</a>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="index.html" class="nav-logo">
+    <div class="nav-logo-icon"><img src="Agrodemeneghi-final/logo_agro.png" alt="AgroDemeneghi"></div>
+  </a>
+  <ul>
+    <li><a href="index.html#tienda">Tienda</a></li>
+    <li><a href="index.html#portafolio">Portafolio</a></li>
+    <li><a href="nosotros.html" class="active">Nosotros</a></li>
+    <li><a href="index.html#contacto">Contacto</a></li>
+    <li><a href="https://wa.me/522831055810" class="nav-btn">Cotizar →</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="nos-hero">
+  <div class="nos-hero-img"></div>
+  <div class="nos-hero-overlay"></div>
+  <div class="nos-hero-content">
+    <div class="nos-hero-eyebrow">Quiénes somos</div>
+    <h1 class="nos-hero-title">
+      Sembrando futuro<br>
+      <em>en el campo mexicano.</em>
+    </h1>
+    <p class="nos-hero-sub">Empresa mexicana nacida en Isla, Veracruz. Proveemos fertilizantes, semillas, plaguicidas y micronutrientes de primera calidad — con la asesoría técnica que cada productor necesita para llevar su cosecha al siguiente nivel.</p>
+  </div>
+</section>
+
+<!-- STATS — fondo oscuro, texto claro y legible -->
+<div class="nos-stats">
+  <div class="nos-stat rv">
+    <div class="nos-stat-num">25+</div>
+    <div class="nos-stat-label">Años al servicio del campo</div>
+  </div>
+  <div class="nos-stat rv d1">
+    <div class="nos-stat-num" style="color:var(--naranja)">5</div>
+    <div class="nos-stat-label">Líneas de productos especializados</div>
+  </div>
+  <div class="nos-stat rv d2">
+    <div class="nos-stat-num" style="color:var(--celeste)">Sur MX</div>
+    <div class="nos-stat-label">Cobertura regional</div>
+  </div>
+</div>
+
+<!-- FRANJA VERDE INSPIRADORA -->
+<div class="nos-franja rv">
+  <p class="nos-franja-quote">"Nuestra misión es ser el aliado que el productor mexicano necesita — con productos de calidad, conocimiento técnico y el compromiso genuino de ver crecer cada cosecha."</p>
+  <div class="nos-franja-attr">— AgroDemeneghi · Isla, Veracruz</div>
+</div>
+
+<!-- HISTORIA — texto oscuro sobre fondo claro -->
+<section class="nos-section rv">
+  <div class="nos-grid">
+    <div>
+      <div class="nos-eyebrow">Nuestra historia</div>
+      <h2 class="nos-h2">De una tienda local al <em>referente del sur.</em></h2>
+      <p class="nos-p">AgroDemeneghi nació en <b>Isla, Veracruz</b>, en el corazón del sureste mexicano, con un propósito claro: llevar al campo los insumos de calidad que los productores merecen. Lo que comenzó como un pequeño punto de venta de agroquímicos creció hasta convertirse en una empresa integral de soluciones agropecuarias con alcance en todo el sur del país.</p>
+      <p class="nos-p">Hoy somos una empresa <b>validada ante la Subsecretaría de Agricultura de México</b> — lo que garantiza que cada producto que vendemos cumple con los estándares oficiales de calidad y seguridad del sector agropecuario nacional.</p>
+      <div class="nos-divider"></div>
+      <p class="nos-p">Distribuimos las principales marcas del sector: <b>Pioneer, Syngenta, Bayer, BASF, Corteva, Yara y FMC</b>. Cada una seleccionada con criterio técnico para darle al productor las mejores herramientas disponibles en el mercado.</p>
+    </div>
+    <div class="nos-img-wrap">
+      <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=900&q=85" alt="Campo agrícola Veracruz">
+    </div>
+  </div>
+</section>
+
+<!-- MISIÓN Y VISIÓN — fondo oscuro, texto claro -->
+<section class="nos-section dark rv">
+  <div class="nos-grid reverse">
+    <div class="nos-img-wrap">
+      <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?w=900&q=80" alt="Productores en campo">
+    </div>
+    <div>
+      <div class="nos-eyebrow celeste">Misión y Visión</div>
+      <h2 class="nos-h2 light">Comprometidos con <em>el productor mexicano.</em></h2>
+      <p class="nos-p light"><b>Misión:</b> Ofrecer soluciones integrales para el campo, proporcionando a los agricultores los insumos necesarios para optimizar sus cultivos y maximizar sus rendimientos. Nuestro compromiso es beneficiar a los productores con productos de alta calidad que impulsen el desarrollo sostenible del sector.</p>
+      <div class="nos-divider celeste"></div>
+      <p class="nos-p light"><b>Visión:</b> Consolidarnos como la empresa líder en soluciones agropecuarias del sureste mexicano, reconocida por la excelencia de nuestros productos, la confianza de nuestros clientes y el impacto positivo que generamos en el campo nacional.</p>
+
+      <div class="nos-propuesta">
+        <div class="nos-prop-item">
+          <div class="nos-prop-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z"/></svg>
+          </div>
+          <h3>Asesoría Técnica</h3>
+          <p>Acompañamiento especializado para que cada decisión en campo sea la correcta para tu cultivo y región.</p>
+        </div>
+        <div class="nos-prop-item">
+          <div class="nos-prop-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+          </div>
+          <h3>Contenido Digital</h3>
+          <p>En TikTok e Instagram compartimos técnicas de cultivo, maquinaria agrícola e innovaciones del sector.</p>
+        </div>
+        <div class="nos-prop-item">
+          <div class="nos-prop-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Calidad Certificada</h3>
+          <p>Empresa validada por el gobierno mexicano. Todos nuestros productos cumplen los estándares oficiales.</p>
+        </div>
+        <div class="nos-prop-item">
+          <div class="nos-prop-icon">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <h3>Cobertura Regional</h3>
+          <p>Atendemos productores en todo el sur de México con conocimiento profundo del trópico veracruzano.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALORES — tarjetas blancas sobre fondo claro -->
+<section class="nos-section rv">
+  <div style="text-align:center; margin-bottom:1rem;">
+    <div class="nos-eyebrow verde" style="justify-content:center;">Nuestros valores</div>
+    <h2 class="nos-h2" style="text-align:center;">Lo que nos <em>define.</em></h2>
+  </div>
+  <div class="nos-valores-grid">
+    <div class="nos-valor rv d1">
+      <div class="nos-valor-icon verde">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+      </div>
+      <h3>Calidad garantizada</h3>
+      <p>Solo trabajamos con productos certificados y validados por las autoridades agrícolas de México. La calidad no es negociable.</p>
+    </div>
+    <div class="nos-valor rv d2">
+      <div class="nos-valor-icon naranja">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <h3>Servicio personalizado</h3>
+      <p>Cada productor tiene necesidades distintas. Diseñamos soluciones a la medida de cada cultivo, suelo y región.</p>
+    </div>
+    <div class="nos-valor rv d3">
+      <div class="nos-valor-icon celeste">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <h3>Confianza y transparencia</h3>
+      <p>Más de 25 años de relaciones construidas sobre la honestidad, el cumplimiento y el respeto al productor.</p>
+    </div>
+    <div class="nos-valor rv d1">
+      <div class="nos-valor-icon lima">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M2 22c1.25-1.25 2.5-2.5 3.5-4 .7-1.07 1.5-2.5 2-4 1 2 2 4.5 3.5 6 2.33 2.33 5.5 4 8.5 4 .5-3-.5-6-2-8-1.5-2-3.5-3.5-6-4.5.5-1.5 1.5-3 3.5-4.5C13 6 11 4.5 9 5c-1.5.35-2.83 1.5-4 3C3.83 10.17 2 13.5 2 22z"/></svg>
+      </div>
+      <h3>Sostenibilidad</h3>
+      <p>Promovemos el uso responsable de insumos y prácticas agrícolas que protegen el suelo y el medio ambiente.</p>
+    </div>
+    <div class="nos-valor rv d2">
+      <div class="nos-valor-icon verde">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14M4.93 4.93a10 10 0 0 0 0 14.14"/></svg>
+      </div>
+      <h3>Innovación constante</h3>
+      <p>Llevamos al campo las últimas tecnologías: agricultura de precisión, biológicos de vanguardia y maquinaria moderna.</p>
+    </div>
+    <div class="nos-valor rv d3">
+      <div class="nos-valor-icon naranja">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <h3>Orgullo mexicano</h3>
+      <p>Empresa 100% mexicana, comprometida con el productor nacional y la soberanía alimentaria de nuestro país.</p>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACIÓN -->
+<div class="nos-ubicacion rv">
+  <div class="nos-ubi-left">
+    <h2 class="nos-ubi-title">Visítanos en Isla, Veracruz.</h2>
+    <div class="nos-ubi-addr">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Carretera Cd. Alemán–Sayula Km 70.8<br>Isla, Veracruz, México</span>
+    </div>
+    <a href="mailto:zury.rodriguez@agrodemeneghi.com" class="nos-ubi-email">zury.rodriguez@agrodemeneghi.com</a>
+  </div>
+  <a href="https://wa.me/522831055810" class="btn-wa-nos">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+    Hablar por WhatsApp
+  </a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-logo">Agro<span>Demeneghi</span></div>
+  <p class="foot-bottom-p">© 2025 AgroDemeneghi® — Isla, Veracruz. Todos los derechos reservados.</p>
+  <a href="index.html" class="foot-back">← Volver al inicio</a>
+</footer>
+
+<script>
+/* Reveal */
+const obs = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) e.target.classList.add('in');
+}), { threshold: 0.1 });
+document.querySelectorAll('.rv').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>

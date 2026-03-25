@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros — AgroDemeneghi · Isla, Veracruz</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,700;1,9..144,300;1,9..144,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .page-hero { min-height:50vh; background:var(--negro); display:flex; align-items:center; justify-content:center; text-align:center; padding:6rem 1.5rem 4rem; }
+    .page-hero h1 { font-family:'Fraunces',serif; font-size:clamp(2rem,4vw,3rem); color:var(--texto); margin-bottom:0.5rem; }
+    .page-hero p { color:var(--gris-texto); font-size:1rem; }
+    .page-body { max-width:720px; margin:0 auto; padding:4rem 1.5rem 6rem; }
+    .page-body h2 { font-family:'Fraunces',serif; font-size:1.5rem; color:var(--texto); margin:2.5rem 0 1rem; }
+    .page-body p { color:var(--gris-texto); line-height:1.85; margin-bottom:1rem; }
+    .page-body ul { margin:1rem 0 1rem 1.5rem; color:var(--gris-texto); line-height:1.9; }
+    .page-cta { text-align:center; margin-top:3rem; }
+    .page-cta a { display:inline-flex; align-items:center; gap:0.5rem; background:var(--verde); color:white; padding:0.9rem 2rem; border-radius:8px; text-decoration:none; font-weight:600; transition:background .2s; }
+    .page-cta a:hover { background:var(--verde-vivo); }
+  </style>
+</head>
+<body>
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">
+          <img src="./logo_agro.png" alt="AgroDemeneghi" onerror="this.style.display='none'; this.nextElementSibling.classList.add('show');">
+          <span class="nav-logo-svg">Agro<span>Demeneghi</span></span>
+        </div>
+      </a>
+      <button type="button" class="nav-toggle" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+      <ul class="nav-menu">
+        <li><a href="index.html#tienda">Tienda</a></li>
+        <li><a href="index.html#portafolio">Portafolio</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+        <li><a href="https://wa.me/522831055810" class="nav-btn">Cotizar →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div>
+      <h1>Nosotros</h1>
+      <p>25 años al servicio del campo mexicano</p>
+    </div>
+  </section>
+
+  <main class="page-body">
+    <p><strong>AgroDemeneghi</strong> nació en Isla, Veracruz con el compromiso de proveer agroquímicos e implementos agrícolas de excelente calidad para el productor. Somos una empresa mexicana que conoce las necesidades del campo veracruzano.</p>
+
+    <h2>Nuestra historia</h2>
+    <p>Desde hace más de dos décadas trabajamos junto a agricultores de la región, ofreciendo semillas certificadas, fertilizantes, protección de cultivos y tecnología de precisión. Nuestro equipo está formado por ingenieros agrónomos con experiencia en el trópico.</p>
+
+    <h2>Qué nos distingue</h2>
+    <ul>
+      <li><strong>Productos con registro:</strong> Trabajamos con marcas líderes y productos con registro COFEPRIS/SENASICA.</li>
+      <li><strong>Asesoría técnica:</strong> Visitas a campo y recomendaciones según cultivo y suelo.</li>
+      <li><strong>Financiamiento:</strong> Opciones para que pagues cuando llegue la cosecha.</li>
+      <li><strong>Ubicación:</strong> Estamos en Km 70.8 Carretera Cd. Alemán–Sayula, Isla, Veracruz.</li>
+    </ul>
+
+    <h2>Contacto</h2>
+    <p>¿Quieres cotizar o agendar una visita? Escríbenos por WhatsApp al <a href="https://wa.me/522831055810">+52 283 105 5810</a> o usa el formulario de contacto en la página principal.</p>
+
+    <div class="page-cta">
+      <a href="https://wa.me/522831055810">Hablar por WhatsApp</a>
+      <a href="index.html#contacto" style="background:transparent; color:var(--verde); border:2px solid var(--verde); margin-left:0.75rem;">Ver formulario</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="inner">
+      <div class="foot-bottom" style="border:none; padding-top:0;">
+        <p>© 2025 AgroDemeneghi® — Isla, Veracruz.</p>
+        <p><a href="index.html" style="color:var(--gris-texto);">Volver al inicio</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

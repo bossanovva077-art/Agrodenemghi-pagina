@@ -1,0 +1,20 @@
+{
+  "projectId": "1520041563924851347",
+  "screens": [
+    {
+      "name": "landing"
+    },
+    {
+      "name": "tienda",
+      "screenId": "projects/1520041563924851347/screens/a04dbd8130744c1e96e8985ad21a7296",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sXzUxZWE1NjRlY2M2NDRjNzQ5YzhiMDMyN2JiYjE5M2JhEgsSBxDiwLy_swQYAZIBIwoKcHJvamVjdF9pZBIVQhMxNTIwMDQxNTYzOTI0ODUxMzQ3&filename=&opi=96797242",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/ADBb0uhVEJ_YiMMz0aZPEvq79k3axj7UTgxHcbL0S7bDpQ1g3Hq5ytAbk_4g25Htgn3UrWEbXULjNkRt8v5P_GKizwAP020ep4cSsOCGkygkNWFAsdm-Gc1C_8uH0CfN-R5NOwEDubJ_7FCcaMOsofJqmHBmoMhWIP28Tw-yV9ELRiDg0tZXMR15o5rOE62CfEXeFuRWIGzraRpAkYG4EElHD_WrwLBWM6nk_YHsPs76a7Brh7uL_0GOlEtCuq4"
+    },
+    {
+      "name": "nosotros",
+      "screenId": "projects/1520041563924851347/screens/621ed643f4be4234bc8dfb2e4475d8b4",
+      "htmlUrl": "https://contribution.usercontent.google.com/download?c=CgthaWRhX2NvZGVmeBJ7Eh1hcHBfY29tcGFuaW9uX2dlbmVyYXRlZF9maWxlcxpaCiVodG1sX2UxMzk0NzM1ZDc5MzQ1YWZhOGNhYTFjNmYzODIwYTA1EgsSBxDiwLy_swQYAZIBIwoKcHJvamVjdF9pZBIVQhMxNTIwMDQxNTYzOTI0ODUxMzQ3&filename=&opi=96797242",
+      "screenshotUrl": "https://lh3.googleusercontent.com/aida/ADBb0uh30E9RtYILZKxM8XJDB8T7bb29Cvzog2Wc3JZNtCGqNox6-xPS22vrdhZnFohjDNLJs94_jZYHccwGWx5LV4zWMHcBJR_RmviaTXaf6qWVxKF1rVbP6pXWb6d1D1S0UibLlovPCKK2GXU24vAWs2EzpNDHF_c98ipjSBVhXXM-Hn9gcgH3sWeYZsovZipm588cykWwbkdLAyNrdLA-QGWa7Kv2Sy3dgSjJdEDkQzb4s_caZQ-15H-nhec"
+    }
+  ]
+}
